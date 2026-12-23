@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import '../beta-core.js';
+const B=globalThis.MWBeta;
+test('clinical arithmetic and missing values',()=>{const x=B.calculations({height:'180',weight:'81',sbp:'120',dbp:'80',hr:'90'});assert.equal(x.bmi,25);assert.equal(x.map,280/3);assert.equal(x.si,.75);assert.equal(x.pulsePressure,40);assert.equal(B.calculations({}).bmi,null);assert.equal(B.calculations({sbp:70,dbp:90}).map,null)});
+test('medication review and lab unit isolation',()=>{assert.match(B.medicationReview([{name:'A',composition:'Parasetamol 500 mg',form:'Tab',signaOther:'1 x 1'},{name:'B',composition:'Parasetamol 500 mg + kafein 65 mg',form:'Tab',signaOther:'1 x 1'}])[0],/duplikasi/);assert.equal(B.labSeries([{date:'2026-12-01',labs:[{name:'Hb',result:'11',unit:'g/dL'},{name:'Hb',result:'110',unit:'g/L'}]}],'Hb','g/dL').length,1)});
+test('Word document output',async()=>{const b=await B.docx('Draft <test> & demo').arrayBuffer();assert.equal(new DataView(b).getUint32(0,true),0x04034b50);assert.match(new TextDecoder().decode(b),/Draft &lt;test&gt; &amp; demo/)});

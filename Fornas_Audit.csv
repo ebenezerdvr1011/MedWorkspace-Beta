@@ -1,0 +1,1258 @@
+﻿Nama katalog,Sediaan,Komposisi (bila tertulis),Halaman sediaan,Halaman awal nama,Kelas terapi,Tanda FPKTP pada baris (tidak mengikat),Tanda FPKTL pada baris (tidak mengikat),Nama asal,Sediaan asal,Status audit
+fentanil,"inj 0,05 mg/mL (i.m./i.v.)",,9,9,1.1 ANALGESIK NARKOTIK,,√,fentanil,"inj 0,05 mg/mL (i.m./i.v.)",extracted; verify source before clinical use
+fentanil,"patch 12,5 mcg/jam",,9,9,1.1 ANALGESIK NARKOTIK,,√,fentanil,"patch 12,5 mcg/jam",extracted; verify source before clinical use
+fentanil,patch 25 mcg/jam,,9,9,1.1 ANALGESIK NARKOTIK,,√,fentanil,patch 25 mcg/jam,extracted; verify source before clinical use
+fentanil,patch 50 mcg/jam,,9,9,1.1 ANALGESIK NARKOTIK,,√,fentanil,patch 50 mcg/jam,extracted; verify source before clinical use
+hidromorfon,tab lepas lambat 8 mg,,9,9,1.1 ANALGESIK NARKOTIK,,√,hidromorfon,tab lepas lambat 8 mg,extracted; verify source before clinical use
+hidromorfon,tab lepas lambat 16 mg,,9,9,1.1 ANALGESIK NARKOTIK,,√,hidromorfon,tab lepas lambat 16 mg,extracted; verify source before clinical use
+kodein,tab 10 mg,,9,9,1.1 ANALGESIK NARKOTIK,√,√,kodein,tab 10 mg,extracted; verify source before clinical use
+kodein,tab 20 mg,,10,9,1.1 ANALGESIK NARKOTIK,√,√,kodein,tab 20 mg,extracted; verify source before clinical use
+morfin,tab 10 mg,,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,tab 10 mg,extracted; verify source before clinical use
+morfin,tab lepas lambat 10 mg,,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,tab lepas lambat 10 mg,extracted; verify source before clinical use
+morfin,tab lepas lambat 15 mg,,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,tab lepas lambat 15 mg,extracted; verify source before clinical use
+morfin,tab lepas lambat 30 mg,,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,tab lepas lambat 30 mg,extracted; verify source before clinical use
+morfin,sir 10 mg/5 mL,,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,sir 10 mg/5 mL,extracted; verify source before clinical use
+morfin,inj 10 mg/mL (i.m./s.k./i.v.),,10,10,1.1 ANALGESIK NARKOTIK,,√,morfin,inj 10 mg/mL (i.m./s.k./i.v.),extracted; verify source before clinical use
+oksikodon,lar oral 5 mg/5 mL,,11,10,1.1 ANALGESIK NARKOTIK,,√,oksikodon,lar oral 5 mg/5 mL,extracted; verify source before clinical use
+oksikodon,lar oral concentrate 10 mg/mL,,11,10,1.1 ANALGESIK NARKOTIK,,√,oksikodon,lar oral concentrate 10 mg/mL,extracted; verify source before clinical use
+oksikodon,inj 10 mg/mL,,11,10,1.1 ANALGESIK NARKOTIK,,√,oksikodon,inj 10 mg/mL,extracted; verify source before clinical use
+petidin,inj 50 mg/mL (i.m./i.v.),,11,11,1.1 ANALGESIK NARKOTIK,,√,petidin,inj 50 mg/mL (i.m./i.v.),extracted; verify source before clinical use
+remifentanil,inj 1 mg,,11,11,1.1 ANALGESIK NARKOTIK,,√,remifentanil,inj 1 mg,extracted; verify source before clinical use
+remifentanil,inj 2 mg,,11,11,1.1 ANALGESIK NARKOTIK,,√,remifentanil,inj 2 mg,extracted; verify source before clinical use
+remifentanil,inj 5 mg,,12,11,1.1 ANALGESIK NARKOTIK,,√,remifentanil,inj 5 mg,extracted; verify source before clinical use
+sufentanil,inj 5 mcg/mL (i.v.),,12,12,1.1 ANALGESIK NARKOTIK,,√,sufentanil,inj 5 mcg/mL (i.v.),extracted; verify source before clinical use
+asam mefenamat,kaps 250 mg,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,asam mefenamat,kaps 250 mg,extracted; verify source before clinical use
+asam mefenamat,tab 500 mg,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,asam mefenamat,tab 500 mg,extracted; verify source before clinical use
+ibuprofen,tab 200 mg,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,ibuprofen,tab 200 mg*,extracted; verify source before clinical use
+ibuprofen,tab 400 mg,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,ibuprofen,tab 400 mg*,extracted; verify source before clinical use
+ibuprofen,susp 100 mg/5 mL,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,ibuprofen,susp 100 mg/5 mL*,extracted; verify source before clinical use
+ibuprofen,susp 200 mg/5 mL,,12,12,1.2 ANALGESIK NON NARKOTIK,√,√,ibuprofen,susp 200 mg/5 mL*,extracted; verify source before clinical use
+ibuprofen,inj 100 mg/mL,,12,12,1.2 ANALGESIK NON NARKOTIK,,√,ibuprofen,inj 100 mg/mL,extracted; verify source before clinical use
+ketoprofen,inj 50 mg/mL,,13,12,1.2 ANALGESIK NON NARKOTIK,,√,ketoprofen,inj 50 mg/mL,extracted; verify source before clinical use
+ketoprofen,sup 100 mg,,13,12,1.2 ANALGESIK NON NARKOTIK,√,√,ketoprofen,sup 100 mg,extracted; verify source before clinical use
+ketorolak,inj 30 mg/mL,,13,13,1.2 ANALGESIK NON NARKOTIK,,√,ketorolak,inj 30 mg/mL,extracted; verify source before clinical use
+metamizol,inj 500 mg/mL,,13,13,1.2 ANALGESIK NON NARKOTIK,,√,metamizol,inj 500 mg/mL,extracted; verify source before clinical use
+natrium diklofenak,tab sal enterik 25 mg,,13,13,1.2 ANALGESIK NON NARKOTIK,√,√,natrium diklofenak,tab sal enterik 25 mg*,extracted; verify source before clinical use
+natrium diklofenak,tab sal enterik 50 mg,,13,13,1.2 ANALGESIK NON NARKOTIK,√,√,natrium diklofenak,tab sal enterik 50 mg*,extracted; verify source before clinical use
+natrium diklofenak,inj 25 mg/mL,,13,13,1.2 ANALGESIK NON NARKOTIK,,√,natrium diklofenak,inj 25 mg/mL,extracted; verify source before clinical use
+parasetamol,tab 500 mg,,13,13,1.2 ANALGESIK NON NARKOTIK,√,√,parasetamol,tab 500 mg,extracted; verify source before clinical use
+parasetamol,sir 120 mg/5 mL,,13,13,1.2 ANALGESIK NON NARKOTIK,√,√,parasetamol,sir 120 mg/5 mL,extracted; verify source before clinical use
+parasetamol,drops 100 mg/mL,,13,13,1.2 ANALGESIK NON NARKOTIK,√,√,parasetamol,drops 100 mg/mL,extracted; verify source before clinical use
+parasetamol,inf 10 mg/mL,,14,13,1.2 ANALGESIK NON NARKOTIK,,√,parasetamol,inf 10 mg/mL,extracted; verify source before clinical use
+selekoksib,kaps 100 mg,,14,14,1.2 ANALGESIK NON NARKOTIK,,√,selekoksib,kaps 100 mg,extracted; verify source before clinical use
+selekoksib,kaps 200 mg,,14,14,1.2 ANALGESIK NON NARKOTIK,,√,selekoksib,kaps 200 mg,extracted; verify source before clinical use
+tramadol,kaps 50 mg,,14,14,1.2 ANALGESIK NON NARKOTIK,,√,tramadol,kaps 50 mg,extracted; verify source before clinical use
+tramadol,inj 50 mg/mL,,14,14,1.2 ANALGESIK NON NARKOTIK,,√,tramadol,inj 50 mg/mL,extracted; verify source before clinical use
+alopurinol,tab 100 mg,,14,14,1.3 ANTIPIRAI,√,√,alopurinol,tab 100 mg*,extracted; verify source before clinical use
+alopurinol,tab 300 mg,,14,14,1.3 ANTIPIRAI,√,√,alopurinol,tab 300 mg,extracted; verify source before clinical use
+febuksostat,tab 40 mg,,15,15,1.3 ANTIPIRAI,,√,febuksostat,tab 40 mg,extracted; verify source before clinical use
+kolkisin,tab 500 mcg,,15,15,1.3 ANTIPIRAI,√,√,kolkisin,tab 500 mcg,extracted; verify source before clinical use
+amitriptilin,tab 25 mg,,15,15,1.4 NYERI NEUROPATIK,√,√,amitriptilin,tab 25 mg,extracted; verify source before clinical use
+gabapentin,kaps 100 mg,,15,15,1.4 NYERI NEUROPATIK,,√,gabapentin,kaps 100 mg,extracted; verify source before clinical use
+gabapentin,kaps 300 mg,,15,15,1.4 NYERI NEUROPATIK,,√,gabapentin,kaps 300 mg,extracted; verify source before clinical use
+karbamazepin,tab 200 mg,,15,15,1.4 NYERI NEUROPATIK,√,√,karbamazepin,tab 200 mg,extracted; verify source before clinical use
+pregabalin,kaps 50 mg,,15,15,1.4 NYERI NEUROPATIK,,√,pregabalin,kaps 50 mg,extracted; verify source before clinical use
+pregabalin,kaps 75 mg,,15,15,1.4 NYERI NEUROPATIK,,√,pregabalin,kaps 75 mg,extracted; verify source before clinical use
+bupivakain,"inj 0,5%",,15,15,2.1 ANESTETIK LOKAL,,√,bupivakain,"inj 0,5%",extracted; verify source before clinical use
+bupivakain heavy,"inj 0,5% + glukosa 8%",,16,15,2.1 ANESTETIK LOKAL,,√,bupivakain heavy,"inj 0,5% + glukosa 8%",extracted; verify source before clinical use
+etil klorida,spray 100 mL,,16,16,2.1 ANESTETIK LOKAL,√,√,etil klorida,spray 100 mL,extracted; verify source before clinical use
+lidokain,inj 2%,,16,16,2.1 ANESTETIK LOKAL,√,√,lidokain,inj 2%,extracted; verify source before clinical use
+lidokain,gel 2%,,16,16,2.1 ANESTETIK LOKAL,"√, PP",√,lidokain,gel 2%,extracted; verify source before clinical use
+lidokain,spray topikal 10%,,16,16,2.1 ANESTETIK LOKAL,√,√,lidokain,spray topikal 10%,extracted; verify source before clinical use
+ropivakain,"inj 7,5 mg/mL",,16,16,2.1 ANESTETIK LOKAL,,√,ropivakain,"inj 7,5 mg/mL",extracted; verify source before clinical use
+deksmedetomidin,inj 100 mcg/mL,,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,deksmedetomidin,inj 100 mcg/mL,extracted; verify source before clinical use
+desfluran,ih,,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,desfluran,ih,extracted; verify source before clinical use
+isofluran,ih,,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,isofluran,ih,extracted; verify source before clinical use
+ketamin,inj 50 mg/mL (i.v.),,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,ketamin,inj 50 mg/mL (i.v.),extracted; verify source before clinical use
+ketamin,inj 100 mg/mL (i.v.),,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,ketamin,inj 100 mg/mL (i.v.),extracted; verify source before clinical use
+nitrogen oksida,"ih, gas dalam tabung",,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,nitrogen oksida,"ih, gas dalam tabung",extracted; verify source before clinical use
+oksigen,"ih, gas dalam tabung",,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,√,√,oksigen,"ih, gas dalam tabung",extracted; verify source before clinical use
+propofol,inj 1%,,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,propofol,inj 1%,extracted; verify source before clinical use
+sevofluran,ih,,16,16,2.2 ANESTETIK UMUM dan OKSIGEN,,√,sevofluran,ih,extracted; verify source before clinical use
+tiopental,inj 500 mg (i.v.),,17,17,2.2 ANESTETIK UMUM dan OKSIGEN,,√,tiopental,inj 500 mg (i.v.),extracted; verify source before clinical use
+tiopental,inj 1.000 mg (i.v.),,17,17,2.2 ANESTETIK UMUM dan OKSIGEN,,√,tiopental,inj 1.000 mg (i.v.),extracted; verify source before clinical use
+atropin,"inj 0,25 mg/mL (i.v./s.k.)",,17,17,2.3 OBAT untuk PROSEDUR PRE OPERATIF,√,√,atropin,"inj 0,25 mg/mL (i.v./s.k.)",extracted; verify source before clinical use
+diazepam,inj 5 mg/mL,,17,17,2.3 OBAT untuk PROSEDUR PRE OPERATIF,√,√,diazepam,inj 5 mg/mL,extracted; verify source before clinical use
+kloral hidrat,lar,,17,17,2.3 OBAT untuk PROSEDUR PRE OPERATIF,,√,kloral hidrat,lar,extracted; verify source before clinical use
+midazolam,inj 1 mg/mL (i.v.),,17,17,2.3 OBAT untuk PROSEDUR PRE OPERATIF,,√,midazolam,inj 1 mg/mL (i.v.),extracted; verify source before clinical use
+midazolam,inj 5 mg/mL (i.v.),,17,17,2.3 OBAT untuk PROSEDUR PRE OPERATIF,,√,midazolam,inj 5 mg/mL (i.v.),extracted; verify source before clinical use
+deksametason,inj 5 mg/mL,,17,17,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,deksametason,inj 5 mg/mL,extracted; verify source before clinical use
+difenhidramin,inj 10 mg/mL (i.v./i.m.),,17,17,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,difenhidramin,inj 10 mg/mL (i.v./i.m.),extracted; verify source before clinical use
+epinefrin (adrenalin),inj 1 mg/mL,,17,17,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,epinefrin (adrenalin),inj 1 mg/mL,extracted; verify source before clinical use
+hidrokortison,inj 100 mg,,18,17,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,hidrokortison,inj 100 mg,extracted; verify source before clinical use
+klorfeniramin,tab 4 mg,,18,18,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,klorfeniramin,tab 4 mg,extracted; verify source before clinical use
+loratadin,tab 10 mg,,18,18,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,loratadin,tab 10 mg,extracted; verify source before clinical use
+setirizin,tab 10 mg,,18,18,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,setirizin,tab 10 mg,extracted; verify source before clinical use
+setirizin,sir 5 mg/5 mL,,18,18,3. ANTIALERGI dan OBAT untuk ANAFILAKSIS,√,√,setirizin,sir 5 mg/5 mL,extracted; verify source before clinical use
+atropin,"tab 0,5 mg",,18,18,4.1 KHUSUS,√,√,atropin,"tab 0,5 mg",extracted; verify source before clinical use
+atropin,"inj 0,25 mg/mL (i.v.)",,18,18,4.1 KHUSUS,√,√,atropin,"inj 0,25 mg/mL (i.v.)",extracted; verify source before clinical use
+kalsium glukonat,inj 10%,,18,18,4.1 KHUSUS,√,√,kalsium glukonat,inj 10%,extracted; verify source before clinical use
+n-asetil sistein,inf 200 mg/mL,,19,18,4.1 KHUSUS,√,√,n-asetil sistein,inf 200 mg/mL,extracted; verify source before clinical use
+nalokson,"inj 0,4 mg/mL",,19,19,4.1 KHUSUS,,√,nalokson,"inj 0,4 mg/mL",extracted; verify source before clinical use
+natrium bikarbonat,tab 500 mg,,19,19,4.1 KHUSUS,√,√,natrium bikarbonat,tab 500 mg,extracted; verify source before clinical use
+natrium bikarbonat,"inj 8,4% (i.v.)",,19,19,4.1 KHUSUS,,√,natrium bikarbonat,"inj 8,4% (i.v.)",extracted; verify source before clinical use
+natrium tiosulfat,inj 25% (i.v.),,19,19,4.1 KHUSUS,√,√,natrium tiosulfat,inj 25% (i.v.),extracted; verify source before clinical use
+neostigmin,"inj 0,5 mg/mL",,19,19,4.1 KHUSUS,,√,neostigmin,"inj 0,5 mg/mL",extracted; verify source before clinical use
+protamin sulfat,inj 10 mg/mL (i.v.),,19,19,4.1 KHUSUS,,√,protamin sulfat,inj 10 mg/mL (i.v.),extracted; verify source before clinical use
+magnesium sulfat,serb,,19,19,4.2 UMUM,√,√,magnesium sulfat,serb,extracted; verify source before clinical use
+diazepam,inj 5 mg/mL,,19,19,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,diazepam,inj 5 mg/mL,extracted; verify source before clinical use
+diazepam,"enema 5 mg/2,5 mL",,19,19,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,diazepam,"enema 5 mg/2,5 mL",extracted; verify source before clinical use
+diazepam,"enema 10 mg/2,5 mL",,19,19,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,diazepam,"enema 10 mg/2,5 mL",extracted; verify source before clinical use
+fenitoin,kaps 30 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenitoin,kaps 30 mg*,extracted; verify source before clinical use
+fenitoin,kaps 100 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenitoin,kaps 100 mg*,extracted; verify source before clinical use
+fenitoin,inj 50 mg/mL,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenitoin,inj 50 mg/mL,extracted; verify source before clinical use
+fenobarbital,tab 30 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenobarbital,tab 30 mg*,extracted; verify source before clinical use
+fenobarbital,tab 50 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenobarbital,tab 50 mg*,extracted; verify source before clinical use
+fenobarbital,tab 100 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenobarbital,tab 100 mg*,extracted; verify source before clinical use
+fenobarbital,inj 50 mg/mL,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,fenobarbital,inj 50 mg/mL,extracted; verify source before clinical use
+fenobarbital,inj 100 mg/mL,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,fenobarbital,inj 100 mg/mL,extracted; verify source before clinical use
+karbamazepin,tab 200 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,karbamazepin*,tab 200 mg,extracted; verify source before clinical use
+karbamazepin,sir 100 mg/5 mL,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,karbamazepin*,sir 100 mg/5 mL,extracted; verify source before clinical use
+klonazepam,tab 2 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,klonazepam,tab 2 mg,extracted; verify source before clinical use
+lamotrigin,tab dispersible 25 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,lamotrigin,tab dispersible 25 mg,extracted; verify source before clinical use
+lamotrigin,tab 50 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,lamotrigin,tab 50 mg,extracted; verify source before clinical use
+lamotrigin,tab 100 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,lamotrigin,tab 100 mg,extracted; verify source before clinical use
+levetirasetam,tab 250 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,levetirasetam,tab 250 mg,extracted; verify source before clinical use
+levetirasetam,tab 500 mg,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,levetirasetam,tab 500 mg,extracted; verify source before clinical use
+levetirasetam,inj 100 mg/mL,,20,20,5. ANTIEPILEPSI - ANTIKONVULSI,,√,levetirasetam,inj 100 mg/mL,extracted; verify source before clinical use
+magnesium sulfat,inj 20% (i.v.),,21,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,magnesium sulfat,inj 20% (i.v.),extracted; verify source before clinical use
+magnesium sulfat,inj 40% (i.v.),,21,20,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,magnesium sulfat,inj 40% (i.v.),extracted; verify source before clinical use
+okskarbazepin,tab 300 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√*,√,okskarbazepin*,tab 300 mg,extracted; verify source before clinical use
+okskarbazepin,tab 600 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√*,√,okskarbazepin*,tab 600 mg,extracted; verify source before clinical use
+okskarbazepin,susp 60 mg/mL,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√*,√,okskarbazepin*,susp 60 mg/mL,extracted; verify source before clinical use
+topiramat,tab 25 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,,√,topiramat,tab 25 mg,extracted; verify source before clinical use
+topiramat,tab 50 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,,√,topiramat,tab 50 mg,extracted; verify source before clinical use
+topiramat,tab 100 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,,√,topiramat,tab 100 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 250 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,valproat*,tab lepas lambat 250 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 500 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,valproat*,tab lepas lambat 500 mg,extracted; verify source before clinical use
+valproat,tab sal enterik 250 mg,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,valproat*,tab sal enterik 250 mg,extracted; verify source before clinical use
+valproat,sir 250 mg/5 mL,,21,21,5. ANTIEPILEPSI - ANTIKONVULSI,√,√,valproat*,sir 250 mg/5 mL,extracted; verify source before clinical use
+zonisamid,tab sal selaput 100 mg,,22,21,5. ANTIEPILEPSI - ANTIKONVULSI,,√,zonisamid,tab sal selaput 100 mg,extracted; verify source before clinical use
+albendazol,tab 400 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,albendazol,tab 400 mg,extracted; verify source before clinical use
+albendazol,susp 200 mg/5 mL,,22,22,6.1.1 Antelmintik Intestinal,√,√,albendazol,susp 200 mg/5 mL,extracted; verify source before clinical use
+albendazol,susp 400 mg/10 mL,,22,22,6.1.1 Antelmintik Intestinal,√,√,albendazol,susp 400 mg/10 mL,extracted; verify source before clinical use
+mebendazol,tab 100 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,mebendazol,tab 100 mg,extracted; verify source before clinical use
+mebendazol,tab 500 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,mebendazol,tab 500 mg,extracted; verify source before clinical use
+mebendazol,sir 100 mg/5 mL,,22,22,6.1.1 Antelmintik Intestinal,√,√,mebendazol,sir 100 mg/5 mL,extracted; verify source before clinical use
+pirantel pamoat,tab 125 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,pirantel pamoat,tab 125 mg,extracted; verify source before clinical use
+pirantel pamoat,tab 250 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,pirantel pamoat,tab 250 mg,extracted; verify source before clinical use
+pirantel pamoat,susp 125 mg/5 mL,,22,22,6.1.1 Antelmintik Intestinal,√,√,pirantel pamoat,susp 125 mg/5 mL,extracted; verify source before clinical use
+prazikuantel,tab 600 mg,,22,22,6.1.1 Antelmintik Intestinal,√,√,prazikuantel,tab 600 mg,extracted; verify source before clinical use
+dietilkarbamazin,tab 100 mg,,22,22,6.1.2 Antifilaria,√,√,dietilkarbamazin,tab 100 mg,extracted; verify source before clinical use
+ivermektin,tab 3 mg,,23,22,6.1.2 Antifilaria,√,√,[P] ivermektin,tab 3 mg,extracted; verify source before clinical use
+prazikuantel,tab 600 mg,,23,23,6.1.3 Antisistosoma,√,√,prazikuantel,tab 600 mg,extracted; verify source before clinical use
+amoksisilin,tab 250 mg,,23,23,6.2.1. Beta laktam,√,√,amoksisilin,tab 250 mg,extracted; verify source before clinical use
+amoksisilin,tab 500 mg,,23,23,6.2.1. Beta laktam,√,√,amoksisilin,tab 500 mg,extracted; verify source before clinical use
+amoksisilin,drops 100 mg/mL,,23,23,6.2.1. Beta laktam,√,√,amoksisilin,drops 100 mg/mL,extracted; verify source before clinical use
+amoksisilin,sir kering 125 mg/5 mL,,23,23,6.2.1. Beta laktam,√,√,amoksisilin,sir kering 125 mg/5 mL,extracted; verify source before clinical use
+amoksisilin,sir kering 250 mg/5 mL,,23,23,6.2.1. Beta laktam,√,√,amoksisilin,sir kering 250 mg/5 mL,extracted; verify source before clinical use
+ampisilin,inj 250 mg (i.m./i.v.),,23,23,6.2.1. Beta laktam,"√, PP",√,ampisilin,inj 250 mg (i.m./i.v.),extracted; verify source before clinical use
+ampisilin,inj 1.000 mg (i.v.),,23,23,6.2.1. Beta laktam,"√, PP",√,ampisilin,inj 1.000 mg (i.v.),extracted; verify source before clinical use
+benzatin benzilpenisilin,"inj 1,2 juta IU/mL (i.m.)",,23,23,6.2.1. Beta laktam,√,√,benzatin benzilpenisilin,"inj 1,2 juta IU/mL (i.m.)",extracted; verify source before clinical use
+benzatin benzilpenisilin,"inj 2,4 juta IU/mL (i.m.)",,23,23,6.2.1. Beta laktam,√,√,benzatin benzilpenisilin,"inj 2,4 juta IU/mL (i.m.)",extracted; verify source before clinical use
+fenoksimetil penisilin (penisilin V),tab 250 mg,,23,23,6.2.1. Beta laktam,√,√,fenoksimetil penisilin (penisilin V),tab 250 mg,extracted; verify source before clinical use
+fenoksimetil penisilin (penisilin V),tab 500 mg,,23,23,6.2.1. Beta laktam,√,√,fenoksimetil penisilin (penisilin V),tab 500 mg,extracted; verify source before clinical use
+kloksasilin,kaps 500 mg,,23,23,6.2.1. Beta laktam,√,√,kloksasilin,kaps 500 mg,extracted; verify source before clinical use
+kloksasilin,inj 500 mg,,23,23,6.2.1. Beta laktam,√,√,kloksasilin,inj 500 mg,extracted; verify source before clinical use
+amoksisilin + asam klavulanat,tab 625 mg,amoksisilin 500 mg; asam klavulanat 125 mg,24,24,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,tab 625 mg,extracted; verify source before clinical use
+amoksisilin + asam klavulanat,"sir kering (amoksisilin 125 mg; asam klavulanat 31,25 mg)","amoksisilin 125 mg; asam klavulanat 31,25 mg",24,24,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,"sir kering (amoksisilin 125 mg; asam klavulanat 31,25 mg)",extracted; verify source before clinical use
+amoksisilin + asam klavulanat,"sir kering (amoksisilin 250 mg; asam klavulanat 62,50 mg)","amoksisilin 250 mg; asam klavulanat 62,50 mg",25,24,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,"sir kering (amoksisilin 250 mg; asam klavulanat 62,50 mg)",extracted; verify source before clinical use
+amoksisilin + asam klavulanat,inj 1.200 mg,amoksisilin 1.000 mg; asam klavulanat 200 mg,25,25,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,inj 1.200 mg,extracted; verify source before clinical use
+ampisilin + sulbaktam,serb inj 750 mg,ampisilin 500 mg; sulbaktam 250 mg,25,25,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,serb inj 750 mg,extracted; verify source before clinical use
+ampisilin + sulbaktam,serb inj 1.500 mg,ampisilin 1.000 mg; sulbaktam 500 mg,25,25,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,serb inj 1.500 mg,extracted; verify source before clinical use
+sefoperazon + sulbaktam,serb inj 1.000 mg,sefoperazon 500 mg; sulbaktam 500 mg,26,25,6.2.1. Beta laktam,,√,kombinasi KDT/FDC mengandung:,serb inj 1.000 mg,extracted; verify source before clinical use
+prokain benzilpenisilin,inj 3 juta IU (i.m.),,26,26,6.2.1. Beta laktam,√,√,prokain benzilpenisilin,inj 3 juta IU (i.m.),extracted; verify source before clinical use
+sefadroksil,kaps 250 mg,,26,26,6.2.1. Beta laktam,√,√,sefadroksil,kaps 250 mg,extracted; verify source before clinical use
+sefadroksil,kaps 500 mg,,26,26,6.2.1. Beta laktam,√,√,sefadroksil,kaps 500 mg,extracted; verify source before clinical use
+sefadroksil,drops 150 mg/mL,,26,26,6.2.1. Beta laktam,√,√,sefadroksil,drops 150 mg/mL,extracted; verify source before clinical use
+sefadroksil,sir kering 125 mg/5 mL,,26,26,6.2.1. Beta laktam,√,√,sefadroksil,sir kering 125 mg/5 mL,extracted; verify source before clinical use
+sefadroksil,sir kering 250 mg/5 mL,,26,26,6.2.1. Beta laktam,√,√,sefadroksil,sir kering 250 mg/5 mL,extracted; verify source before clinical use
+sefaleksin,kaps 500 mg,,26,26,6.2.1. Beta laktam,,√,sefaleksin,kaps 500 mg,extracted; verify source before clinical use
+sefazolin,inj 1.000 mg,,26,26,6.2.1. Beta laktam,,√,sefazolin,inj 1.000 mg,extracted; verify source before clinical use
+sefepim,serb inj 1.000 mg,,27,27,6.2.1. Beta laktam,,√,sefepim,serb inj 1.000 mg,extracted; verify source before clinical use
+sefiksim,tab/kaps 100 mg,,27,27,6.2.1. Beta laktam,,√,sefiksim,tab/kaps 100 mg,extracted; verify source before clinical use
+sefiksim,tab/kaps 200 mg,,27,27,6.2.1. Beta laktam,,√,sefiksim,tab/kaps 200 mg,extracted; verify source before clinical use
+sefiksim,sir 100 mg/5 mL,,27,27,6.2.1. Beta laktam,,√,sefiksim,sir 100 mg/5 mL,extracted; verify source before clinical use
+sefoperazon,serb inj 1.000 mg,,27,27,6.2.1. Beta laktam,,√,sefoperazon,serb inj 1.000 mg,extracted; verify source before clinical use
+sefotaksim,serb inj 500 mg,,28,28,6.2.1. Beta laktam,,√,sefotaksim,serb inj 500 mg,extracted; verify source before clinical use
+sefotaksim,serb inj 1.000 mg,,28,28,6.2.1. Beta laktam,,√,sefotaksim,serb inj 1.000 mg,extracted; verify source before clinical use
+sefpirom,serb inj 1.000 mg,,28,28,6.2.1. Beta laktam,,√,sefpirom,serb inj 1.000 mg,extracted; verify source before clinical use
+seftazidim,serb inj 1.000 mg,,28,28,6.2.1. Beta laktam,,√,seftazidim,serb inj 1.000 mg,extracted; verify source before clinical use
+seftriakson,inj 1.000 mg,,29,28,6.2.1. Beta laktam,,√,seftriakson,inj 1.000 mg,extracted; verify source before clinical use
+sefuroksim,tab sal selaput 250 mg,,29,29,6.2.1. Beta laktam,,√,sefuroksim,tab sal selaput 250 mg,extracted; verify source before clinical use
+sefuroksim,tab sal selaput 500 mg,,29,29,6.2.1. Beta laktam,,√,sefuroksim,tab sal selaput 500 mg,extracted; verify source before clinical use
+sefuroksim,serb inj 750 mg,,29,29,6.2.1. Beta laktam,,√,sefuroksim,serb inj 750 mg,extracted; verify source before clinical use
+doksisiklin,kaps 50 mg,,29,29,6.2.2.1 Tetrasiklin,,√,doksisiklin,kaps 50 mg,extracted; verify source before clinical use
+doksisiklin,kaps 100 mg,,29,29,6.2.2.1 Tetrasiklin,√,√,doksisiklin,kaps 100 mg,extracted; verify source before clinical use
+oksitetrasiklin,inj 50 mg/mL (i.m.),,29,29,6.2.2.1 Tetrasiklin,,√,oksitetrasiklin,inj 50 mg/mL (i.m.),extracted; verify source before clinical use
+tetrasiklin,kaps 250 mg,,29,29,6.2.2.1 Tetrasiklin,√,√,tetrasiklin,kaps 250 mg,extracted; verify source before clinical use
+tetrasiklin,kaps 500 mg,,29,29,6.2.2.1 Tetrasiklin,√,√,tetrasiklin,kaps 500 mg,extracted; verify source before clinical use
+kloramfenikol,kaps 250 mg,,29,29,6.2.2.2 Kloramfenikol,√,√,kloramfenikol,kaps 250 mg,extracted; verify source before clinical use
+kloramfenikol,kaps 500 mg,,30,29,6.2.2.2 Kloramfenikol,,√,kloramfenikol,kaps 500 mg,extracted; verify source before clinical use
+kloramfenikol,susp 125 mg/5 mL,,30,29,6.2.2.2 Kloramfenikol,√,√,kloramfenikol,susp 125 mg/5 mL,extracted; verify source before clinical use
+kloramfenikol,inj 1.000 mg,,30,29,6.2.2.2 Kloramfenikol,"√, PP",√,kloramfenikol,inj 1.000 mg,extracted; verify source before clinical use
+kotrimoksazol (dewasa),tab 400/80 mg,,30,30,6.2.2.3 Sulfametoksazol-Trimetoprim,√,√,kotrimoksazol (dewasa),tab 400/80 mg,extracted; verify source before clinical use
+kotrimoksazol forte (dewasa),tab 800/160 mg,,30,30,6.2.2.3 Sulfametoksazol-Trimetoprim,√,√,kotrimoksazol forte (dewasa),tab 800/160 mg,extracted; verify source before clinical use
+kotrimoksazol,susp 200/40 mg per 5 mL,,31,30,6.2.2.3 Sulfametoksazol-Trimetoprim,√,√,kotrimoksazol,susp 200/40 mg per 5 mL,extracted; verify source before clinical use
+azitromisin,tab 250 mg,,31,31,6.2.2.4 Makrolid,,√,azitromisin,tab 250 mg,extracted; verify source before clinical use
+azitromisin,tab sal selaput 500 mg,,31,31,6.2.2.4 Makrolid,,√,azitromisin,tab sal selaput 500 mg,extracted; verify source before clinical use
+azitromisin,sir kering 200 mg/5 mL,,31,31,6.2.2.4 Makrolid,,√,azitromisin,sir kering 200 mg/5 mL,extracted; verify source before clinical use
+azitromisin,serb inj 500 mg,,31,31,6.2.2.4 Makrolid,,√,azitromisin,serb inj 500 mg,extracted; verify source before clinical use
+eritromisin,tab/kaps 250 mg,,31,31,6.2.2.4 Makrolid,√,√,eritromisin,tab/kaps 250 mg,extracted; verify source before clinical use
+eritromisin,tab/kaps 500 mg,,31,31,6.2.2.4 Makrolid,√,√,eritromisin,tab/kaps 500 mg,extracted; verify source before clinical use
+eritromisin,sir kering 200 mg/5 mL,,31,31,6.2.2.4 Makrolid,√,√,eritromisin,sir kering 200 mg/5 mL,extracted; verify source before clinical use
+klaritromisin,tab sal selaput 500 mg,,31,31,6.2.2.4 Makrolid,,√,klaritromisin,tab sal selaput 500 mg,extracted; verify source before clinical use
+klaritromisin,sir kering 125 mg/5 mL,,31,31,6.2.2.4 Makrolid,,√,klaritromisin,sir kering 125 mg/5 mL,extracted; verify source before clinical use
+klaritromisin,sir kering 250 mg/5 mL,,32,31,6.2.2.4 Makrolid,,√,klaritromisin,sir kering 250 mg/5 mL,extracted; verify source before clinical use
+spiramisin,tab sal selaput 500 mg,,32,32,6.2.2.4 Makrolid,,√,spiramisin,tab sal selaput 500 mg,extracted; verify source before clinical use
+amikasin,inj 250 mg/mL,,32,32,6.2.2.5 Aminoglikosida,,√,amikasin,inj 250 mg/mL,extracted; verify source before clinical use
+gentamisin,inj 40 mg/mL,,32,32,6.2.2.5 Aminoglikosida,,√,gentamisin,inj 40 mg/mL,extracted; verify source before clinical use
+streptomisin,serb inj 1.000 mg,,32,32,6.2.2.5 Aminoglikosida,√,√,streptomisin,serb inj 1.000 mg,extracted; verify source before clinical use
+levofloksasin,tab sal selaput 500 mg,,32,32,6.2.2.6 Kuinolon,,√,levofloksasin,tab sal selaput 500 mg,extracted; verify source before clinical use
+levofloksasin,inf 5 mg/mL,,32,32,6.2.2.6 Kuinolon,,√,levofloksasin,inf 5 mg/mL,extracted; verify source before clinical use
+moksifloksasin,tab sal selaput 400 mg,,32,32,6.2.2.6 Kuinolon,,√,moksifloksasin,tab sal selaput 400 mg,extracted; verify source before clinical use
+moksifloksasin,"inf 1,6 mg/mL",,32,32,6.2.2.6 Kuinolon,,√,moksifloksasin,"inf 1,6 mg/mL",extracted; verify source before clinical use
+ofloksasin,tab sal selaput 200 mg,,33,32,6.2.2.6 Kuinolon,,√,ofloksasin,tab sal selaput 200 mg,extracted; verify source before clinical use
+ofloksasin,tab sal selaput 400 mg,,33,32,6.2.2.6 Kuinolon,,√,ofloksasin,tab sal selaput 400 mg,extracted; verify source before clinical use
+siprofloksasin,tab 500 mg,,33,33,6.2.2.6 Kuinolon,√,√,siprofloksasin,tab 500 mg,extracted; verify source before clinical use
+siprofloksasin,inf 2 mg/mL,,33,33,6.2.2.6 Kuinolon,,√,siprofloksasin,inf 2 mg/mL,extracted; verify source before clinical use
+klindamisin,kaps 150 mg,,33,33,6.2.2.7 Linkosamid,√,√,klindamisin,kaps 150 mg,extracted; verify source before clinical use
+klindamisin,kaps 300 mg,,33,33,6.2.2.7 Linkosamid,√,√,klindamisin,kaps 300 mg,extracted; verify source before clinical use
+meropenem,serb inj 500 mg,,34,34,6.2.2.8 Lain–Lain,,√,meropenem,serb inj 500 mg,extracted; verify source before clinical use
+meropenem,serb inj 1.000 mg,,34,34,6.2.2.8 Lain–Lain,,√,meropenem,serb inj 1.000 mg,extracted; verify source before clinical use
+metronidazol,tab 250 mg,,35,35,6.2.2.8 Lain–Lain,√,√,metronidazol,tab 250 mg,extracted; verify source before clinical use
+metronidazol,tab 500 mg,,35,35,6.2.2.8 Lain–Lain,√,√,metronidazol,tab 500 mg,extracted; verify source before clinical use
+metronidazol,susp 125 mg/5 mL,,35,35,6.2.2.8 Lain–Lain,√,√,metronidazol,susp 125 mg/5 mL,extracted; verify source before clinical use
+metronidazol,inf 5 mg/mL,,36,35,6.2.2.8 Lain–Lain,,√,metronidazol,inf 5 mg/mL,extracted; verify source before clinical use
+metronidazol,sup 500 mg,,36,35,6.2.2.8 Lain–Lain,,√,metronidazol,sup 500 mg,extracted; verify source before clinical use
+metronidazol,ovula 500 mg,,36,35,6.2.2.8 Lain–Lain,,√,metronidazol,ovula 500 mg,extracted; verify source before clinical use
+pirimetamin,tab 25 mg,,36,36,6.2.2.8 Lain–Lain,,√,pirimetamin,tab 25 mg,extracted; verify source before clinical use
+sulfadiazin,tab 500 mg,,36,36,6.2.2.8 Lain–Lain,,√,sulfadiazin,tab 500 mg,extracted; verify source before clinical use
+vankomisin,inj 500 mg,,36,36,6.2.2.8 Lain–Lain,,√,vankomisin,inj 500 mg,extracted; verify source before clinical use
+dapson,tab 100 mg,,36,36,6.3.1 Antilepra,√,√,dapson,tab 100 mg,extracted; verify source before clinical use
+klofazimin,kaps dalam minyak 50 mg,,36,36,6.3.1 Antilepra,√,√,klofazimin,kaps dalam minyak 50 mg,extracted; verify source before clinical use
+klofazimin,kaps dalam minyak 100 mg,,37,36,6.3.1 Antilepra,√,√,klofazimin,kaps dalam minyak 100 mg,extracted; verify source before clinical use
+klaritromisin,tab sal selaput 500 mg,,40,39,6.3.1 Antilepra,,√,klaritromisin [P],tab sal selaput 500 mg,extracted; verify source before clinical use
+minosiklin,kaps 100 mg,,40,40,6.3.1 Antilepra,,√,[P] minosiklin,kaps 100 mg,extracted; verify source before clinical use
+ofloksasin,tab sal selaput 400 mg,,41,41,6.3.1 Antilepra,,√,ofloksasin [P],tab sal selaput 400 mg,extracted; verify source before clinical use
+rifampisin,kaps 300 mg,,41,41,6.3.1 Antilepra,√,√,rifampisin [P],kaps 300 mg,extracted; verify source before clinical use
+rifampisin,tab 450 mg,,41,41,6.3.1 Antilepra,,√,rifampisin [P],tab 450 mg,extracted; verify source before clinical use
+rifampisin,tab 600 mg,,41,41,6.3.1 Antilepra,,√,rifampisin [P],tab 600 mg,extracted; verify source before clinical use
+azitromisin,tab sal selaput 500 mg,,42,41,6.3.2 Antiframbusia,√,√,[P] azitromisin,tab sal selaput 500 mg,extracted; verify source before clinical use
+amikasin,inj 500 mg,,42,42,6.3.3 Antituberkulosis,,√,[P] amikasin,inj 500 mg,extracted; verify source before clinical use
+bedakuilin fumarat,tab 100 mg,,43,42,6.3.3 Antituberkulosis,,√,[P] bedakuilin fumarat,tab 100 mg,extracted; verify source before clinical use
+delamanid,tab 50 mg,,43,43,6.3.3 Antituberkulosis,,√,[P] delamanid,tab 50 mg,extracted; verify source before clinical use
+etambutol,tab 250 mg,,43,43,6.3.3 Antituberkulosis,,√,[P] etambutol,tab 250 mg,extracted; verify source before clinical use
+etambutol,tab 400 mg,,43,43,6.3.3 Antituberkulosis,,√,[P] etambutol,tab 400 mg,extracted; verify source before clinical use
+etambutol,tab 500 mg,,43,43,6.3.3 Antituberkulosis,,√,[P] etambutol,tab 500 mg,extracted; verify source before clinical use
+isoniazid,tab 100 mg,,43,43,6.3.3 Antituberkulosis,√,√,isoniazid [P],tab 100 mg,extracted; verify source before clinical use
+isoniazid,tab 300 mg,,43,43,6.3.3 Antituberkulosis,√,√,isoniazid [P],tab 300 mg,extracted; verify source before clinical use
+isoniazid + rifapentin,tab (isoniazid 300 mg; rifapentin 300 mg),isoniazid 300 mg; rifapentin 300 mg,44,44,6.3.3 Antituberkulosis,√,√,[P] kombinasi KDT/FDC mengandung:,tab (isoniazid 300 mg; rifapentin 300 mg),extracted; verify source before clinical use
+OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg),rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg,44,44,6.3.3 Antituberkulosis,√,√,OAT KDT Kategori 1 [P],tab (rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg),extracted; verify source before clinical use
+OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 75 mg),rifampisin 150 mg; isoniazid 75 mg,45,44,6.3.3 Antituberkulosis,√,√,OAT KDT Kategori 1 [P],tab (rifampisin 150 mg; isoniazid 75 mg),extracted; verify source before clinical use
+OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg),rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg,45,45,6.3.3 Antituberkulosis,√,√,[P] OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 75 mg; pirazinamid 400 mg; etambutol 275 mg),extracted; verify source before clinical use
+OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 150 mg),rifampisin 150 mg; isoniazid 150 mg,45,45,6.3.3 Antituberkulosis,√,√,[P] OAT KDT Kategori 1,tab (rifampisin 150 mg; isoniazid 150 mg),extracted; verify source before clinical use
+OAT KDT Kategori Anak,tab (rifampisin 75 mg; isoniazid 50 mg; pirazinamid 150 mg),rifampisin 75 mg; isoniazid 50 mg; pirazinamid 150 mg,46,45,6.3.3 Antituberkulosis,√,√,[P] OAT KDT Kategori Anak,tab (rifampisin 75 mg; isoniazid 50 mg; pirazinamid 150 mg),extracted; verify source before clinical use
+OAT KDT Kategori Anak,tab (rifampisin 75 mg; isoniazid 50 mg),rifampisin 75 mg; isoniazid 50 mg,46,45,6.3.3 Antituberkulosis,√,√,[P] OAT KDT Kategori Anak,tab (rifampisin 75 mg; isoniazid 50 mg),extracted; verify source before clinical use
+pirazinamid,tab 500 mg,,48,48,6.3.3 Antituberkulosis,,√,[P] pirazinamid,tab 500 mg,extracted; verify source before clinical use
+rifapentin,tab 150 mg,,48,48,6.3.3 Antituberkulosis,√,√,[P] rifapentin,tab 150 mg,extracted; verify source before clinical use
+streptomisin,serb inj 1.000 mg,,49,48,6.3.3 Antituberkulosis,√,√,[P] streptomisin,serb inj 1.000 mg,extracted; verify source before clinical use
+asam pipemidat,kaps 400 mg,,49,49,6.3.4 Antiseptik Saluran kemih,,√,asam pipemidat,kaps 400 mg,extracted; verify source before clinical use
+fosfomisin trometamol,granula 3 g,,49,49,6.3.4 Antiseptik Saluran kemih,,√,fosfomisin trometamol,granula 3 g,extracted; verify source before clinical use
+metenamin mandelat (heksamin mandelat),tab sal enterik 500 mg,,49,49,6.3.4 Antiseptik Saluran kemih,√,√,metenamin mandelat (heksamin mandelat),tab sal enterik 500 mg,extracted; verify source before clinical use
+amfoterisin B,inj 5 mg/mL (i.v.),,49,49,6.4.1 Antifungi Sistemik,,√,amfoterisin B,inj 5 mg/mL (i.v.),extracted; verify source before clinical use
+amfoterisin B,inj 50 mg,,49,49,6.4.1 Antifungi Sistemik,,√,amfoterisin B,inj 50 mg [P],extracted; verify source before clinical use
+flukonazol,kaps 50 mg,,50,50,6.4.1 Antifungi Sistemik,,√,flukonazol,kaps 50 mg,extracted; verify source before clinical use
+flukonazol,kaps 150 mg,,50,50,6.4.1 Antifungi Sistemik,,√,flukonazol,kaps 150 mg,extracted; verify source before clinical use
+flukonazol,inf 2 mg/mL,,50,50,6.4.1 Antifungi Sistemik,,√,flukonazol,inf 2 mg/mL,extracted; verify source before clinical use
+griseofulvin,tab 125 mg,,50,50,6.4.1 Antifungi Sistemik,√,√,griseofulvin,tab 125 mg,extracted; verify source before clinical use
+griseofulvin,tab 250 mg,,50,50,6.4.1 Antifungi Sistemik,√,√,griseofulvin,tab 250 mg,extracted; verify source before clinical use
+griseofulvin,tab 500 mg,,50,50,6.4.1 Antifungi Sistemik,√,√,griseofulvin,tab 500 mg,extracted; verify source before clinical use
+itrakonazol,kaps 100 mg,,51,50,6.4.1 Antifungi Sistemik,,√,itrakonazol,kaps 100 mg,extracted; verify source before clinical use
+ketokonazol,tab 200 mg,,51,51,6.4.1 Antifungi Sistemik,√,√,ketokonazol,tab 200 mg,extracted; verify source before clinical use
+mikafungin,serb inj 50 mg,,51,51,6.4.1 Antifungi Sistemik,,√,mikafungin,serb inj 50 mg,extracted; verify source before clinical use
+nistatin,tab 500.000 IU,,51,51,6.4.1 Antifungi Sistemik,√,√,nistatin,tab 500.000 IU,extracted; verify source before clinical use
+nistatin,susp 100.000 IU/mL,,51,51,6.4.1 Antifungi Sistemik,√,√,nistatin,susp 100.000 IU/mL,extracted; verify source before clinical use
+terbinafin,tab 250 mg,,51,51,6.4.1 Antifungi Sistemik,,√,terbinafin,tab 250 mg,extracted; verify source before clinical use
+vorikonazol,tab sal selaput 200 mg,,51,51,6.4.1 Antifungi Sistemik,,√,vorikonazol,tab sal selaput 200 mg,extracted; verify source before clinical use
+vorikonazol,inj 200 mg,,51,51,6.4.1 Antifungi Sistemik,,√,vorikonazol,inj 200 mg,extracted; verify source before clinical use
+metronidazol,tab 250 mg,,51,51,6.5.1 Antiamubiasis dan Antigiardiasis,√,√,metronidazol,tab 250 mg,extracted; verify source before clinical use
+metronidazol,tab 500 mg,,52,51,6.5.1 Antiamubiasis dan Antigiardiasis,√,√,metronidazol,tab 500 mg,extracted; verify source before clinical use
+metronidazol,susp 125 mg/5 mL,,52,51,6.5.1 Antiamubiasis dan Antigiardiasis,√,√,metronidazol,susp 125 mg/5 mL,extracted; verify source before clinical use
+metronidazol,inf 5 mg/mL,,52,51,6.5.1 Antiamubiasis dan Antigiardiasis,,√,metronidazol,inf 5 mg/mL,extracted; verify source before clinical use
+artesunat,inj 60 mg (i.v./i.m.),,52,52,6.5.2 Antimalaria,√,√,[P] artesunat,inj 60 mg (i.v./i.m.),extracted; verify source before clinical use
+doksisiklin,kaps 100 mg,,52,52,6.5.2 Antimalaria,√,√,[P] doksisiklin,kaps 100 mg,extracted; verify source before clinical use
+artemether + lumefantrin,tab (artemether 20 mg; lumefantrin 120 mg),artemether 20 mg; lumefantrin 120 mg,52,52,6.5.2 Antimalaria,√,√,kombinasi KDT/FDC mengandung: [P],tab (artemether 20 mg; lumefantrin 120 mg),extracted; verify source before clinical use
+dihidroartemisinin + piperakuin,tab dispersible (dihidroartemisinin 20 mg; piperakuin 160 mg),dihidroartemisinin 20 mg; piperakuin 160 mg,52,52,6.5.2 Antimalaria,√,√,[P] kombinasi KDT/FDC mengandung:,tab dispersible (dihidroartemisinin 20 mg; piperakuin 160 mg),extracted; verify source before clinical use
+dihidroartemisinin + piperakuin,tab (dihidroartemisinin 40 mg; piperakuin 320 mg),dihidroartemisinin 40 mg; piperakuin 320 mg,52,52,6.5.2 Antimalaria,√,√,[P] kombinasi KDT/FDC mengandung:,tab (dihidroartemisinin 40 mg; piperakuin 320 mg),extracted; verify source before clinical use
+kuinin,tab 200 mg,,52,52,6.5.2 Antimalaria,√,√,kuinin [P],tab 200 mg,extracted; verify source before clinical use
+kuinin,inj 25% (i.v.),,53,52,6.5.2 Antimalaria,,√,kuinin [P],inj 25% (i.v.),extracted; verify source before clinical use
+primakuin,tab 15 mg,,53,53,6.5.2 Antimalaria,√,√,primakuin [P],tab 15 mg,extracted; verify source before clinical use
+asiklovir,tab 200 mg,,53,53,6.6.1 Antiherpes,√,√,asiklovir,tab 200 mg,extracted; verify source before clinical use
+asiklovir,tab 400 mg,,53,53,6.6.1 Antiherpes,√,√,asiklovir,tab 400 mg,extracted; verify source before clinical use
+asiklovir,serb inj 250 mg,,53,53,6.6.1 Antiherpes,,√,asiklovir,serb inj 250 mg,extracted; verify source before clinical use
+valasiklovir,tab 500 mg,,53,53,6.6.1 Antiherpes,,√,valasiklovir,tab 500 mg,extracted; verify source before clinical use
+gansiklovir,serb inj 500 mg,,53,53,6.6.2 Anti Sitomegalovirus (CMV),,√,gansiklovir,serb inj 500 mg,extracted; verify source before clinical use
+valgansiklovir,tab sal 450 mg,,54,53,6.6.2 Anti Sitomegalovirus (CMV),,√,valgansiklovir,tab sal 450 mg,extracted; verify source before clinical use
+abakavir,tab 300 mg,,54,54,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,,√,[P] abakavir,tab 300 mg,extracted; verify source before clinical use
+abakavir + lamivudin,tab dispersible (abakavir 120 mg; lamivudin 60 mg),abakavir 120 mg; lamivudin 60 mg,54,54,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab dispersible (abakavir 120 mg; lamivudin 60 mg),extracted; verify source before clinical use
+tenofovir disoproksil fumarat + emtrisitabin,tab (tenofovir disoproksil fumarat 300 mg; emtrisitabin 200 mg),tenofovir disoproksil fumarat 300 mg; emtrisitabin 200 mg,55,54,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,kombinasi KDT/FDC mengandung: [P],tab (tenofovir 300 mg disoproksil fumarat; emtrisitabin 200 mg),extracted; verify source before clinical use
+tenofovir disoproksil fumarat + lamivudin,tab (tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg),tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg,56,55,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab (tenofovir 300 mg disoproksil fumarat; lamivudin 300 mg),extracted; verify source before clinical use
+zidovudin + lamivudin,tab dispersible (zidovudin 60 mg; lamivudin 30 mg),zidovudin 60 mg; lamivudin 30 mg,56,56,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab dispersible (zidovudin 60 mg; lamivudin 30 mg),extracted; verify source before clinical use
+zidovudin + lamivudin,tab (zidovudin 300 mg; lamivudin 150 mg),zidovudin 300 mg; lamivudin 150 mg,57,56,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab (zidovudin 300 mg; lamivudin 150 mg),extracted; verify source before clinical use
+lamivudin,tab 150 mg,,57,57,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,lamivudin [P],tab 150 mg,extracted; verify source before clinical use
+tenofovir disoproksil fumarat,tab 300 mg,,57,57,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] tenofovir disoproksil fumarat,tab 300 mg,extracted; verify source before clinical use
+zidovudin,kaps 100 mg,,57,57,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] zidovudin,kaps 100 mg,extracted; verify source before clinical use
+zidovudin,sir 50 mg /5 mL,,57,57,6.6.3.1 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] zidovudin,sir 50 mg /5 mL,extracted; verify source before clinical use
+efavirenz,tab/kaps 200 mg,,58,58,6.6.3.2 Non Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] efavirenz,tab/kaps 200 mg,extracted; verify source before clinical use
+efavirenz,tab/kaps 600 mg,,58,58,6.6.3.2 Non Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] efavirenz,tab/kaps 600 mg,extracted; verify source before clinical use
+nevirapin,tab 200 mg,,58,58,6.6.3.2 Non Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] nevirapin,tab 200 mg,extracted; verify source before clinical use
+nevirapin,sir 10 mg/mL,,58,58,6.6.3.2 Non Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] nevirapin,sir 10 mg/mL,extracted; verify source before clinical use
+tenofovir disoproksil fumarat + lamivudin + efavirenz,tab (tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg; efavirenz 600 mg),tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg; efavirenz 600 mg,59,59,6.6.3.3 Nucleoside Reverse Transcriptase Inhibitor Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab (tenofovir 300 mg disoproksil fumarat; lamivudin 300 mg; efavirenz 600 mg),extracted; verify source before clinical use
+zidovudin + lamivudin + nevirapin,tab dispersible (zidovudin 60 mg; lamivudin 30 mg; nevirapin 50 mg),zidovudin 60 mg; lamivudin 30 mg; nevirapin 50 mg,60,59,6.6.3.3 Nucleoside Reverse Transcriptase Inhibitor Transcriptase Inhibitor,,√,kombinasi KDT/FDC (anak) [P] mengandung:,tab dispersible (zidovudin 60 mg; lamivudin 30 mg; nevirapin 50 mg),extracted; verify source before clinical use
+lopinavir + ritonavir,tab (lopinavir 100 mg; ritonavir 25 mg),lopinavir 100 mg; ritonavir 25 mg,60,60,6.6.3.4 Protease Inhibitor,√,√,kombinasi KDT/FDC (LPV/r) mengandung: [P],tab (lopinavir 100 mg; ritonavir 25 mg),extracted; verify source before clinical use
+lopinavir + ritonavir,granul (lopinavir 40 mg; ritonavir 10 mg),lopinavir 40 mg; ritonavir 10 mg,61,61,6.6.3.4 Protease Inhibitor,√,√,kombinasi KDT/FDC (LPV/r) [P] mengandung:,granul (lopinavir 40 mg; ritonavir 10 mg),extracted; verify source before clinical use
+lopinavir + ritonavir,tab (lopinavir 200 mg; ritonavir 50 mg),lopinavir 200 mg; ritonavir 50 mg,62,61,6.6.3.4 Protease Inhibitor,√,√,kombinasi KDT/FDC (LPV/r) [P] mengandung:,tab (lopinavir 200 mg; ritonavir 50 mg),extracted; verify source before clinical use
+dolutegravir,tab 10 mg,,62,62,6.6.3.5 Integrase Inhibitor,√,√,[P] dolutegravir,tab 10 mg,extracted; verify source before clinical use
+dolutegravir,tab 50 mg,,62,62,6.6.3.5 Integrase Inhibitor,√,√,[P] dolutegravir,tab 50 mg,extracted; verify source before clinical use
+tenofovir disoproksil fumarat + lamivudin + dolutegravir,tab (tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg; dolutegravir 50 mg),tenofovir disoproksil fumarat 300 mg; lamivudin 300 mg; dolutegravir 50 mg,63,62,6.6.3.6 Nucleoside Reverse Transcriptase Inhibitor,√,√,[P] kombinasi KDT/FDC mengandung:,tab (tenofovir 300 mg disoproksil fumarat; lamivudin 300 mg; dolutegravir 50 mg),extracted; verify source before clinical use
+daklatasvir,tab sal selaput 30 mg,,63,63,6.6.4 Antihepatitis,,√,[P] daklatasvir,tab sal selaput 30 mg,extracted; verify source before clinical use
+daklatasvir,tab sal selaput 60 mg,,64,63,6.6.4 Antihepatitis,,√,[P] daklatasvir,tab sal selaput 60 mg,extracted; verify source before clinical use
+entekavir,"tab sal selaput 0,5 mg",,64,64,6.6.4 Antihepatitis,,√,entekavir,"tab sal selaput 0,5 mg",extracted; verify source before clinical use
+entekavir,tab sal selaput 1 mg,,64,64,6.6.4 Antihepatitis,,√,entekavir,tab sal selaput 1 mg,extracted; verify source before clinical use
+sofosbuvir + daklatasvir,tab (sofosbuvir 400 mg; daklatasvir 60 mg),sofosbuvir 400 mg; daklatasvir 60 mg,65,64,6.6.4 Antihepatitis,,√,[P] kombinasi KDT/FDC mengandung:,tab (sofosbuvir 400 mg; daklatasvir 60 mg),extracted; verify source before clinical use
+sofosbuvir + velpatasvir,tab sal selaput (sofosbuvir 400 mg; velpatasvir 100 mg),sofosbuvir 400 mg; velpatasvir 100 mg,66,65,6.6.4 Antihepatitis,,√,kombinasi KDT/FDC mengandung:,tab sal selaput (sofosbuvir 400 mg; velpatasvir 100 mg),extracted; verify source before clinical use
+lamivudin,tab 100 mg,,67,66,6.6.4 Antihepatitis,,√,lamivudin,tab 100 mg,extracted; verify source before clinical use
+pegylated interferon alfa-2a,"inj 135 mcg/0,5 mL",,67,67,6.6.4 Antihepatitis,,√,pegylated interferon alfa-2a,"inj 135 mcg/0,5 mL",extracted; verify source before clinical use
+pegylated interferon alfa-2a,"inj 180 mcg/0,5 mL",,67,67,6.6.4 Antihepatitis,,√,pegylated interferon alfa-2a,"inj 180 mcg/0,5 mL",extracted; verify source before clinical use
+sofosbuvir,tab sal selaput 400 mg,,68,67,6.6.4 Antihepatitis,,√,[P] sofosbuvir,tab sal selaput 400 mg,extracted; verify source before clinical use
+telbivudin,tab 600 mg,,68,68,6.6.4 Antihepatitis,,√,telbivudin,tab 600 mg,extracted; verify source before clinical use
+tenofovir alafenamid fumarat,tab sal selaput 25 mg,,69,69,6.6.4 Antihepatitis,,√,tenofovir alafenamid fumarat,tab sal selaput 25 mg,extracted; verify source before clinical use
+tenofovir disoproksil fumarat,tab sal selaput 300 mg,,69,69,6.6.4 Antihepatitis,,√,tenofovir disoproksil fumarat,tab sal selaput 300 mg,extracted; verify source before clinical use
+molnupiravir,kaps 200 mg,,70,69,6.6.5 Anti Covid-19,√,√,molnupiravir,kaps 200 mg,extracted; verify source before clinical use
+remdesivir,inj 100 mg,,70,70,6.6.5 Anti Covid-19,,√,remdesivir,inj 100 mg,extracted; verify source before clinical use
+propranolol,tab 10 mg,,70,70,7.1.1 Profilaksis,√,√,propranolol,tab 10 mg,extracted; verify source before clinical use
+propranolol,tab 40 mg,,70,70,7.1.1 Profilaksis,,√,propranolol,tab 40 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 250 mg,,70,70,7.1.1 Profilaksis,,√,valproat,tab lepas lambat 250 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 500 mg,,70,70,7.1.1 Profilaksis,,√,valproat,tab lepas lambat 500 mg,extracted; verify source before clinical use
+ergotamin,tab 1 mg,,71,70,7.1.2 Serangan Akut,√,√,ergotamin,tab 1 mg,extracted; verify source before clinical use
+ergotamin + kafein,tab (ergotamin 1 mg; kafein 100 mg),ergotamin 1 mg; kafein 100 mg,71,71,7.1.2 Serangan Akut,√,√,kombinasi KDT/FDC mengandung:,tab (ergotamin 1 mg; kafein 100 mg),extracted; verify source before clinical use
+betahistin,tab 6 mg,,71,71,7.2 ANTIVERTIGO,√,√,betahistin,tab 6 mg,extracted; verify source before clinical use
+betahistin,tab 24 mg,,71,71,7.2 ANTIVERTIGO,,√,betahistin,tab 24 mg,extracted; verify source before clinical use
+bendamustin,serb inj 25 mg,,72,71,8.1.1 Alkilator,,√,[Ca] bendamustin,serb inj 25 mg,extracted; verify source before clinical use
+bendamustin,serb inj 100 mg,,72,71,8.1.1 Alkilator,,√,[Ca] bendamustin,serb inj 100 mg,extracted; verify source before clinical use
+busulfan,tab 2 mg,,72,72,8.1.1 Alkilator,,√,[Ca] busulfan,tab 2 mg,extracted; verify source before clinical use
+busulfan,inj 6 mg/mL,,72,72,8.1.1 Alkilator,,√,[Ca] busulfan,inj 6 mg/mL,extracted; verify source before clinical use
+dakarbazin,inj 100 mg,,73,72,8.1.1 Alkilator,,√,[Ca] dakarbazin,inj 100 mg,extracted; verify source before clinical use
+dakarbazin,inj 200 mg,,73,72,8.1.1 Alkilator,,√,[Ca] dakarbazin,inj 200 mg,extracted; verify source before clinical use
+ifosfamid,inj 500 mg,,73,73,8.1.1 Alkilator,,√,[Ca] ifosfamid,inj 500 mg,extracted; verify source before clinical use
+ifosfamid,inj 1.000 mg,,73,73,8.1.1 Alkilator,,√,[Ca] ifosfamid,inj 1.000 mg,extracted; verify source before clinical use
+ifosfamid,inj 2.000 mg,,73,73,8.1.1 Alkilator,,√,[Ca] ifosfamid,inj 2.000 mg,extracted; verify source before clinical use
+klorambusil,tab 5 mg,,73,73,8.1.1 Alkilator,,√,[Ca] klorambusil,tab 5 mg,extracted; verify source before clinical use
+melfalan,tab 2 mg,,73,73,8.1.1 Alkilator,,√,[Ca] melfalan,tab 2 mg,extracted; verify source before clinical use
+siklofosfamid,inj 200 mg (i.v.),,73,73,8.1.1 Alkilator,,√,[Ca] siklofosfamid,inj 200 mg (i.v.),extracted; verify source before clinical use
+siklofosfamid,inj 500 mg (i.v.),,73,73,8.1.1 Alkilator,,√,[Ca] siklofosfamid,inj 500 mg (i.v.),extracted; verify source before clinical use
+siklofosfamid,inj 1.000 mg (i.v.),,73,73,8.1.1 Alkilator,,√,[Ca] siklofosfamid,inj 1.000 mg (i.v.),extracted; verify source before clinical use
+temozolomid,kaps 20 mg,,73,73,8.1.1 Alkilator,,√,temozolomid [Ca],kaps 20 mg,extracted; verify source before clinical use
+temozolomid,kaps 100 mg,,73,73,8.1.1 Alkilator,,√,temozolomid [Ca],kaps 100 mg,extracted; verify source before clinical use
+fludarabin,tab sal 10 mg,,74,74,8.1.2 Antimetabolit,,√,fludarabin [Ca],tab sal 10 mg,extracted; verify source before clinical use
+fludarabin,serb inj 50 mg,,74,74,8.1.2 Antimetabolit,,√,fludarabin [Ca],serb inj 50 mg,extracted; verify source before clinical use
+fluorourasil,inj 50 mg/mL,,74,74,8.1.2 Antimetabolit,,√,[Ca] fluorourasil,inj 50 mg/mL,extracted; verify source before clinical use
+gemsitabin,inj 200 mg,,75,75,8.1.2 Antimetabolit,,√,gemsitabin [Ca],inj 200 mg,extracted; verify source before clinical use
+gemsitabin,inj 1.000 mg,,75,75,8.1.2 Antimetabolit,,√,gemsitabin [Ca],inj 1.000 mg,extracted; verify source before clinical use
+kapesitabin,tab sal 500 mg,,76,75,8.1.2 Antimetabolit,,√,[Ca] kapesitabin,tab sal 500 mg,extracted; verify source before clinical use
+merkaptopurin,tab 50 mg,,76,76,8.1.2 Antimetabolit,,√,[Ca] merkaptopurin,tab 50 mg,extracted; verify source before clinical use
+metotreksat,"tab 2,5 mg",,76,76,8.1.2 Antimetabolit,,√,[Ca] metotreksat,"tab 2,5 mg",extracted; verify source before clinical use
+metotreksat,"inj 2,5 mg/mL",,76,76,8.1.2 Antimetabolit,,√,[Ca] metotreksat,"inj 2,5 mg/mL",extracted; verify source before clinical use
+metotreksat,inj 5 mg (i.v./i.m./i.t.),,76,76,8.1.2 Antimetabolit,,√,[Ca] metotreksat,inj 5 mg (i.v./i.m./i.t.),extracted; verify source before clinical use
+metotreksat,inj 10 mg/mL,,77,76,8.1.2 Antimetabolit,,√,[Ca] metotreksat,inj 10 mg/mL,extracted; verify source before clinical use
+metotreksat,inj 25 mg/mL,,77,76,8.1.2 Antimetabolit,,√,[Ca] metotreksat,inj 25 mg/mL,extracted; verify source before clinical use
+pemetreksed,serb inj 100 mg,,78,77,8.1.2 Antimetabolit,,√,[Ca] pemetreksed,serb inj 100 mg,extracted; verify source before clinical use
+pemetreksed,serb inj 500 mg,,78,77,8.1.2 Antimetabolit,,√,[Ca] pemetreksed,serb inj 500 mg,extracted; verify source before clinical use
+sitarabin,inj 100 mg/mL,,78,78,8.1.2 Antimetabolit,,√,sitarabin [Ca],inj 100 mg/mL,extracted; verify source before clinical use
+dosetaksel,inj 20 mg,,78,78,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] dosetaksel,inj 20 mg,extracted; verify source before clinical use
+dosetaksel,inj 40 mg,,78,78,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] dosetaksel,inj 40 mg,extracted; verify source before clinical use
+dosetaksel,inj 80 mg,,78,78,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] dosetaksel,inj 80 mg,extracted; verify source before clinical use
+etoposid,inj 20 mg/mL,,79,78,8.1.3 Alkaloid Dan Produk Natural Lain,,√,etoposid [Ca],inj 20 mg/mL,extracted; verify source before clinical use
+irinotekan,inj 20 mg/mL,,79,79,8.1.3 Alkaloid Dan Produk Natural Lain,,√,irinotekan [Ca],inj 20 mg/mL,extracted; verify source before clinical use
+irinotekan,inf 20 mg/mL,,79,79,8.1.3 Alkaloid Dan Produk Natural Lain,,√,irinotekan [Ca],inf 20 mg/mL,extracted; verify source before clinical use
+paklitaksel,inj 6 mg/mL,,79,79,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] paklitaksel,inj 6 mg/mL,extracted; verify source before clinical use
+vinblastin,inj 1 mg/mL,,80,79,8.1.3 Alkaloid Dan Produk Natural Lain,,√,vinblastin [Ca],inj 1 mg/mL,extracted; verify source before clinical use
+vinkristin,inj 1 mg/mL,,80,80,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] vinkristin,inj 1 mg/mL,extracted; verify source before clinical use
+vinorelbin,inj 10 mg/mL,,80,80,8.1.3 Alkaloid Dan Produk Natural Lain,,√,[Ca] vinorelbin,inj 10 mg/mL,extracted; verify source before clinical use
+bleomisin,inj 15 mg,,81,80,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] bleomisin,inj 15 mg,extracted; verify source before clinical use
+daktinomisin,"inj 0,5 mg (i.v.)",,81,81,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] daktinomisin,"inj 0,5 mg (i.v.)",extracted; verify source before clinical use
+daunorubisin,inj 20 mg,,81,81,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] daunorubisin,inj 20 mg,extracted; verify source before clinical use
+doksorubisin,inj 10 mg (i.v.),,82,81,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] doksorubisin,inj 10 mg (i.v.),extracted; verify source before clinical use
+doksorubisin,inj 50 mg (i.v.),,82,81,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] doksorubisin,inj 50 mg (i.v.),extracted; verify source before clinical use
+epirubisin,inj 2 mg/mL,,82,82,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] epirubisin,inj 2 mg/mL,extracted; verify source before clinical use
+epirubisin,serb inj 50 mg,,82,82,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] epirubisin,serb inj 50 mg,extracted; verify source before clinical use
+idarubisin,serb inj 20 mg (i.v.),,82,82,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,idarubisin [Ca],serb inj 20 mg (i.v.),extracted; verify source before clinical use
+mitomisin,serb inj 2 mg,,82,82,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] mitomisin,serb inj 2 mg,extracted; verify source before clinical use
+mitomisin,serb inj 10 mg,,82,82,8.1.4 Antibiotik Sitotoksik Dan Senyawa Sejenis,,√,[Ca] mitomisin,serb inj 10 mg,extracted; verify source before clinical use
+afatinib,tab sal selaput 20 mg,,83,83,8.1.5 Penghambat Protein Kinase,,√,[Ca] afatinib,tab sal selaput 20 mg,extracted; verify source before clinical use
+afatinib,tab sal selaput 30 mg,,84,83,8.1.5 Penghambat Protein Kinase,,√,[Ca] afatinib,tab sal selaput 30 mg,extracted; verify source before clinical use
+afatinib,tab sal selaput 40 mg,,84,83,8.1.5 Penghambat Protein Kinase,,√,[Ca] afatinib,tab sal selaput 40 mg,extracted; verify source before clinical use
+alektinib,kaps 150 mg,,85,84,8.1.5 Penghambat Protein Kinase,,√,[Ca] alektinib,kaps 150 mg,extracted; verify source before clinical use
+erlotinib,tab sal selaput 100 mg,,85,85,8.1.5 Penghambat Protein Kinase,,√,erlotinib [Ca],tab sal selaput 100 mg,extracted; verify source before clinical use
+erlotinib,tab sal selaput 150 mg,,85,85,8.1.5 Penghambat Protein Kinase,,√,erlotinib [Ca],tab sal selaput 150 mg,extracted; verify source before clinical use
+gefitinib,tab 250 mg,,86,85,8.1.5 Penghambat Protein Kinase,,√,gefitinib [Ca],tab 250 mg,extracted; verify source before clinical use
+imatinib mesilat,tab 100 mg,,86,86,8.1.5 Penghambat Protein Kinase,,√,[Ca] imatinib mesilat,tab 100 mg,extracted; verify source before clinical use
+imatinib mesilat,tab 400 mg,,86,86,8.1.5 Penghambat Protein Kinase,,√,[Ca] imatinib mesilat,tab 400 mg,extracted; verify source before clinical use
+lapatinib,tab 250 mg,,87,86,8.1.5 Penghambat Protein Kinase,,√,[Ca] lapatinib,tab 250 mg,extracted; verify source before clinical use
+lenvatinib,kaps 4 mg,,88,87,8.1.5 Penghambat Protein Kinase,,√,lenvatinib [Ca],kaps 4 mg,extracted; verify source before clinical use
+lenvatinib,kaps 10 mg,,88,87,8.1.5 Penghambat Protein Kinase,,√,lenvatinib [Ca],kaps 10 mg,extracted; verify source before clinical use
+nilotinib,kaps 150 mg,,89,89,8.1.5 Penghambat Protein Kinase,,√,[Ca] nilotinib,kaps 150 mg,extracted; verify source before clinical use
+nilotinib,kaps 200 mg,,89,89,8.1.5 Penghambat Protein Kinase,,√,[Ca] nilotinib,kaps 200 mg,extracted; verify source before clinical use
+pazopanib,tab sal selaput 200 mg,,89,89,8.1.5 Penghambat Protein Kinase,,√,[Ca] pazopanib,tab sal selaput 200 mg,extracted; verify source before clinical use
+pazopanib,tab sal selaput 400 mg,,89,89,8.1.5 Penghambat Protein Kinase,,√,[Ca] pazopanib,tab sal selaput 400 mg,extracted; verify source before clinical use
+ponatinib,tab sal selaput 15 mg,,90,89,8.1.5 Penghambat Protein Kinase,,√,ponatinib [Ca],tab sal selaput 15 mg,extracted; verify source before clinical use
+ruksolitinib,tab 5 mg,,90,90,8.1.5 Penghambat Protein Kinase,,√,ruksolitinib [Ca],tab 5 mg,extracted; verify source before clinical use
+ruksolitinib,tab 15 mg,,90,90,8.1.5 Penghambat Protein Kinase,,√,ruksolitinib [Ca],tab 15 mg,extracted; verify source before clinical use
+ruksolitinib,tab 20 mg,,91,90,8.1.5 Penghambat Protein Kinase,,√,ruksolitinib [Ca],tab 20 mg,extracted; verify source before clinical use
+brentuksimab vedotin,serb inj 50 mg,,91,91,8.1.6 Antibodi Monoklonal Dan,,√,[Ca] brentuksimab vedotin,serb inj 50 mg,extracted; verify source before clinical use
+rituksimab,inj 10 mg/mL,,92,91,8.1.6 Antibodi Monoklonal Dan,,√,[Ca] rituksimab,inj 10 mg/mL,extracted; verify source before clinical use
+setuksimab,inj 5 mg/mL,,92,92,8.1.6 Antibodi Monoklonal Dan,,√,setuksimab [Ca],inj 5 mg/mL,extracted; verify source before clinical use
+trastuzumab,serb inj 440 mg,,93,92,8.1.6 Antibodi Monoklonal Dan,,√,[Ca] trastuzumab,serb inj 440 mg,extracted; verify source before clinical use
+asparaginase,inj 10.000 IU,,93,93,8.1.7 Antineoplastik Lain,,√,asparaginase [Ca],inj 10.000 IU,extracted; verify source before clinical use
+bortezomib,serb inj 1 mg,,93,93,8.1.7 Antineoplastik Lain,,√,bortezomib [Ca],serb inj 1 mg,extracted; verify source before clinical use
+bortezomib,"serb inj 3,5 mg",,93,93,8.1.7 Antineoplastik Lain,,√,bortezomib [Ca],"serb inj 3,5 mg",extracted; verify source before clinical use
+eribulin,"inj 0,44 mg/mL",,94,93,8.1.7 Antineoplastik Lain,,√,[Ca] eribulin,"inj 0,44 mg/mL",extracted; verify source before clinical use
+hidroksiurea,kaps 500 mg,,94,94,8.1.7 Antineoplastik Lain,,√,[Ca] hidroksiurea,kaps 500 mg,extracted; verify source before clinical use
+karboplatin,inj 10 mg/mL,,94,94,8.1.7 Antineoplastik Lain,,√,[Ca] karboplatin,inj 10 mg/mL,extracted; verify source before clinical use
+lenalidomid,kaps 10 mg,,95,94,8.1.7 Antineoplastik Lain,,√,[Ca] lenalidomid,kaps 10 mg,extracted; verify source before clinical use
+lenalidomid,kaps 15 mg,,95,94,8.1.7 Antineoplastik Lain,,√,[Ca] lenalidomid,kaps 15 mg,extracted; verify source before clinical use
+oksaliplatin,serb inj 50 mg,,96,95,8.1.7 Antineoplastik Lain,,√,[Ca] oksaliplatin,serb inj 50 mg,extracted; verify source before clinical use
+oksaliplatin,serb inj 100 mg,,96,95,8.1.7 Antineoplastik Lain,,√,[Ca] oksaliplatin,serb inj 100 mg,extracted; verify source before clinical use
+pegaspargase,inj 750 IU/mL,,96,96,8.1.7 Antineoplastik Lain,,√,pegaspargase [Ca],inj 750 IU/mL,extracted; verify source before clinical use
+sisplatin,inj 1 mg/mL,,96,96,8.1.7 Antineoplastik Lain,,√,[Ca] sisplatin,inj 1 mg/mL,extracted; verify source before clinical use
+goserelin asetat,"inj 3,6 mg/depot",,96,96,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] goserelin asetat,"inj 3,6 mg/depot",extracted; verify source before clinical use
+goserelin asetat,"inj 10,8 mg/depot",,96,96,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] goserelin asetat,"inj 10,8 mg/depot",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 3,75 mg",,97,97,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] leuprorelin asetat,"serb inj 3,75 mg",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 7,5 mg",,97,97,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] leuprorelin asetat,"serb inj 7,5 mg",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 11,25 mg",,98,97,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] leuprorelin asetat,"serb inj 11,25 mg",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 22,5 mg",,98,97,8.2.1 Hormon Dan Senyawa Sejenis,,√,[Ca] leuprorelin asetat,"serb inj 22,5 mg",extracted; verify source before clinical use
+anastrozol,tab 1 mg,,99,98,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] anastrozol,tab 1 mg,extracted; verify source before clinical use
+bikalutamid,tab sal 50 mg,,99,99,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] bikalutamid,tab sal 50 mg,extracted; verify source before clinical use
+bikalutamid,tab sal 150 mg,,99,99,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] bikalutamid,tab sal 150 mg,extracted; verify source before clinical use
+eksemestan,tab sal 25 mg,,100,99,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] eksemestan,tab sal 25 mg,extracted; verify source before clinical use
+fulvestran,inj 50 mg/mL,,101,100,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,fulvestran [Ca],inj 50 mg/mL,extracted; verify source before clinical use
+letrozol,"tab 2,5 mg",,101,101,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] letrozol,"tab 2,5 mg",extracted; verify source before clinical use
+tamoksifen,tab 10 mg,,101,101,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] tamoksifen,tab 10 mg,extracted; verify source before clinical use
+tamoksifen,tab 20 mg,,102,101,8.2.2 Antagonis Hormon Dan Senyawa Sejenis,,√,[Ca] tamoksifen,tab 20 mg,extracted; verify source before clinical use
+azatioprin,tab 50 mg,,102,102,8.3 IMUNOSUPRESAN,,√,azatioprin,tab 50 mg,extracted; verify source before clinical use
+basiliksimab,inj 20 mg,,102,102,8.3 IMUNOSUPRESAN,,√,basiliksimab,inj 20 mg,extracted; verify source before clinical use
+etanercept,serb inj 25 mg/mL,,103,102,8.3 IMUNOSUPRESAN,,√,etanercept,serb inj 25 mg/mL,extracted; verify source before clinical use
+etanercept,inj 50 mg/mL,,103,102,8.3 IMUNOSUPRESAN,,√,etanercept,inj 50 mg/mL,extracted; verify source before clinical use
+everolimus,"tab 0,25 mg",,103,103,8.3 IMUNOSUPRESAN,,√,everolimus,"tab 0,25 mg",extracted; verify source before clinical use
+everolimus,"tab 0,5 mg",,103,103,8.3 IMUNOSUPRESAN,,√,everolimus,"tab 0,5 mg",extracted; verify source before clinical use
+everolimus,"tab 0,75 mg",,103,103,8.3 IMUNOSUPRESAN,,√,everolimus,"tab 0,75 mg",extracted; verify source before clinical use
+hidroksiklorokuin,tab 200 mg,,104,103,8.3 IMUNOSUPRESAN,√*,√,hidroksiklorokuin,tab 200 mg*,extracted; verify source before clinical use
+klorokuin,tab 250 mg,,104,104,8.3 IMUNOSUPRESAN,,√,klorokuin,tab 250 mg,extracted; verify source before clinical use
+leflunomid,tab sal selaput 20 mg,,104,104,8.3 IMUNOSUPRESAN,,√,leflunomid,tab sal selaput 20 mg,extracted; verify source before clinical use
+metotreksat,"tab 2,5 mg",,104,104,8.3 IMUNOSUPRESAN,,√,metotreksat,"tab 2,5 mg",extracted; verify source before clinical use
+metotreksat,"inj 2,5 mg/mL (i.t.)",,104,104,8.3 IMUNOSUPRESAN,,√,metotreksat,"inj 2,5 mg/mL (i.t.)",extracted; verify source before clinical use
+mikofenolat mofetil,tab 500 mg,,105,105,8.3 IMUNOSUPRESAN,,√,mikofenolat mofetil,tab 500 mg,extracted; verify source before clinical use
+mikofenolat sodium,tab sal 180 mg,,105,105,8.3 IMUNOSUPRESAN,,√,mikofenolat sodium,tab sal 180 mg,extracted; verify source before clinical use
+mikofenolat sodium,tab sal 360 mg,,105,105,8.3 IMUNOSUPRESAN,,√,mikofenolat sodium,tab sal 360 mg,extracted; verify source before clinical use
+secukinumab,serb inj 150 mg,,106,105,8.3 IMUNOSUPRESAN,,√,secukinumab,serb inj 150 mg,extracted; verify source before clinical use
+siklosporin,kaps lunak 25 mg,,106,106,8.3 IMUNOSUPRESAN,,√,siklosporin,kaps lunak 25 mg,extracted; verify source before clinical use
+siklosporin,kaps lunak 50 mg,,106,106,8.3 IMUNOSUPRESAN,,√,siklosporin,kaps lunak 50 mg,extracted; verify source before clinical use
+siklosporin,kaps lunak 100 mg,,106,106,8.3 IMUNOSUPRESAN,,√,siklosporin,kaps lunak 100 mg,extracted; verify source before clinical use
+siklosporin,inj 50 mg/mL,,106,106,8.3 IMUNOSUPRESAN,,√,siklosporin,inj 50 mg/mL,extracted; verify source before clinical use
+siklosporin,inj 100 mg/mL,,106,106,8.3 IMUNOSUPRESAN,,√,siklosporin,inj 100 mg/mL,extracted; verify source before clinical use
+takrolimus,"kaps 0,5 mg",,107,106,8.3 IMUNOSUPRESAN,,√,takrolimus,"kaps 0,5 mg",extracted; verify source before clinical use
+takrolimus,kaps 1 mg,,107,106,8.3 IMUNOSUPRESAN,,√,takrolimus,kaps 1 mg,extracted; verify source before clinical use
+takrolimus,"kaps lepas lambat 0,5 mg",,107,106,8.3 IMUNOSUPRESAN,,√,takrolimus,"kaps lepas lambat 0,5 mg",extracted; verify source before clinical use
+takrolimus,kaps lepas lambat 1 mg,,107,106,8.3 IMUNOSUPRESAN,,√,takrolimus,kaps lepas lambat 1 mg,extracted; verify source before clinical use
+takrolimus,kaps lepas lambat 3 mg,,107,106,8.3 IMUNOSUPRESAN,,√,takrolimus,kaps lepas lambat 3 mg,extracted; verify source before clinical use
+tosilizumab,inf 20 mg/mL,,108,107,8.3 IMUNOSUPRESAN,,√,tosilizumab,inf 20 mg/mL,extracted; verify source before clinical use
+asam ibandronat,inj 1 mg/mL,,108,108,8.4 LAIN–LAIN,,√,[Ca] asam ibandronat,inj 1 mg/mL,extracted; verify source before clinical use
+asam zoledronat,inf 4 mg/100 mL,,108,108,8.4 LAIN–LAIN,,√,[Ca] asam zoledronat,inf 4 mg/100 mL,extracted; verify source before clinical use
+deksametason,"tab 0,5 mg",,109,109,8.4 LAIN–LAIN,,√,[Ca] deksametason,"tab 0,5 mg",extracted; verify source before clinical use
+deksametason,inj 5 mg/mL,,109,109,8.4 LAIN–LAIN,"√, PP",√,[Ca] deksametason,inj 5 mg/mL,extracted; verify source before clinical use
+dinatrium klodronat,inj 60 mg/mL,,109,109,8.4 LAIN–LAIN,,√,[Ca] dinatrium klodronat,inj 60 mg/mL,extracted; verify source before clinical use
+"kalsium folinat (leukovorin, Ca)",tab 15 mg,,109,109,8.4 LAIN–LAIN,,√,"[Ca] kalsium folinat (leukovorin, Ca)",tab 15 mg,extracted; verify source before clinical use
+"kalsium folinat (leukovorin, Ca)",inj 10 mg/mL,,109,109,8.4 LAIN–LAIN,,√,"[Ca] kalsium folinat (leukovorin, Ca)",inj 10 mg/mL,extracted; verify source before clinical use
+medroksi progesteron asetat,tab 100 mg,,109,109,8.4 LAIN–LAIN,,√,medroksi progesteron asetat [Ca],tab 100 mg,extracted; verify source before clinical use
+mesna,inj 100 mg/mL,,109,109,8.4 LAIN–LAIN,,√,[Ca] mesna,inj 100 mg/mL,extracted; verify source before clinical use
+metilprednisolon,tab 4 mg,,110,110,8.4 LAIN–LAIN,,√,[Ca] metilprednisolon,tab 4 mg,extracted; verify source before clinical use
+metilprednisolon,tab 16 mg,,110,110,8.4 LAIN–LAIN,,√,[Ca] metilprednisolon,tab 16 mg,extracted; verify source before clinical use
+oktreotid LAR,serb inj 20 mg,,110,110,8.4 LAIN–LAIN,,√,[Ca] oktreotid LAR,serb inj 20 mg,extracted; verify source before clinical use
+oktreotid LAR,serb inj 30 mg,,110,110,8.4 LAIN–LAIN,,√,[Ca] oktreotid LAR,serb inj 30 mg,extracted; verify source before clinical use
+benserazid + levodopa,tab (benserazid 25 mg; levodopa 100 mg),benserazid 25 mg; levodopa 100 mg,110,110,9. ANTIPARKINSON,,√,kombinasi KDT/FDC mengandung:,tab (benserazid 25 mg; levodopa 100 mg),extracted; verify source before clinical use
+benserazid + levodopa,tab dispersible (benserazid 25 mg; levodopa 100 mg),benserazid 25 mg; levodopa 100 mg,111,110,9. ANTIPARKINSON,,√,kombinasi KDT/FDC mengandung:,tab dispersible (benserazid 25 mg; levodopa 100 mg),extracted; verify source before clinical use
+levodopa + karbidopa + entekapon,tab (levodopa 100 mg; karbidopa 25 mg; entekapon 200 mg),levodopa 100 mg; karbidopa 25 mg; entekapon 200 mg,111,111,9. ANTIPARKINSON,,√,kombinasi KDT/FDC mengandung:,tab (levodopa 100 mg; karbidopa 25 mg; entekapon 200 mg),extracted; verify source before clinical use
+pramipeksol,"tab 0,125 mg",,111,111,9. ANTIPARKINSON,,√,pramipeksol,"tab 0,125 mg",extracted; verify source before clinical use
+pramipeksol,"tab lepas lambat 0,375 mg",,111,111,9. ANTIPARKINSON,,√,pramipeksol,"tab lepas lambat 0,375 mg",extracted; verify source before clinical use
+pramipeksol,"tab lepas lambat 0,750 mg",,111,111,9. ANTIPARKINSON,,√,pramipeksol,"tab lepas lambat 0,750 mg",extracted; verify source before clinical use
+ropinirol,tab lepas lambat 2 mg,,111,111,9. ANTIPARKINSON,,√,ropinirol,tab lepas lambat 2 mg,extracted; verify source before clinical use
+ropinirol,tab lepas lambat 4 mg,,111,111,9. ANTIPARKINSON,,√,ropinirol,tab lepas lambat 4 mg,extracted; verify source before clinical use
+ropinirol,tab lepas lambat 8 mg,,111,111,9. ANTIPARKINSON,,√,ropinirol,tab lepas lambat 8 mg,extracted; verify source before clinical use
+triheksifenidil,tab 2 mg,,112,111,9. ANTIPARKINSON,√,√,triheksifenidil*,tab 2 mg,extracted; verify source before clinical use
+asam folat,"tab 0,4 mg",,112,112,10.1 ANTIANEMI,√,√,asam folat,"tab 0,4 mg",extracted; verify source before clinical use
+asam folat,tab 1 mg,,112,112,10.1 ANTIANEMI,√,√,asam folat,tab 1 mg,extracted; verify source before clinical use
+asam folat,tab 5 mg,,112,112,10.1 ANTIANEMI,√,√,asam folat,tab 5 mg,extracted; verify source before clinical use
+fero sulfat,tab sal selaput 300 mg,,112,112,10.1 ANTIANEMI,√,√,fero sulfat,tab sal selaput 300 mg,extracted; verify source before clinical use
+fero sulfat,sir 150 mg/5 mL,,112,112,10.1 ANTIANEMI,√,√,fero sulfat,sir 150 mg/5 mL,extracted; verify source before clinical use
+kombinasi besi + asam folat,"tab sal (Fe sulfat/Fe fumarat/Fe glukonat (setara 60 mg Fe elemental); asam folat 0,4 mg)","Fe sulfat/Fe fumarat/Fe glukonat (setara 60 mg Fe elemental); asam folat 0,4 mg",112,112,10.1 ANTIANEMI,√,√,[P] kombinasi KDT/FDC mengandung:,"tab sal (Fe sulfat/Fe (setara fumarat/Fe dengan 60 glukonat mg Fe elemental); asam folat 0,4 mg)",extracted; verify source before clinical use
+low molecule ferri sucrose,inj 20 mg/mL (i.v.),,113,112,10.1 ANTIANEMI,,√,low molecule ferri sucrose,inj 20 mg/mL (i.v.),extracted; verify source before clinical use
+sianokobalamin (vitamin B12),tab 50 mcg,,113,113,10.1 ANTIANEMI,√,√,sianokobalamin (vitamin B12),tab 50 mcg,extracted; verify source before clinical use
+sianokobalamin (vitamin B12),inj 500 mcg/mL,,113,113,10.1 ANTIANEMI,√,√,sianokobalamin (vitamin B12),inj 500 mcg/mL,extracted; verify source before clinical use
+asam traneksamat,kaps 250 mg,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,√,√,asam traneksamat,kaps 250 mg,extracted; verify source before clinical use
+asam traneksamat,tab sal selaput 500 mg,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,asam traneksamat,tab sal selaput 500 mg,extracted; verify source before clinical use
+asam traneksamat,inj 50 mg/mL,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,√ (PP),√,asam traneksamat,inj 50 mg/mL,extracted; verify source before clinical use
+asam traneksamat,inj 100 mg/mL,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,asam traneksamat,inj 100 mg/mL,extracted; verify source before clinical use
+dabigatran eteksilat,kaps 75 mg,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,dabigatran eteksilat,kaps 75 mg,extracted; verify source before clinical use
+dabigatran eteksilat,kaps 110 mg,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,dabigatran eteksilat,kaps 110 mg,extracted; verify source before clinical use
+enoksaparin sodium,inj 10.000 IU/mL,,113,113,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,enoksaparin sodium,inj 10.000 IU/mL,extracted; verify source before clinical use
+"faktor koagulasi II, faktor koagulasi VII, faktor koagulasi IX, faktor koagulasi X",serb inj 250 IU/10 mL,,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,"faktor koagulasi II, faktor koagulasi VII, faktor koagulasi IX, faktor koagulasi X",serb inj 250 IU/10 mL,extracted; verify source before clinical use
+"faktor koagulasi II, faktor koagulasi VII, faktor koagulasi IX, faktor koagulasi X",serb inj 500 IU/20 mL,,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,"faktor koagulasi II, faktor koagulasi VII, faktor koagulasi IX, faktor koagulasi X",serb inj 500 IU/20 mL,extracted; verify source before clinical use
+fitomenadion (vitamin K1),tab 10 mg,,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,√,√,fitomenadion (vitamin K1),tab 10 mg,extracted; verify source before clinical use
+fitomenadion (vitamin K1),inj 2 mg/mL (i.m.),,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,√,√,fitomenadion (vitamin K1),inj 2 mg/mL (i.m.),extracted; verify source before clinical use
+fitomenadion (vitamin K1),inj 10 mg/mL (i.m.),,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,√,√,fitomenadion (vitamin K1),inj 10 mg/mL (i.m.),extracted; verify source before clinical use
+fondaparinuks,"inj 2,5 mg/0,5 mL",,114,114,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,fondaparinuks,"inj 2,5 mg/0,5 mL",extracted; verify source before clinical use
+"heparin, Na ( non porcine )",inj 5.000 IU/mL (i.v./s.k.),,115,115,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,"heparin, Na ( non porcine )",inj 5.000 IU/mL (i.v./s.k.),extracted; verify source before clinical use
+nadroparin,inj 9.500 AXa/mL,,115,115,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,nadroparin,inj 9.500 AXa/mL,extracted; verify source before clinical use
+rivaroksaban,tab sal 10 mg,,115,115,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,rivaroksaban,tab sal 10 mg,extracted; verify source before clinical use
+rivaroksaban,tab sal 15 mg,,115,115,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,rivaroksaban,tab sal 15 mg,extracted; verify source before clinical use
+rivaroksaban,tab sal 20 mg,,115,115,10.2 OBAT yang MEMENGARUHI KOAGULASI,,√,rivaroksaban,tab sal 20 mg,extracted; verify source before clinical use
+warfarin,tab 1 mg,,116,116,10.2 OBAT yang MEMENGARUHI KOAGULASI,√*,√,warfarin*,tab 1 mg,extracted; verify source before clinical use
+warfarin,tab 2 mg,,116,116,10.2 OBAT yang MEMENGARUHI KOAGULASI,√*,√,warfarin*,tab 2 mg,extracted; verify source before clinical use
+deferasiroks,tab dispersible 250 mg,,116,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferasiroks,tab dispersible 250 mg,extracted; verify source before clinical use
+deferasiroks,tab dispersible 500 mg,,116,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferasiroks,tab dispersible 500 mg,extracted; verify source before clinical use
+deferasiroks,tab sal selaput 180 mg,,116,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferasiroks,tab sal selaput 180 mg,extracted; verify source before clinical use
+deferasiroks,tab sal selaput 360 mg,,116,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferasiroks,tab sal selaput 360 mg,extracted; verify source before clinical use
+deferipron,tab sal selaput 500 mg,,116,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferipron,tab sal selaput 500 mg,extracted; verify source before clinical use
+deferipron,tab salut enterik pelepasan lambat 1.000 mg,,117,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferipron,tab salut enterik pelepasan lambat 1.000 mg,extracted; verify source before clinical use
+deferipron,sir 100 mg/mL,,117,116,10.3 OBAT untuk KELEBIHAN BESI,,√,deferipron,sir 100 mg/mL,extracted; verify source before clinical use
+deferoksamin,inj 500 mg,,117,117,10.3 OBAT untuk KELEBIHAN BESI,,√,deferoksamin,inj 500 mg,extracted; verify source before clinical use
+eltrombopag,tab sal selaput 25 mg,,118,118,10.4 HEMATOPOETIK,,√,eltrombopag,tab sal selaput 25 mg,extracted; verify source before clinical use
+eltrombopag,tab sal selaput 50 mg,,118,118,10.4 HEMATOPOETIK,,√,eltrombopag,tab sal selaput 50 mg,extracted; verify source before clinical use
+eritropoietin-alfa,inj 2.000 IU,,119,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 2.000 IU,extracted; verify source before clinical use
+eritropoietin-alfa,inj 3.000 IU,,119,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 3.000 IU,extracted; verify source before clinical use
+eritropoietin-alfa,inj 4.000 IU,,119,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 4.000 IU,extracted; verify source before clinical use
+eritropoietin-alfa,inj 5.000 IU,,120,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 5.000 IU,extracted; verify source before clinical use
+eritropoietin-alfa,inj 10.000 IU,,120,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 10.000 IU,extracted; verify source before clinical use
+eritropoietin-alfa,inj 40.000 IU,,120,118,10.4 HEMATOPOETIK,,√,eritropoietin-alfa,inj 40.000 IU,extracted; verify source before clinical use
+eritropoietin-beta,inj 2.000 IU,,121,121,10.4 HEMATOPOETIK,,√,eritropoietin-beta,inj 2.000 IU,extracted; verify source before clinical use
+filgrastim,inj 300 mcg,,122,121,10.4 HEMATOPOETIK,,√,filgrastim,inj 300 mcg,extracted; verify source before clinical use
+lenograstim,serb inj 263 mcg,,122,122,10.4 HEMATOPOETIK,,√,lenograstim,serb inj 263 mcg,extracted; verify source before clinical use
+metoksi polietilen glikol-epoetin beta,"inj 50 mcg/0,3 mL",,122,122,10.4 HEMATOPOETIK,,√,metoksi polietilen glikol-epoetin beta,"inj 50 mcg/0,3 mL",extracted; verify source before clinical use
+metoksi polietilen glikol-epoetin beta,"inj 75 mcg/0,3 mL",,122,122,10.4 HEMATOPOETIK,,√,metoksi polietilen glikol-epoetin beta,"inj 75 mcg/0,3 mL",extracted; verify source before clinical use
+faktor VIIa (rekombinan),inj 1 mg,,123,122,11.1 PRODUK DARAH,,√,faktor VIIa (rekombinan),inj 1 mg,extracted; verify source before clinical use
+faktor VIII (konsentrat),inj 250 IU,,123,123,11.1 PRODUK DARAH,,√,faktor VIII (konsentrat),inj 250 IU,extracted; verify source before clinical use
+faktor VIII (konsentrat),inj 500 IU,,124,123,11.1 PRODUK DARAH,,√,faktor VIII (konsentrat),inj 500 IU,extracted; verify source before clinical use
+faktor VIII (konsentrat),inj 230−340 IU,,124,123,11.1 PRODUK DARAH,,√,faktor VIII (konsentrat),inj 230−340 IU,extracted; verify source before clinical use
+faktor VIII (konsentrat),inj 480−600 IU,,124,123,11.1 PRODUK DARAH,,√,faktor VIII (konsentrat),inj 480−600 IU,extracted; verify source before clinical use
+faktor VIII (konsentrat),inj 1.000 IU,,124,123,11.1 PRODUK DARAH,,√,faktor VIII (konsentrat),inj 1.000 IU,extracted; verify source before clinical use
+faktor IX,inj 250 IU,,125,125,11.1 PRODUK DARAH,,√,faktor IX,inj 250 IU,extracted; verify source before clinical use
+faktor IX,inj 500 IU,,125,125,11.1 PRODUK DARAH,,√,faktor IX,inj 500 IU,extracted; verify source before clinical use
+faktor IX,inj 1.000 IU,,125,125,11.1 PRODUK DARAH,,√,faktor IX,inj 1.000 IU,extracted; verify source before clinical use
+faktor IX,inj 50 IU/mL,,125,125,11.1 PRODUK DARAH,,√,faktor IX,inj 50 IU/mL,extracted; verify source before clinical use
+albumin serum normal ( human albumin),inj 5%,,125,125,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,albumin serum normal ( human albumin),inj 5%,extracted; verify source before clinical use
+albumin serum normal ( human albumin),inj 20%,,125,125,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,albumin serum normal ( human albumin),inj 20%,extracted; verify source before clinical use
+albumin serum normal ( human albumin),inj 25%,,126,125,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,albumin serum normal ( human albumin),inj 25%,extracted; verify source before clinical use
+anti-D (Rho(D)) imunoglobulin,inj 1.500 IU,,126,126,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,anti-D (Rho(D)) imunoglobulin,inj 1.500 IU,extracted; verify source before clinical use
+fraksi protein plasma,inf 5%,,126,126,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,fraksi protein plasma,inf 5%,extracted; verify source before clinical use
+pengganti plasma golongan gelatin,inf,,126,126,11.2 PENGGANTI PLASMA dan PLASMA EKSPANDER,,√,pengganti plasma golongan gelatin,inf,extracted; verify source before clinical use
+barium sulfat,serb 92 g/100 g,,127,127,12.1.1 Gastrointestinal,,√,barium sulfat,serb 92 g/100 g,extracted; verify source before clinical use
+barium sulfat,susp 95%,,127,127,12.1.1 Gastrointestinal,,√,barium sulfat,susp 95%,extracted; verify source before clinical use
+iodiksanol,inj 320 mg Iodium/mL,,127,127,12.1.2 Intravaskular,,√,iodiksanol,inj 320 mg Iodium/mL,extracted; verify source before clinical use
+ioheksol,inj 240−350 mg Iodium/mL,,127,127,12.1.2 Intravaskular,,√,ioheksol,inj 240−350 mg Iodium/mL,extracted; verify source before clinical use
+iopamidol,inj 300−370 mg/mL,,127,127,12.1.2 Intravaskular,,√,iopamidol,inj 300−370 mg/mL,extracted; verify source before clinical use
+iopromid,inf 300−370 mg Iodium/mL,,127,127,12.1.2 Intravaskular,,√,iopromid,inf 300−370 mg Iodium/mL,extracted; verify source before clinical use
+ioheksol,inj 180−300 mg Iodium/mL,,127,127,12.1.3 Intratekal,,√,ioheksol,inj 180−300 mg Iodium/mL,extracted; verify source before clinical use
+iopamidol,inj 300 mg Iodium/mL,,127,127,12.1.3 Intratekal,,√,iopamidol,inj 300 mg Iodium/mL,extracted; verify source before clinical use
+meglumin amidotrizoat + sodium amidotrizoat,inj 76%,meglumin amidotrizoat; sodium amidotrizoat,127,127,12.1.4 Body cavity,,√,kombinasi KDT/FDC mengandung:,inj 76%,extracted; verify source before clinical use
+gadobutrol,inj 1 mmol/mL,,127,127,12.2 MAGNETIC RESONANCE CONTRAST MEDIA,,√,gadobutrol,inj 1 mmol/mL,extracted; verify source before clinical use
+gadoksetat disodium,"inj 0,25 mmol/mL",,127,127,12.2 MAGNETIC RESONANCE CONTRAST MEDIA,,√,gadoksetat disodium,"inj 0,25 mmol/mL",extracted; verify source before clinical use
+gadoteric acid,"inj 279,32 mg/mL",,128,127,12.2 MAGNETIC RESONANCE CONTRAST MEDIA,,√,gadoteric acid,"inj 279,32 mg/mL",extracted; verify source before clinical use
+galactose microparticle,200−400 mg micropart/mL,,128,128,12.3 ULTRASOUND,,√,galactose microparticle,200−400 mg micropart/mL,extracted; verify source before clinical use
+131 I - MIBG ( meta - iodobenzylguanidine ),inj,,128,128,12.4.1 Radiofarmaka Kedokteran Nuklir Diagnostik,,√,131 I - MIBG ( meta - iodobenzylguanidine ),inj,extracted; verify source before clinical use
+FDG ( fluoro deoxy glucose ),sesuai kebutuhan,,128,128,12.4.1 Radiofarmaka Kedokteran Nuklir Diagnostik,,√,FDG ( fluoro deoxy glucose ),sesuai kebutuhan,extracted; verify source before clinical use
+iodium 131,lar oral,,128,128,12.4.1 Radiofarmaka Kedokteran Nuklir Diagnostik,,√,iodium 131,lar oral,extracted; verify source before clinical use
+technetium 99m,"740 MBq−3,7 GBq (20 to 100 milliCurie)/mL",,128,128,12.4.1 Radiofarmaka Kedokteran Nuklir Diagnostik,,√,technetium 99m,"740 MBq−3,7 GBq (20 to 100 milliCurie)/mL",extracted; verify source before clinical use
+DMSA ( dimercaptosuccinic acid ),"1,1 mg meso-2, 3- dimercaptosuccinic acid /vial",,128,128,12.4.2 Farmaka Kedokteran Nuklir,,√,DMSA ( dimercaptosuccinic acid ),"1,1 mg meso-2, 3- dimercaptosuccinic acid /vial",extracted; verify source before clinical use
+DTPA ( diethylenetriamine pentaacetic acid ),serb inj,,128,128,12.4.2 Farmaka Kedokteran Nuklir,,√,DTPA ( diethylenetriamine pentaacetic acid ),serb inj,extracted; verify source before clinical use
+MAA ( macro aggregate albumin ),"0,11−2,5 mg albumin aggregated / reaction vial",,128,128,12.4.2 Farmaka Kedokteran Nuklir,,√,MAA ( macro aggregate albumin ),"0,11−2,5 mg albumin aggregated / reaction vial",extracted; verify source before clinical use
+MAG3 ( mercaptoacetyltriglysine ),1 mg betiatide/vial,,128,128,12.4.2 Farmaka Kedokteran Nuklir,,√,MAG3 ( mercaptoacetyltriglysine ),1 mg betiatide/vial,extracted; verify source before clinical use
+MDP ( methylene diphosphonate ),serb inj,,129,128,12.4.2 Farmaka Kedokteran Nuklir,,√,MDP ( methylene diphosphonate ),serb inj,extracted; verify source before clinical use
+MIBI ( methoxyisobutyl isonitrile ),serb inj,,129,129,12.4.2 Farmaka Kedokteran Nuklir,,√,MIBI ( methoxyisobutyl isonitrile ),serb inj,extracted; verify source before clinical use
+oktreotid asetat,"0,05−6 mg/mL",,129,129,12.4.2 Farmaka Kedokteran Nuklir,,√,oktreotid asetat,"0,05−6 mg/mL",extracted; verify source before clinical use
+stannous pyrophosphate,"27,6 mg sodium pyrophosphate /vial",,129,129,12.4.2 Farmaka Kedokteran Nuklir,,√,stannous pyrophosphate,"27,6 mg sodium pyrophosphate /vial",extracted; verify source before clinical use
+sulfur colloid,"4,5 mg gelatin/ reaction vial",,129,129,12.4.2 Farmaka Kedokteran Nuklir,,√,sulfur colloid,"4,5 mg gelatin/ reaction vial",extracted; verify source before clinical use
+153-Sm-EDTMP ( ethylenediamine tetramethylene phosphonic acid ),inj,,129,129,12.4.3 Radiofarmaka Kedokteran Nuklir untuk Terapi,,√,153-Sm-EDTMP ( ethylenediamine tetramethylene phosphonic acid ),inj,extracted; verify source before clinical use
+iodium 131,lar oral,,129,129,12.4.3 Radiofarmaka Kedokteran Nuklir untuk Terapi,,√,iodium 131,lar oral,extracted; verify source before clinical use
+natrium fluoresein,tts mata 2%,,129,129,12.5.1 Mata,√,√,natrium fluoresein,tts mata 2%,extracted; verify source before clinical use
+natrium fluoresein,inj 100 mg/mL,,129,129,12.5.1 Mata,,√,natrium fluoresein,inj 100 mg/mL,extracted; verify source before clinical use
+tropikamid,"tts mata 0,5%",,130,130,12.5.1 Mata,√,√,tropikamid,"tts mata 0,5%",extracted; verify source before clinical use
+tropikamid,tts mata 1%,,130,130,12.5.1 Mata,√,√,tropikamid,tts mata 1%,extracted; verify source before clinical use
+tuberkulin protein purified derivative,"inj 2 TU/0,1 mL",,130,130,12.5.2 Tes Kulit,√,√,tuberkulin protein purified derivative,"inj 2 TU/0,1 mL",extracted; verify source before clinical use
+hidrogen peroksida,lar 3%,,130,130,13.1 ANTISEPTIK,√,√,"Catatan: Dibuat baru (recenter paratus, r.p.), dalam botol tertutup rapat, terlindung dari cahaya.",lar 3%,extracted; verify source before clinical use
+klorheksidin,lar 1 - 2%,,130,130,13.1 ANTISEPTIK,√,√,klorheksidin,lar 1 - 2%,extracted; verify source before clinical use
+povidon iodin,lar 100 mg/mL,,130,130,13.1 ANTISEPTIK,√,√,povidon iodin,lar 100 mg/mL,extracted; verify source before clinical use
+etanol 70%,lar 70%,,130,130,13.2 DISINFEKTAN,√,√,etanol 70%,lar 70%,extracted; verify source before clinical use
+eugenol,lar,,130,130,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,eugenol,lar,extracted; verify source before clinical use
+formokresol,lar,,130,130,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,formokresol,lar,extracted; verify source before clinical use
+kalsium hidroksida,"bubuk, pasta",,131,130,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,kalsium hidroksida,"bubuk, pasta",extracted; verify source before clinical use
+klorfenol kamfer mentol (CHKM),lar,,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,klorfenol kamfer mentol (CHKM),lar,extracted; verify source before clinical use
+klorheksidin,"lar 0,2%",,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,klorheksidin,"lar 0,2%",extracted; verify source before clinical use
+deksametason asetat + thymol + paraklorphenol + campor,"cairan (deksametason asetat 0,1 %; thymol 5%; paraklorphenol 30%; campor 64%)","deksametason asetat 0,1 %; thymol 5%; paraklorphenol 30%; campor 64%",131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,kombinasi :,"cairan (deksametason 0,1 % asetat; thymol 5%; paraklorphenol 30%; campor 64%)",extracted; verify source before clinical use
+lidokain + medicinal creosote phenol + eugenol + benzil alkohol,cairan (lidokain; medicinal creosote phenol; eugenol; benzil alkohol),lidokain; medicinal creosote phenol; eugenol; benzil alkohol,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,kombinasi :,cairan (lidokain; medicinal creosote phenol; eugenol; benzil alkohol),extracted; verify source before clinical use
+natrium hipoklorit,lar 5%,,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,natrium hipoklorit,lar 5%,extracted; verify source before clinical use
+pasta pengisi saluran akar,pasta,,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,pasta pengisi saluran akar,pasta,extracted; verify source before clinical use
+povidon iodin,lar obat kumur 1%,,131,131,14.1 ANTISEPTIK dan BAHAN untuk PERAWATAN SALURAN AKAR GIGI,√,√,povidon iodin,lar obat kumur 1%,extracted; verify source before clinical use
+nistatin,susp 100.000 IU/mL,,131,131,14.2 ANTIFUNGI OROFARINGEAL,√,√,nistatin,susp 100.000 IU/mL,extracted; verify source before clinical use
+fluor,tab 1 mg,,131,131,14.3 OBAT untuk PENCEGAHAN KARIES,√,√,fluor,tab 1 mg,extracted; verify source before clinical use
+fluor,sediaan topikal,,131,131,14.3 OBAT untuk PENCEGAHAN KARIES,√,√,fluor,sediaan topikal,extracted; verify source before clinical use
+bahan tumpatan sementara,serb,,132,132,14.4 BAHAN TUMPAT,√,√,bahan tumpatan sementara,serb,extracted; verify source before clinical use
+komposit resin,pasta aktivasi sinar,,132,132,14.4 BAHAN TUMPAT,√,√,komposit resin,pasta aktivasi sinar,extracted; verify source before clinical use
+lidokain + epinefrin,inj (lidokain 2%; epinefrin 1 : 80.000),lidokain 2%; epinefrin 1 : 80.000,132,132,14.5 PREPARAT LAINNYA,√,√,"anestetik lokal gigi, kombinasi KDT/FDC mengandung:",inj (lidokain 2%; epinefrin 1 : 80.000),extracted; verify source before clinical use
+akuades,cairan 500 mL,,132,132,14.5 PREPARAT LAINNYA,√,√,akuades,cairan 500 mL,extracted; verify source before clinical use
+articulating paper,kertas warna penanda oklusi,,132,132,14.5 PREPARAT LAINNYA,√,√,articulating paper,kertas warna penanda oklusi,extracted; verify source before clinical use
+ferakrilum,cairan 1%,,132,132,14.5 PREPARAT LAINNYA,√,√,ferakrilum,cairan 1%,extracted; verify source before clinical use
+triamsinolon asetonid + dimetil-klortetrasiklin,pasta (triamsinolon asetonid; dimetil-klortetrasiklin),triamsinolon asetonid; dimetil-klortetrasiklin,132,132,14.5 PREPARAT LAINNYA,√,√,kombinasi:,pasta (triamsinolon asetonid; dimetil-klortetrasiklin),extracted; verify source before clinical use
+lidokain,inj 2%,,132,132,14.5 PREPARAT LAINNYA,√,√,lidokain,inj 2%,extracted; verify source before clinical use
+lidokain,gel 2%,,132,132,14.5 PREPARAT LAINNYA,√,√,lidokain,gel 2%,extracted; verify source before clinical use
+lidokain,spray topikal 10%,,132,132,14.5 PREPARAT LAINNYA,√,√,lidokain,spray topikal 10%,extracted; verify source before clinical use
+pasta devitalisasi ( non arsen),pasta,,132,132,14.5 PREPARAT LAINNYA,√,√,pasta devitalisasi ( non arsen),pasta,extracted; verify source before clinical use
+surgical ginggival pack,pasta,,132,132,14.5 PREPARAT LAINNYA,√,√,surgical ginggival pack,pasta,extracted; verify source before clinical use
+furosemid,tab 40 mg,,133,133,15.1 DIURETIK,√,√,furosemid,tab 40 mg,extracted; verify source before clinical use
+furosemid,inj 10 mg/mL (i.v./i.m.),,133,133,15.1 DIURETIK,,√,furosemid,inj 10 mg/mL (i.v./i.m.),extracted; verify source before clinical use
+hidroklorotiazid,tab 25 mg,,133,133,15.1 DIURETIK,√,√,hidroklorotiazid,tab 25 mg,extracted; verify source before clinical use
+manitol,inf 20%,,133,133,15.1 DIURETIK,"√, PP",√,manitol,inf 20%,extracted; verify source before clinical use
+spironolakton,tab 25 mg,,133,133,15.1 DIURETIK,√,√,spironolakton*,tab 25 mg,extracted; verify source before clinical use
+spironolakton,tab 100 mg,,133,133,15.1 DIURETIK,√*,√,spironolakton*,tab 100 mg,extracted; verify source before clinical use
+doksazosin,tab 1 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,doksazosin,tab 1 mg,extracted; verify source before clinical use
+doksazosin,tab 2 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,doksazosin,tab 2 mg,extracted; verify source before clinical use
+dutasterid,"kaps lunak 0,5 mg",,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,dutasterid,"kaps lunak 0,5 mg",extracted; verify source before clinical use
+finasterid,tab 5 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,finasterid,tab 5 mg,extracted; verify source before clinical use
+silodosin,tab 4 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,silodosin,tab 4 mg,extracted; verify source before clinical use
+tamsulosin,"tab 0,2 mg",,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,tamsulosin,"tab 0,2 mg",extracted; verify source before clinical use
+tamsulosin,"tab lepas lambat 0,4 mg",,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,tamsulosin,"tab lepas lambat 0,4 mg",extracted; verify source before clinical use
+terazosin,tab 1 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,terazosin,tab 1 mg,extracted; verify source before clinical use
+terazosin,tab 2 mg,,133,133,15.2 OBAT untuk HIPERTROFI PROSTAT,,√,terazosin,tab 2 mg,extracted; verify source before clinical use
+desmopresin,"tab 0,1 mg",,134,134,16.1 HORMON ANTIDIURETIK,,√,desmopresin,"tab 0,1 mg",extracted; verify source before clinical use
+desmopresin,"tab 0,2 mg",,134,134,16.1 HORMON ANTIDIURETIK,,√,desmopresin,"tab 0,2 mg",extracted; verify source before clinical use
+desmopresin,nasal spray 10 mcg/ puff,,134,134,16.1 HORMON ANTIDIURETIK,,√,desmopresin,nasal spray 10 mcg/ puff,extracted; verify source before clinical use
+vasopresin,inj 20 IU/mL,,134,134,16.1 HORMON ANTIDIURETIK,,√,vasopresin,inj 20 IU/mL,extracted; verify source before clinical use
+akarbose,tab 50 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,akarbose*,tab 50 mg,extracted; verify source before clinical use
+akarbose,tab 100 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,akarbose*,tab 100 mg,extracted; verify source before clinical use
+glibenklamid,"tab 2,5 mg",,134,134,16.2.1 Antidiabetes Oral,√,√,glibenklamid*,"tab 2,5 mg",extracted; verify source before clinical use
+glibenklamid,tab 5 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glibenklamid*,tab 5 mg,extracted; verify source before clinical use
+gliklazid,tab lepas lambat 30 mg,,134,134,16.2.1 Antidiabetes Oral,√*,√,gliklazid*,tab lepas lambat 30 mg,extracted; verify source before clinical use
+gliklazid,tab lepas lambat 60 mg,,134,134,16.2.1 Antidiabetes Oral,√*,√,gliklazid*,tab lepas lambat 60 mg,extracted; verify source before clinical use
+gliklazid,tab 80 mg,,134,134,16.2.1 Antidiabetes Oral,√*,√,gliklazid*,tab 80 mg,extracted; verify source before clinical use
+glikuidon,tab 30 mg,,134,134,16.2.1 Antidiabetes Oral,√*,√,glikuidon*,tab 30 mg,extracted; verify source before clinical use
+glimepirid,tab 1 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glimepirid*,tab 1 mg,extracted; verify source before clinical use
+glimepirid,tab 2 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glimepirid*,tab 2 mg,extracted; verify source before clinical use
+glimepirid,tab 3 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glimepirid*,tab 3 mg,extracted; verify source before clinical use
+glimepirid,tab 4 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glimepirid*,tab 4 mg,extracted; verify source before clinical use
+glipizid,tab 5 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glipizid*,tab 5 mg,extracted; verify source before clinical use
+glipizid,tab 10 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,glipizid*,tab 10 mg,extracted; verify source before clinical use
+metformin,tab 500 mg,,134,134,16.2.1 Antidiabetes Oral,√,√,metformin*,tab 500 mg,extracted; verify source before clinical use
+metformin,tab 850 mg,,135,134,16.2.1 Antidiabetes Oral,√,√,metformin*,tab 850 mg,extracted; verify source before clinical use
+pioglitazon,tab 15 mg,,135,135,16.2.1 Antidiabetes Oral,√*,√,pioglitazon*,tab 15 mg,extracted; verify source before clinical use
+pioglitazon,tab 30 mg,,135,135,16.2.1 Antidiabetes Oral,√*,√,pioglitazon*,tab 30 mg,extracted; verify source before clinical use
+sitagliptin,tab sal selaput 100 mg,,135,135,16.2.1 Antidiabetes Oral,√*,√,sitagliptin*,tab sal selaput 100 mg,extracted; verify source before clinical use
+vildagliptin,tab 50 mg,,135,135,16.2.1 Antidiabetes Oral,√*,√,vildagliptin*,tab 50 mg,extracted; verify source before clinical use
+insulin NPH ( Neutral Protamine Hagedorn ),"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,137,136,16.2.2 Antidiabetes Parenteral,√,√,insulin NPH ( Neutral Protamine Hagedorn )*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin regular,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,137,137,16.2.2 Antidiabetes Parenteral,√*,√,insulin regular*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+kombinasi 70% insulin NPH dan 30% insulin regular,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )","kombinasi 70% insulin NPH dan 30% insulin regular; inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",138,137,16.2.2 Antidiabetes Parenteral,√*,√,kombinasi 70% insulin NPH dan 30% insulin regular*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin detemir,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,139,138,16.2.2 Antidiabetes Parenteral,√,√,insulin detemir*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin glargine,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,140,139,16.2.2 Antidiabetes Parenteral,√,√,insulin glargine,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge ) *",extracted; verify source before clinical use
+insulin glargine,"inj 300 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,140,139,16.2.2 Antidiabetes Parenteral,,√,insulin glargine,"inj 300 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin lispro,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,140,140,16.2.2 Antidiabetes Parenteral,√*,√,insulin lispro*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin aspart,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,140,140,16.2.2 Antidiabetes Parenteral,√*,√,insulin aspart*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+insulin glulisin,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,140,140,16.2.2 Antidiabetes Parenteral,√*,√,insulin glulisin*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+kombinasi 70% insulin protamine aspart dan 30% insulin aspart,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )","kombinasi 70% insulin protamine aspart dan 30% insulin aspart; inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",141,140,16.2.2 Antidiabetes Parenteral,√*,√,kombinasi 70% insulin protamine aspart dan 30% insulin aspart*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+kombinasi 75% insulin protamine lispro dan 25% insulin lispro,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )","kombinasi 75% insulin protamine lispro dan 25% insulin lispro; inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",142,141,16.2.2 Antidiabetes Parenteral,√*,√,kombinasi 75% insulin protamine lispro dan 25% insulin lispro*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+kombinasi 50% insulin protamine lispro dan 50% insulin lispro,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )","kombinasi 50% insulin protamine lispro dan 50% insulin lispro; inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",143,142,16.2.2 Antidiabetes Parenteral,√*,√,kombinasi 50% insulin protamine lispro dan 50% insulin lispro*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+Co-formulation 70% insulin degludec ( ultra - long acting insulin) dan 30% insulin aspart,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",,144,143,16.2.2 Antidiabetes Parenteral,√*,√,Co-formulation 70% insulin degludec ( ultra - long acting insulin) dan 30% insulin aspart*,"inj 100 IU/mL (kemasan vial, disposable cartridge , penfill cartridge )",extracted; verify source before clinical use
+testosteron,kaps lunak 40 mg,,144,144,16.3.1 Androgen,,√,testosteron,kaps lunak 40 mg,extracted; verify source before clinical use
+testosteron,inj 250 mg/mL,,144,144,16.3.1 Androgen,,√,testosteron,inj 250 mg/mL,extracted; verify source before clinical use
+estrogen terkonjugasi,"tab 0,625 mg",,144,144,16.3.2 Estrogen,,√,estrogen terkonjugasi,"tab 0,625 mg",extracted; verify source before clinical use
+dienogest,tab 2 mg,,144,144,16.3.3 Progestogen,,√,dienogest,tab 2 mg,extracted; verify source before clinical use
+linestrenol,tab 5 mg,,144,144,16.3.3 Progestogen,,√,linestrenol,tab 5 mg,extracted; verify source before clinical use
+medroksi progesteron asetat,tab 5 mg,,145,144,16.3.3 Progestogen,,√,medroksi progesteron asetat,tab 5 mg,extracted; verify source before clinical use
+medroksi progesteron asetat,tab 10 mg,,145,144,16.3.3 Progestogen,,√,medroksi progesteron asetat,tab 10 mg,extracted; verify source before clinical use
+medroksi progesteron asetat,inj 50 mg/mL,,145,144,16.3.3 Progestogen,,√,medroksi progesteron asetat,inj 50 mg/mL,extracted; verify source before clinical use
+medroksi progesteron asetat,inj 150 mg/mL,,145,144,16.3.3 Progestogen,,√,medroksi progesteron asetat,inj 150 mg/mL,extracted; verify source before clinical use
+nomegestrol asetat,tab/kaps 5 mg,,145,145,16.3.3 Progestogen,,√,nomegestrol asetat,tab/kaps 5 mg,extracted; verify source before clinical use
+noretisteron,tab 5 mg,,145,145,16.3.3 Progestogen,,√,noretisteron,tab 5 mg,extracted; verify source before clinical use
+desogestrel,tab 75 mcg,,145,145,"16.3.4.1 Kontrasepsi, Oral",,√,desogestrel,tab 75 mcg,extracted; verify source before clinical use
+desogestrel + etinilestradiol,tab (desogestrel 150 mcg; etinilestradiol 30 mcg),desogestrel 150 mcg; etinilestradiol 30 mcg,145,145,"16.3.4.1 Kontrasepsi, Oral",,√,kombinasi KDT/FDC mengandung:,tab (desogestrel 150 mcg; etinilestradiol 30 mcg),extracted; verify source before clinical use
+levonorgestrel + etinilestradiol,tab (levonorgestrel 150 mcg; etinilestradiol 30 mcg),levonorgestrel 150 mcg; etinilestradiol 30 mcg,145,145,"16.3.4.1 Kontrasepsi, Oral",√,√,[P] kombinasi KDT/FDC mengandung:,tab (levonorgestrel 150 mcg; etinilestradiol 30 mcg),extracted; verify source before clinical use
+linestrenol,"tab 0,5 mg",,145,145,"16.3.4.1 Kontrasepsi, Oral",√,√,linestrenol,"tab 0,5 mg",extracted; verify source before clinical use
+medroksi progesteron asetat + estradiol sipionat,inj (medroksi progesteron asetat 25 mg; estradiol sipionat 5 mg),medroksi progesteron asetat 25 mg; estradiol sipionat 5 mg,146,146,"16.3.4.2 Kontrasepsi, Parenteral",,√,kombinasi KDT/FDC mengandung:,inj (medroksi 25 mg progesteron asetat; estradiol sipionat 5 mg),extracted; verify source before clinical use
+medroksi progesteron asetat + estradiol sipionat,inj (medroksi progesteron asetat 120 mg; estradiol sipionat 10 mg),medroksi progesteron asetat 120 mg; estradiol sipionat 10 mg,146,146,"16.3.4.2 Kontrasepsi, Parenteral",√,√,[P] kombinasi KDT/FDC mengandung:,inj (medroksi 120 mg progesteron asetat; estradiol sipionat 10 mg),extracted; verify source before clinical use
+medroksi progesteron asetat,inj 150 mg/mL,,146,146,"16.3.4.2 Kontrasepsi, Parenteral",√,√,medroksi progesteron asetat [P],inj 150 mg/mL,extracted; verify source before clinical use
+IUD levonorgestrel,set,,146,146,"16.3.4.3 Kontrasepsi, AKDR (IUD)",,√,IUD levonorgestrel,set,extracted; verify source before clinical use
+etonogestrel,implan 68 mg,,146,146,"16.3.4.4 Kontrasepsi, Implan",√,√,etonogestrel,implan 68 mg,extracted; verify source before clinical use
+levonorgestrel,"implan 1 rod , 160 mg",,146,146,"16.3.4.4 Kontrasepsi, Implan",√,√,[P] levonorgestrel,"implan 1 rod , 160 mg",extracted; verify source before clinical use
+levonorgestrel,"implan 2 rods , @ 75 mg (3-4 tahun)",,146,146,"16.3.4.4 Kontrasepsi, Implan",√,√,[P] levonorgestrel,"implan 2 rods , @ 75 mg (3-4 tahun)",extracted; verify source before clinical use
+bromokriptin,"tab 2,5 mg",,147,147,16.3.5 Lain–Lain,,√,bromokriptin,"tab 2,5 mg",extracted; verify source before clinical use
+somatropin,inj,,147,147,16.3.5 Lain–Lain,,√,somatropin,inj,extracted; verify source before clinical use
+karbimazol,tab 5 mg,,147,147,16.4 HORMON TIROID dan ANTITIROID,,√,karbimazol,tab 5 mg,extracted; verify source before clinical use
+levotiroksin,tab 25 mcg,,147,147,16.4 HORMON TIROID dan ANTITIROID,,√,levotiroksin,tab 25 mcg,extracted; verify source before clinical use
+levotiroksin,tab 50 mcg,,147,147,16.4 HORMON TIROID dan ANTITIROID,,√,levotiroksin,tab 50 mcg,extracted; verify source before clinical use
+levotiroksin,tab 100 mcg,,148,147,16.4 HORMON TIROID dan ANTITIROID,,√,levotiroksin,tab 100 mcg,extracted; verify source before clinical use
+levotiroksin,tab 150 mcg,,148,147,16.4 HORMON TIROID dan ANTITIROID,,√,levotiroksin,tab 150 mcg,extracted; verify source before clinical use
+propiltiourasil,tab 100 mg,,148,148,16.4 HORMON TIROID dan ANTITIROID,,√,propiltiourasil,tab 100 mg,extracted; verify source before clinical use
+tiamazol,tab 5 mg,,148,148,16.4 HORMON TIROID dan ANTITIROID,,√,tiamazol,tab 5 mg,extracted; verify source before clinical use
+tiamazol,tab 10 mg,,148,148,16.4 HORMON TIROID dan ANTITIROID,,√,tiamazol,tab 10 mg,extracted; verify source before clinical use
+deksametason,"tab 0,5 mg",,148,148,16.5 KORTIKOSTEROID,,√,deksametason,"tab 0,5 mg",extracted; verify source before clinical use
+deksametason,inj 5 mg/mL,,148,148,16.5 KORTIKOSTEROID,,√,deksametason,inj 5 mg/mL,extracted; verify source before clinical use
+fludrokortison,"tab 0,102 mg",,148,148,16.5 KORTIKOSTEROID,,√,fludrokortison,"tab 0,102 mg",extracted; verify source before clinical use
+hidrokortison,tab 20 mg,,148,148,16.5 KORTIKOSTEROID,,√,hidrokortison,tab 20 mg,extracted; verify source before clinical use
+hidrokortison,inj 100 mg,,148,148,16.5 KORTIKOSTEROID,√,√,hidrokortison,inj 100 mg,extracted; verify source before clinical use
+metilprednisolon,tab 4 mg,,148,148,16.5 KORTIKOSTEROID,√*,√,metilprednisolon,tab 4 mg*,extracted; verify source before clinical use
+metilprednisolon,tab 8 mg,,148,148,16.5 KORTIKOSTEROID,√*,√,metilprednisolon,tab 8 mg*,extracted; verify source before clinical use
+metilprednisolon,tab 16 mg,,148,148,16.5 KORTIKOSTEROID,√*,√,metilprednisolon,tab 16 mg*,extracted; verify source before clinical use
+metilprednisolon,inj 125 mg,,149,148,16.5 KORTIKOSTEROID,"√, PP",√,metilprednisolon,inj 125 mg,extracted; verify source before clinical use
+metilprednisolon,inj 500 mg,,149,148,16.5 KORTIKOSTEROID,,√,metilprednisolon,inj 500 mg,extracted; verify source before clinical use
+prednison,tab 5 mg,,149,149,16.5 KORTIKOSTEROID,√,√,prednison*,tab 5 mg,extracted; verify source before clinical use
+triamsinolon asetonid,inj 10 mg/mL,,149,149,16.5 KORTIKOSTEROID,,√,triamsinolon asetonid,inj 10 mg/mL,extracted; verify source before clinical use
+goserelin asetat,"inj 3,6 mg/depot",,149,149,16.6 LAIN-LAIN,,√,goserelin asetat,"inj 3,6 mg/depot",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 1,88 mg",,149,149,16.6 LAIN-LAIN,,√,leuprorelin asetat,"serb inj 1,88 mg",extracted; verify source before clinical use
+leuprorelin asetat,"serb inj 3,75 mg",,149,149,16.6 LAIN-LAIN,,√,leuprorelin asetat,"serb inj 3,75 mg",extracted; verify source before clinical use
+oktreotid LAR,serb inj 20 mg,,149,149,16.6 LAIN-LAIN,,√,oktreotid LAR,serb inj 20 mg,extracted; verify source before clinical use
+oktreotid LAR,serb inj 30 mg,,149,149,16.6 LAIN-LAIN,,√,oktreotid LAR,serb inj 30 mg,extracted; verify source before clinical use
+amlodipin,tab 5 mg,,150,150,17.1 ANTIANGINA,√*,√,amlodipin*,tab 5 mg,extracted; verify source before clinical use
+atenolol,tab 50 mg,,150,150,17.1 ANTIANGINA,√*,√,atenolol*,tab 50 mg,extracted; verify source before clinical use
+diltiazem,tab 30 mg,,150,150,17.1 ANTIANGINA,√*,√,diltiazem*,tab 30 mg,extracted; verify source before clinical use
+gliseril trinitrat,"tab 0,5 mg",,150,150,17.1 ANTIANGINA,√,√,gliseril trinitrat,"tab 0,5 mg*",extracted; verify source before clinical use
+gliseril trinitrat,"kaps lepas lambat 2,5 mg",,150,150,17.1 ANTIANGINA,√*,√,gliseril trinitrat,"kaps lepas lambat 2,5 mg*",extracted; verify source before clinical use
+gliseril trinitrat,kaps lepas lambat 5 mg,,150,150,17.1 ANTIANGINA,√*,√,gliseril trinitrat,kaps lepas lambat 5 mg*,extracted; verify source before clinical use
+gliseril trinitrat,inj 1 mg/mL,,150,150,17.1 ANTIANGINA,,√,gliseril trinitrat,inj 1 mg/mL,extracted; verify source before clinical use
+gliseril trinitrat,inj 5 mg/mL,,150,150,17.1 ANTIANGINA,,√,gliseril trinitrat,inj 5 mg/mL,extracted; verify source before clinical use
+isosorbid dinitrat,tab 5 mg,,150,150,17.1 ANTIANGINA,√,√,isosorbid dinitrat,tab 5 mg*,extracted; verify source before clinical use
+isosorbid dinitrat,tab 10 mg,,150,150,17.1 ANTIANGINA,√*,√,isosorbid dinitrat,tab 10 mg*,extracted; verify source before clinical use
+isosorbid dinitrat,inj 1 mg/mL (i.v.),,150,150,17.1 ANTIANGINA,,√,isosorbid dinitrat,inj 1 mg/mL (i.v.),extracted; verify source before clinical use
+ivabradin,tab 5 mg,,150,150,17.1 ANTIANGINA,,√,ivabradin,tab 5 mg,extracted; verify source before clinical use
+adenosin,inj 3 mg/mL,,151,151,17.2 ANTIARITMIA,,√,adenosin,inj 3 mg/mL,extracted; verify source before clinical use
+amiodaron,tab 200 mg,,151,151,17.2 ANTIARITMIA,√*,√,amiodaron,tab 200 mg*,extracted; verify source before clinical use
+amiodaron,inj 50 mg/mL,,151,151,17.2 ANTIARITMIA,,√,amiodaron,inj 50 mg/mL,extracted; verify source before clinical use
+digoksin,"tab 0,25 mg",,151,151,17.2 ANTIARITMIA,√*,√,digoksin,"tab 0,25 mg*",extracted; verify source before clinical use
+digoksin,"inj 0,25 mg/mL",,151,151,17.2 ANTIARITMIA,,√,digoksin,"inj 0,25 mg/mL",extracted; verify source before clinical use
+diltiazem,inj 50 mg,,151,151,17.2 ANTIARITMIA,,√,diltiazem,inj 50 mg,extracted; verify source before clinical use
+lidokain,inj 50 mg/mL (i.v.),,151,151,17.2 ANTIARITMIA,,√,lidokain,inj 50 mg/mL (i.v.),extracted; verify source before clinical use
+propranolol,tab 10 mg,,151,151,17.2 ANTIARITMIA,√,√,propranolol,tab 10 mg*,extracted; verify source before clinical use
+verapamil,tab 80 mg,,151,151,17.2 ANTIARITMIA,√*,√,verapamil,tab 80 mg*,extracted; verify source before clinical use
+verapamil,"inj 2,5 mg/mL",,151,151,17.2 ANTIARITMIA,,√,verapamil,"inj 2,5 mg/mL",extracted; verify source before clinical use
+amlodipin,tab 5 mg,,152,152,17.3.1 Antihipertensi Sistemik,√,√,amlodipin*,tab 5 mg,extracted; verify source before clinical use
+amlodipin,tab 10 mg,,152,152,17.3.1 Antihipertensi Sistemik,√,√,amlodipin*,tab 10 mg,extracted; verify source before clinical use
+atenolol,tab 50 mg,,152,152,17.3.1 Antihipertensi Sistemik,√,√,atenolol*,tab 50 mg,extracted; verify source before clinical use
+atenolol,tab 100 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,atenolol*,tab 100 mg,extracted; verify source before clinical use
+bisoprolol,"tab 2,5 mg",,152,152,17.3.1 Antihipertensi Sistemik,√,√,bisoprolol*,"tab 2,5 mg",extracted; verify source before clinical use
+bisoprolol,tab 5 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,bisoprolol*,tab 5 mg,extracted; verify source before clinical use
+bisoprolol,tab 10 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,bisoprolol*,tab 10 mg,extracted; verify source before clinical use
+diltiazem,kaps lepas lambat 100 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,diltiazem,kaps lepas lambat 100 mg*,extracted; verify source before clinical use
+diltiazem,kaps lepas lambat 200 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,diltiazem,kaps lepas lambat 200 mg*,extracted; verify source before clinical use
+diltiazem,inj 5 mg/mL,,152,152,17.3.1 Antihipertensi Sistemik,,√,diltiazem,inj 5 mg/mL,extracted; verify source before clinical use
+diltiazem,inj 10 mg,,152,152,17.3.1 Antihipertensi Sistemik,,√,diltiazem,inj 10 mg,extracted; verify source before clinical use
+diltiazem,inj 50 mg,,152,152,17.3.1 Antihipertensi Sistemik,,√,diltiazem,inj 50 mg,extracted; verify source before clinical use
+doksazosin,tab 1 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,doksazosin*,tab 1 mg,extracted; verify source before clinical use
+doksazosin,tab 2 mg,,152,152,17.3.1 Antihipertensi Sistemik,√*,√,doksazosin*,tab 2 mg,extracted; verify source before clinical use
+hidroklorotiazid,tab 25 mg,,153,153,17.3.1 Antihipertensi Sistemik,√,√,hidroklorotiazid*,tab 25 mg,extracted; verify source before clinical use
+imidapril,tab 5 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,imidapril*,tab 5 mg,extracted; verify source before clinical use
+imidapril,tab 10 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,imidapril*,tab 10 mg,extracted; verify source before clinical use
+irbesartan,tab 150 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,irbesartan*,tab 150 mg,extracted; verify source before clinical use
+irbesartan,tab 300 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,irbesartan*,tab 300 mg,extracted; verify source before clinical use
+kandesartan,tab 8 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,kandesartan*,tab 8 mg,extracted; verify source before clinical use
+kandesartan,tab 16 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,kandesartan*,tab 16 mg,extracted; verify source before clinical use
+kaptopril,"tab 12,5 mg",,153,153,17.3.1 Antihipertensi Sistemik,√,√,kaptopril*,"tab 12,5 mg",extracted; verify source before clinical use
+kaptopril,tab 25 mg,,153,153,17.3.1 Antihipertensi Sistemik,√,√,kaptopril*,tab 25 mg,extracted; verify source before clinical use
+kaptopril,tab 50 mg,,153,153,17.3.1 Antihipertensi Sistemik,√*,√,kaptopril*,tab 50 mg,extracted; verify source before clinical use
+klonidin,"tab 0,15 mg",,153,153,17.3.1 Antihipertensi Sistemik,√*,√,klonidin,"tab 0,15 mg*",extracted; verify source before clinical use
+klonidin,inj 150 mcg/mL (i.v.),,153,153,17.3.1 Antihipertensi Sistemik,,√,klonidin,inj 150 mcg/mL (i.v.),extracted; verify source before clinical use
+lisinopril,tab 5 mg,,154,153,17.3.1 Antihipertensi Sistemik,√,√,lisinopril*,tab 5 mg,extracted; verify source before clinical use
+lisinopril,tab 10 mg,,154,153,17.3.1 Antihipertensi Sistemik,√,√,lisinopril*,tab 10 mg,extracted; verify source before clinical use
+metildopa,tab 250 mg,,154,154,17.3.1 Antihipertensi Sistemik,√,√,metildopa*,tab 250 mg,extracted; verify source before clinical use
+metoprolol,inj 1 mg/mL,,154,154,17.3.1 Antihipertensi Sistemik,,√,metoprolol,inj 1 mg/mL,extracted; verify source before clinical use
+nifedipin,tab 10 mg,,154,154,17.3.1 Antihipertensi Sistemik,√*,√,nifedipin*,tab 10 mg,extracted; verify source before clinical use
+nifedipin,tab lepas lambat 20 mg,,154,154,17.3.1 Antihipertensi Sistemik,√*,√,nifedipin*,tab lepas lambat 20 mg,extracted; verify source before clinical use
+nifedipin,tab lepas lambat 30 mg,,154,154,17.3.1 Antihipertensi Sistemik,√*,√,nifedipin*,tab lepas lambat 30 mg,extracted; verify source before clinical use
+nikardipin,inj 1 mg/mL,,154,154,17.3.1 Antihipertensi Sistemik,,√,nikardipin,inj 1 mg/mL,extracted; verify source before clinical use
+nimodipin,tab sal selaput 30 mg,,154,154,17.3.1 Antihipertensi Sistemik,,√,nimodipin,tab sal selaput 30 mg,extracted; verify source before clinical use
+nimodipin,"inf 0,2 mg/mL",,154,154,17.3.1 Antihipertensi Sistemik,,√,nimodipin,"inf 0,2 mg/mL",extracted; verify source before clinical use
+perindopril arginin,tab 5 mg,,154,154,17.3.1 Antihipertensi Sistemik,√*,√,perindopril arginin*,tab 5 mg,extracted; verify source before clinical use
+prostaglandin (PGE 1),inj 500 mcg/mL,,155,154,17.3.1 Antihipertensi Sistemik,,√,prostaglandin (PGE 1),inj 500 mcg/mL,extracted; verify source before clinical use
+ramipril,"tab 2,5 mg",,155,155,17.3.1 Antihipertensi Sistemik,√*,√,ramipril*,"tab 2,5 mg",extracted; verify source before clinical use
+ramipril,tab 5 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,ramipril*,tab 5 mg,extracted; verify source before clinical use
+ramipril,tab 10 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,ramipril*,tab 10 mg,extracted; verify source before clinical use
+telmisartan,tab 40 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,telmisartan*,tab 40 mg,extracted; verify source before clinical use
+telmisartan,tab 80 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,telmisartan*,tab 80 mg,extracted; verify source before clinical use
+valsartan,tab 80 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,valsartan*,tab 80 mg,extracted; verify source before clinical use
+valsartan,tab 160 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,valsartan*,tab 160 mg,extracted; verify source before clinical use
+verapamil,tab 80 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,verapamil*,tab 80 mg,extracted; verify source before clinical use
+verapamil,tab lepas lambat 240 mg,,155,155,17.3.1 Antihipertensi Sistemik,√*,√,verapamil*,tab lepas lambat 240 mg,extracted; verify source before clinical use
+beraprost sodium,tab 20 mcg,,155,155,17.3.2 Antihipertensi Pulmonal,,√,beraprost sodium,tab 20 mcg,extracted; verify source before clinical use
+iloprost,ih 10 mcg/mL,,156,155,17.3.2 Antihipertensi Pulmonal,,√,iloprost,ih 10 mcg/mL,extracted; verify source before clinical use
+sildenafil,tab 20 mg,,156,156,17.3.2 Antihipertensi Pulmonal,,√,sildenafil,tab 20 mg,extracted; verify source before clinical use
+sildenafil,sir kering 10 mg/mL,,156,156,17.3.2 Antihipertensi Pulmonal,,√,sildenafil,sir kering 10 mg/mL,extracted; verify source before clinical use
+asam asetilsalisilat (asetosal),tab 80 mg,,156,156,17.4 ANTIAGREGASI PLATELET,√,√,asam asetilsalisilat (asetosal)*,tab 80 mg,extracted; verify source before clinical use
+asam asetilsalisilat (asetosal),tab sal enterik 100 mg,,156,156,17.4 ANTIAGREGASI PLATELET,√*,√,asam asetilsalisilat (asetosal)*,tab sal enterik 100 mg,extracted; verify source before clinical use
+klopidogrel,tab 75 mg,,158,157,17.4 ANTIAGREGASI PLATELET,√*,√,klopidogrel,tab 75 mg*,extracted; verify source before clinical use
+klopidogrel,tab sal selaput 300 mg,,158,157,17.4 ANTIAGREGASI PLATELET,,√,klopidogrel,tab sal selaput 300 mg,extracted; verify source before clinical use
+silostazol,tab 100 mg,,158,158,17.4 ANTIAGREGASI PLATELET,,√,silostazol,tab 100 mg,extracted; verify source before clinical use
+silostazol,kaps pelepasan lambat 100 mg,,159,158,17.4 ANTIAGREGASI PLATELET,√*,√,silostazol,kaps pelepasan lambat 100 mg*,extracted; verify source before clinical use
+tikagrelor,tab 90 mg,,159,159,17.4 ANTIAGREGASI PLATELET,,√,tikagrelor,tab 90 mg,extracted; verify source before clinical use
+alteplase,serb inj 50 mg,,160,159,17.5 TROMBOLITIK,,√,alteplase,serb inj 50 mg,extracted; verify source before clinical use
+streptokinase,"inj 1,5 juta IU",,160,160,17.5 TROMBOLITIK,,√,streptokinase,"inj 1,5 juta IU",extracted; verify source before clinical use
+bisoprolol,"tab 1,25 mg",,161,160,17.6 OBAT untuk GAGAL JANTUNG,√*,√,bisoprolol,"tab 1,25 mg*",extracted; verify source before clinical use
+bisoprolol,"tab 2,5 mg",,161,160,17.6 OBAT untuk GAGAL JANTUNG,√*,√,bisoprolol,"tab 2,5 mg*",extracted; verify source before clinical use
+bisoprolol,tab 5 mg,,161,160,17.6 OBAT untuk GAGAL JANTUNG,√*,√,bisoprolol,tab 5 mg*,extracted; verify source before clinical use
+bisoprolol,tab 10 mg,,161,160,17.6 OBAT untuk GAGAL JANTUNG,,√,bisoprolol,tab 10 mg,extracted; verify source before clinical use
+digoksin,"tab 0,25 mg",,161,161,17.6 OBAT untuk GAGAL JANTUNG,√*,√,digoksin,"tab 0,25 mg*",extracted; verify source before clinical use
+digoksin,"inj 0,25 mg/mL",,161,161,17.6 OBAT untuk GAGAL JANTUNG,,√,digoksin,"inj 0,25 mg/mL",extracted; verify source before clinical use
+furosemid,tab 40 mg,,161,161,17.6 OBAT untuk GAGAL JANTUNG,√,√,furosemid,tab 40 mg*,extracted; verify source before clinical use
+furosemid,inj 10 mg/mL (i.v./i.m.),,161,161,17.6 OBAT untuk GAGAL JANTUNG,"√, PP",√,furosemid,inj 10 mg/mL (i.v./i.m.),extracted; verify source before clinical use
+isosorbid dinitrat,inj 1 mg/mL (i.v.),,161,161,17.6 OBAT untuk GAGAL JANTUNG,,√,isosorbid dinitrat,inj 1 mg/mL (i.v.),extracted; verify source before clinical use
+ivabradin,tab 5 mg,,161,161,17.6 OBAT untuk GAGAL JANTUNG,,√,ivabradin,tab 5 mg,extracted; verify source before clinical use
+kandesartan,tab 8 mg,,161,161,17.6 OBAT untuk GAGAL JANTUNG,√*,√,kandesartan*,tab 8 mg,extracted; verify source before clinical use
+kandesartan,tab 16 mg,,162,161,17.6 OBAT untuk GAGAL JANTUNG,√*,√,kandesartan*,tab 16 mg,extracted; verify source before clinical use
+kaptopril,"tab 12,5 mg",,162,162,17.6 OBAT untuk GAGAL JANTUNG,√,√,kaptopril*,"tab 12,5 mg",extracted; verify source before clinical use
+kaptopril,tab 25 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,√,√,kaptopril*,tab 25 mg,extracted; verify source before clinical use
+kaptopril,tab 50 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,√*,√,kaptopril*,tab 50 mg,extracted; verify source before clinical use
+karvedilol,"tab 6,25 mg",,162,162,17.6 OBAT untuk GAGAL JANTUNG,√*,√,karvedilol,"tab 6,25 mg*",extracted; verify source before clinical use
+karvedilol,tab 25 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,,√,karvedilol,tab 25 mg,extracted; verify source before clinical use
+milrinon,inj 1 mg/mL,,162,162,17.6 OBAT untuk GAGAL JANTUNG,,√,milrinon,inj 1 mg/mL,extracted; verify source before clinical use
+ramipril,tab 5 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,√*,√,ramipril*,tab 5 mg,extracted; verify source before clinical use
+ramipril,tab 10 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,√*,√,ramipril*,tab 10 mg,extracted; verify source before clinical use
+sacubitril valsartan,"tab sal selaput 24,3/25,7 mg",,162,162,17.6 OBAT untuk GAGAL JANTUNG,,√,sacubitril valsartan,"tab sal selaput 24,3/25,7 mg",extracted; verify source before clinical use
+sacubitril valsartan,"tab sal selaput 48,6/51,4 mg",,162,162,17.6 OBAT untuk GAGAL JANTUNG,,√,sacubitril valsartan,"tab sal selaput 48,6/51,4 mg",extracted; verify source before clinical use
+sacubitril valsartan,"tab sal selaput 97,2/102,8 mg",,162,162,17.6 OBAT untuk GAGAL JANTUNG,,√,sacubitril valsartan,"tab sal selaput 97,2/102,8 mg",extracted; verify source before clinical use
+spironolakton,tab 25 mg,,162,162,17.6 OBAT untuk GAGAL JANTUNG,√,√,spironolakton*,tab 25 mg,extracted; verify source before clinical use
+dobutamin,"inj 12,5 mg/mL",,163,162,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,,√,dobutamin,"inj 12,5 mg/mL",extracted; verify source before clinical use
+dobutamin,inj 25 mg/mL,,163,162,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,,√,dobutamin,inj 25 mg/mL,extracted; verify source before clinical use
+dobutamin,inj 50 mg/mL,,163,162,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,,√,dobutamin,inj 50 mg/mL,extracted; verify source before clinical use
+dopamin,inj 40 mg/mL,,163,163,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,,√,dopamin,inj 40 mg/mL,extracted; verify source before clinical use
+epinefrin (adrenalin),inj 1 mg/mL,,163,163,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,"√, PP",√,epinefrin (adrenalin),inj 1 mg/mL,extracted; verify source before clinical use
+norepinefrin,inj 1 mg/mL,,163,163,17.7 OBAT untuk SYOK KARDIOGENIK dan SEPSIS,,√,norepinefrin,inj 1 mg/mL,extracted; verify source before clinical use
+atorvastatin,tab sal selaput 10 mg,,164,163,17.8 ANTIHIPERLIPIDEMIA,√,√,atorvastatin*,tab sal selaput 10 mg,extracted; verify source before clinical use
+atorvastatin,tab sal selaput 20 mg,,164,163,17.8 ANTIHIPERLIPIDEMIA,√,√,atorvastatin*,tab sal selaput 20 mg,extracted; verify source before clinical use
+fenofibrat,kaps 100 mg,,164,164,17.8 ANTIHIPERLIPIDEMIA,,√,fenofibrat,kaps 100 mg,extracted; verify source before clinical use
+fenofibrat,kaps 300 mg,,164,164,17.8 ANTIHIPERLIPIDEMIA,,√,fenofibrat,kaps 300 mg,extracted; verify source before clinical use
+gemfibrozil,kapl 300 mg,,164,164,17.8 ANTIHIPERLIPIDEMIA,,√,gemfibrozil,kapl 300 mg,extracted; verify source before clinical use
+gemfibrozil,kapl 600 mg,,164,164,17.8 ANTIHIPERLIPIDEMIA,,√,gemfibrozil,kapl 600 mg,extracted; verify source before clinical use
+kolestiramin,serb 4 g,,165,165,17.8 ANTIHIPERLIPIDEMIA,,√,kolestiramin,serb 4 g,extracted; verify source before clinical use
+pravastatin,tab 10 mg,,165,165,17.8 ANTIHIPERLIPIDEMIA,,√,pravastatin,tab 10 mg,extracted; verify source before clinical use
+pravastatin,tab 20 mg,,165,165,17.8 ANTIHIPERLIPIDEMIA,,√,pravastatin,tab 20 mg,extracted; verify source before clinical use
+rosuvastatin,tab 10 mg,,166,165,17.8 ANTIHIPERLIPIDEMIA,√*,√,rosuvastatin*,tab 10 mg,extracted; verify source before clinical use
+simvastatin,tab 10 mg,,166,166,17.8 ANTIHIPERLIPIDEMIA,√,√,simvastatin,tab 10 mg*,extracted; verify source before clinical use
+simvastatin,tab 20 mg,,167,166,17.8 ANTIHIPERLIPIDEMIA,√,√,simvastatin,tab 20 mg*,extracted; verify source before clinical use
+simvastatin,tab 40 mg,,167,166,17.8 ANTIHIPERLIPIDEMIA,√,√,simvastatin,tab 40 mg,extracted; verify source before clinical use
+efedrin,inj 50 mg/mL,,167,167,17.9 HIPOTENSI akibat ANESTESI REGIONAL,,√,efedrin,inj 50 mg/mL,extracted; verify source before clinical use
+fenilefrin HCl,inj 10 mg/mL,,167,167,17.9 HIPOTENSI akibat ANESTESI REGIONAL,,√,fenilefrin HCl,inj 10 mg/mL,extracted; verify source before clinical use
+asam retinoat,"krim 0,05%",,167,167,18.1 ANTIAKNE,√,√,asam retinoat,"krim 0,05%",extracted; verify source before clinical use
+asam retinoat,"krim 0,1%",,167,167,18.1 ANTIAKNE,,√,asam retinoat,"krim 0,1%",extracted; verify source before clinical use
+basitrasin + polimiksin B,salep (basitrasin 500 IU/g; polimiksin B 10.000 IU/g),basitrasin 500 IU/g; polimiksin B 10.000 IU/g,167,167,18.2 ANTIBAKTERI,√,√,"antibakteri, kombinasi KDT/FDC mengandung:",salep (basitrasin 500 IU/g; polimiksin B 10.000 IU/g),extracted; verify source before clinical use
+asam fusidat,krim 2%,,167,167,18.2 ANTIBAKTERI,,√,asam fusidat,krim 2%,extracted; verify source before clinical use
+framisetin sulfat,tulle 1%,,167,167,18.2 ANTIBAKTERI,√,√,framisetin sulfat,tulle 1%,extracted; verify source before clinical use
+mupirosin,krim 2%,,167,167,18.2 ANTIBAKTERI,,√,mupirosin,krim 2%,extracted; verify source before clinical use
+mupirosin,salep 2%,,167,167,18.2 ANTIBAKTERI,,√,mupirosin,salep 2%,extracted; verify source before clinical use
+perak sulfadiazin,krim 1%,,168,167,18.2 ANTIBAKTERI,√,√,perak sulfadiazin,krim 1%,extracted; verify source before clinical use
+asam benzoat + asam salisilat,salep (asam benzoat 6%; asam salisilat 3%),asam benzoat 6%; asam salisilat 3%,168,168,18.3 ANTIFUNGI,√,√,"antifungi, kombinasi KDT/FDC mengandung:",salep (asam benzoat 6%; asam salisilat 3%),extracted; verify source before clinical use
+ketokonazol,krim 2%,,168,168,18.3 ANTIFUNGI,√,√,ketokonazol,krim 2%,extracted; verify source before clinical use
+ketokonazol,scalp sol 2%,,168,168,18.3 ANTIFUNGI,√,√,ketokonazol,scalp sol 2%,extracted; verify source before clinical use
+klotrimazol,tab vaginal 100 mg,,168,168,18.3 ANTIFUNGI,,√,klotrimazol,tab vaginal 100 mg,extracted; verify source before clinical use
+mikonazol,krim 2%,,168,168,18.3 ANTIFUNGI,√,√,mikonazol,krim 2%,extracted; verify source before clinical use
+mikonazol,serb 2%,,168,168,18.3 ANTIFUNGI,√,√,mikonazol,serb 2%,extracted; verify source before clinical use
+nistatin,tab vaginal 100.000 IU,,168,168,18.3 ANTIFUNGI,√,√,nistatin,tab vaginal 100.000 IU,extracted; verify source before clinical use
+asiklovir,krim 5%,,168,168,18.4.1 Antiherpes,√,√,asiklovir,krim 5%,extracted; verify source before clinical use
+betametason,"krim 0,05%",,168,168,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,betametason,"krim 0,05%",extracted; verify source before clinical use
+betametason,"krim 0,1%",,168,168,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,betametason,"krim 0,1%",extracted; verify source before clinical use
+desoksimetason,"krim 0,25%",,168,168,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,desoksimetason,"krim 0,25%",extracted; verify source before clinical use
+desoksimetason,"salep 0,25%",,168,168,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,desoksimetason,"salep 0,25%",extracted; verify source before clinical use
+diflukortolon valerat,"salep 0,1%",,169,168,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,diflukortolon valerat,"salep 0,1%",extracted; verify source before clinical use
+flusinolon asetonid,"krim 0,025%",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,flusinolon asetonid,"krim 0,025%",extracted; verify source before clinical use
+flusinolon asetonid,"salep 0,025%",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,flusinolon asetonid,"salep 0,025%",extracted; verify source before clinical use
+hidrokortison,krim 1%,,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,hidrokortison,krim 1%,extracted; verify source before clinical use
+hidrokortison,"krim 2,5%",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,hidrokortison,"krim 2,5%",extracted; verify source before clinical use
+klobetasol propionat,"krim 0,05 %",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,klobetasol propionat,"krim 0,05 %",extracted; verify source before clinical use
+klobetasol propionat,"salep 0,05 %",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,,√,klobetasol propionat,"salep 0,05 %",extracted; verify source before clinical use
+mometason furoat,"krim 0,1%",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,mometason furoat,"krim 0,1%",extracted; verify source before clinical use
+mometason furoat,"salep 0,1%",,169,169,18.5 ANTIINFLAMASI dan ANTIPRURITIK,√,√,mometason furoat,"salep 0,1%",extracted; verify source before clinical use
+permetrin,krim 5%,,169,169,18.6 ANTISKABIES dan ANTIPEDIKULOSIS,√,√,permetrin,krim 5%,extracted; verify source before clinical use
+salep 2−4,salep,,169,169,18.6 ANTISKABIES dan ANTIPEDIKULOSIS,√,√,salep 2−4,salep,extracted; verify source before clinical use
+perak nitrat,lar 20%,,169,169,18.7 KAUSTIK,,√,perak nitrat,lar 20%,extracted; verify source before clinical use
+polikresulen,lar,,169,169,18.7 KAUSTIK,,√,polikresulen,lar,extracted; verify source before clinical use
+podofilin,tingtur 25%,,170,169,18.7 KAUSTIK,,√,podofilin,tingtur 25%,extracted; verify source before clinical use
+asam salisilat,salep 2%,,170,170,18.8 KERATOLITIK dan KERATOPLASTIK,√,√,asam salisilat,salep 2%,extracted; verify source before clinical use
+asam salisilat,salep 5%,,170,170,18.8 KERATOLITIK dan KERATOPLASTIK,√,√,asam salisilat,salep 5%,extracted; verify source before clinical use
+asam salisilat,salep 10%,,170,170,18.8 KERATOLITIK dan KERATOPLASTIK,√,√,asam salisilat,salep 10%,extracted; verify source before clinical use
+liquor carbonis detergens,lar 5%,,170,170,18.8 KERATOLITIK dan KERATOPLASTIK,√,√,liquor carbonis detergens,lar 5%,extracted; verify source before clinical use
+bedak salisil,serb 2%,,170,170,18.9 LAIN–LAIN,√,√,bedak salisil,serb 2%,extracted; verify source before clinical use
+kalamin,lotio,,170,170,18.9 LAIN–LAIN,√,√,kalamin,lotio,extracted; verify source before clinical use
+triamsinolon asetonid,inj 10 mg/mL,,170,170,18.9 LAIN–LAIN,,√,triamsinolon asetonid,inj 10 mg/mL,extracted; verify source before clinical use
+triamsinolon asetonid,inj 40 mg/mL,,170,170,18.9 LAIN–LAIN,,√,triamsinolon asetonid,inj 40 mg/mL,extracted; verify source before clinical use
+urea,krim 10%,,170,170,18.9 LAIN–LAIN,√,√,urea,krim 10%,extracted; verify source before clinical use
+urea,krim 20%,,170,170,18.9 LAIN–LAIN,√,√,urea,krim 20%,extracted; verify source before clinical use
+dialisa peritoneal,lar intraperitoneal,,170,170,19. LARUTAN DIALISIS PERITONEAL,,√,dialisa peritoneal,lar intraperitoneal,extracted; verify source before clinical use
+hemodialisa,lar,,170,170,19. LARUTAN DIALISIS PERITONEAL,,√,hemodialisa,lar,extracted; verify source before clinical use
+garam oralit,serb,,171,171,20.1 ORAL,√,√,garam oralit,serb,extracted; verify source before clinical use
+kalium klorida,tab lepas lambat 600 mg,,171,171,20.1 ORAL,√,√,kalium klorida,tab lepas lambat 600 mg,extracted; verify source before clinical use
+kalium aspartat,tab sal selaput 300 mg,,171,171,20.1 ORAL,,√,kalium aspartat,tab sal selaput 300 mg,extracted; verify source before clinical use
+natrium bikarbonat,tab 500 mg,,171,171,20.1 ORAL,√,√,natrium bikarbonat,tab 500 mg,extracted; verify source before clinical use
+zinc,drops 10 mg/mL,,171,171,20.1 ORAL,√,√,zinc,drops 10 mg/mL,extracted; verify source before clinical use
+air steril untuk injeksi,cairan inj,,172,172,20.3 LAIN–LAIN,√,√,air steril untuk injeksi,cairan inj,extracted; verify source before clinical use
+air untuk irigasi,inf,,172,172,20.3 LAIN–LAIN,,√,air untuk irigasi,inf,extracted; verify source before clinical use
+manitol,inf 20%,,172,172,20.3 LAIN–LAIN,,√,manitol,inf 20%,extracted; verify source before clinical use
+manitol,inf 20%,,172,172,21. OBAT untuk MATA,,√,manitol,inf 20%,extracted; verify source before clinical use
+tetrakain,"tts mata 0,5%",,172,172,21.1 ANESTETIK LOKAL,√,√,tetrakain,"tts mata 0,5%",extracted; verify source before clinical use
+amfoterisin B,salep mata 1%,,172,172,21.2 ANTIMIKROBA,,√,amfoterisin B,salep mata 1%,extracted; verify source before clinical use
+asam fusidat,tts mata 1%,,172,172,21.2 ANTIMIKROBA,,√,asam fusidat,tts mata 1%,extracted; verify source before clinical use
+asiklovir,salep mata 3%,,172,172,21.2 ANTIMIKROBA,,√,asiklovir,salep mata 3%,extracted; verify source before clinical use
+gentamisin,"salep mata 0,3%",,172,172,21.2 ANTIMIKROBA,√,√,gentamisin,"salep mata 0,3%",extracted; verify source before clinical use
+gentamisin,"tts mata 0,3%",,173,172,21.2 ANTIMIKROBA,√,√,gentamisin,"tts mata 0,3%",extracted; verify source before clinical use
+gentamisin,tts mata 1%,,173,172,21.2 ANTIMIKROBA,,√,gentamisin,tts mata 1%,extracted; verify source before clinical use
+kloramfenikol,salep mata 1%,,173,173,21.2 ANTIMIKROBA,√,√,kloramfenikol,salep mata 1%,extracted; verify source before clinical use
+kloramfenikol,"tts mata 0,5%",,173,173,21.2 ANTIMIKROBA,√,√,kloramfenikol,"tts mata 0,5%",extracted; verify source before clinical use
+kloramfenikol,tts mata 1%,,173,173,21.2 ANTIMIKROBA,√,√,kloramfenikol,tts mata 1%,extracted; verify source before clinical use
+levofloksasin,"tts mata 0,5%",,173,173,21.2 ANTIMIKROBA,,√,levofloksasin,"tts mata 0,5%",extracted; verify source before clinical use
+moksifloksasin,"tts mata 0,5%",,173,173,21.2 ANTIMIKROBA,,√,moksifloksasin,"tts mata 0,5%",extracted; verify source before clinical use
+natamisin,tts mata 50 mg/mL,,173,173,21.2 ANTIMIKROBA,,√,natamisin,tts mata 50 mg/mL,extracted; verify source before clinical use
+natamisin,tts mata 5%,,173,173,21.2 ANTIMIKROBA,,√,natamisin,tts mata 5%,extracted; verify source before clinical use
+oksitetrasiklin,salep mata 1%,,173,173,21.2 ANTIMIKROBA,√,√,oksitetrasiklin,salep mata 1%,extracted; verify source before clinical use
+tobramisin,"tts mata 0,3%",,173,173,21.2 ANTIMIKROBA,,√,tobramisin,"tts mata 0,3%",extracted; verify source before clinical use
+betametason,tts mata 1 mg/mL,,174,174,21.3 ANTIINFLAMASI,,√,betametason,tts mata 1 mg/mL,extracted; verify source before clinical use
+fluorometolon,"tts mata 0,1%",,174,174,21.3 ANTIINFLAMASI,,√,fluorometolon,"tts mata 0,1%",extracted; verify source before clinical use
+natrium diklofenak,tts mata 1 mg/mL,,174,174,21.3 ANTIINFLAMASI,√,√,natrium diklofenak,tts mata 1 mg/mL,extracted; verify source before clinical use
+olopatadin,"tts mata 0,1%",,174,174,21.3 ANTIINFLAMASI,√,√,olopatadin,"tts mata 0,1%",extracted; verify source before clinical use
+prednisolon,tts mata 10 mg/mL,,174,174,21.3 ANTIINFLAMASI,,√,prednisolon,tts mata 10 mg/mL,extracted; verify source before clinical use
+triamsinolon asetonid,inj 40 mg/mL,,174,174,21.3 ANTIINFLAMASI,,√,triamsinolon asetonid,inj 40 mg/mL,extracted; verify source before clinical use
+atropin,"tts mata 0,5%",,174,174,21.4 MIDRIATIK,,√,atropin,"tts mata 0,5%",extracted; verify source before clinical use
+atropin,tts mata 1%,,174,174,21.4 MIDRIATIK,,√,atropin,tts mata 1%,extracted; verify source before clinical use
+fenilefrin HCl,tts mata 10%,,175,174,21.4 MIDRIATIK,,√,fenilefrin HCl,tts mata 10%,extracted; verify source before clinical use
+homatropin,tts mata 2%,,175,175,21.4 MIDRIATIK,,√,homatropin,tts mata 2%,extracted; verify source before clinical use
+siklopentolat,tts mata 1%,,175,175,21.4 MIDRIATIK,,√,siklopentolat,tts mata 1%,extracted; verify source before clinical use
+asetazolamid,tab 250 mg,,175,175,21.5 MIOTIK dan ANTIGLAUKOMA,√,√,asetazolamid,tab 250 mg,extracted; verify source before clinical use
+betaksolol,"tts mata 0,5%",,175,175,21.5 MIOTIK dan ANTIGLAUKOMA,,√,betaksolol,"tts mata 0,5%",extracted; verify source before clinical use
+brinzolamid,tts mata 1%,,175,175,21.5 MIOTIK dan ANTIGLAUKOMA,,√,brinzolamid,tts mata 1%,extracted; verify source before clinical use
+gliserol,lar 50%,,175,175,21.5 MIOTIK dan ANTIGLAUKOMA,,√,gliserol,lar 50%,extracted; verify source before clinical use
+brinzolamid + timolol,"tts mata (brinzolamid 1%; timolol 0,5%)","brinzolamid 1%; timolol 0,5%",176,175,21.5 MIOTIK dan ANTIGLAUKOMA,,√,"kombinasi KDT/FDC, setiap mL mengandung:","tts mata (brinzolamid 1%; timolol 0,5%)",extracted; verify source before clinical use
+latanoprost + timolol,"tts mata (latanoprost 0,05 mg; timolol 5 mg)","latanoprost 0,05 mg; timolol 5 mg",176,176,21.5 MIOTIK dan ANTIGLAUKOMA,,√,"kombinasi KDT/FDC, setiap mL mengandung:","tts mata (latanoprost 0,05 mg; timolol 5 mg)",extracted; verify source before clinical use
+travoprost + timolol,"tts mata (travoprost 0,004%; timolol 0,50%)","travoprost 0,004%; timolol 0,50%",176,176,21.5 MIOTIK dan ANTIGLAUKOMA,,√,"kombinasi KDT/FDC, setiap mL mengandung:","tts mata (travoprost 0,004%; timolol 0,50%)",extracted; verify source before clinical use
+latanoprost,"tts mata 0,005%",,176,176,21.5 MIOTIK dan ANTIGLAUKOMA,,√,latanoprost,"tts mata 0,005%",extracted; verify source before clinical use
+pilokarpin,tts mata 2%,,176,176,21.5 MIOTIK dan ANTIGLAUKOMA,√,√,pilokarpin,tts mata 2%,extracted; verify source before clinical use
+timolol,"tts mata 0,25%",,177,176,21.5 MIOTIK dan ANTIGLAUKOMA,√,√,timolol,"tts mata 0,25%",extracted; verify source before clinical use
+timolol,"tts mata 0,5%",,177,176,21.5 MIOTIK dan ANTIGLAUKOMA,√,√,timolol,"tts mata 0,5%",extracted; verify source before clinical use
+travoprost,"tts mata 0,004%",,177,177,21.5 MIOTIK dan ANTIGLAUKOMA,,√,travoprost,"tts mata 0,004%",extracted; verify source before clinical use
+dinatrium edetat,"tts mata 3,5 mg/mL",,177,177,21.6 LAIN–LAIN,,√,dinatrium edetat,"tts mata 3,5 mg/mL",extracted; verify source before clinical use
+karboksimetilselulosa,tts mata,,177,177,21.6 LAIN–LAIN,,√,karboksimetilselulosa,tts mata,extracted; verify source before clinical use
+natrium klorida + kalium klorida,"tts mata (natrium klorida 4,40 mg; kalium klorida 0,80 mg)","natrium klorida 4,40 mg; kalium klorida 0,80 mg",177,177,21.6 LAIN–LAIN,,√,"kombinasi KDT/FDC, setiap mL mengandung:","tts mata (natrium klorida 4,40 mg; kalium klorida 0,80 mg)",extracted; verify source before clinical use
+natrium hialuronat,tts mata,,177,177,21.6 LAIN–LAIN,,√,natrium hialuronat,tts mata,extracted; verify source before clinical use
+natrium klorida,tts mata 50 mg/mL,,177,177,21.6 LAIN–LAIN,,√,natrium klorida,tts mata 50 mg/mL,extracted; verify source before clinical use
+oksimetazolin,"tts mata 0,25 mg/mL",,177,177,21.6 LAIN–LAIN,,√,oksimetazolin,"tts mata 0,25 mg/mL",extracted; verify source before clinical use
+povidon iodin,"tts mata 2,5%",,178,177,21.6 LAIN–LAIN,√,√,povidon iodin,"tts mata 2,5%",extracted; verify source before clinical use
+ranibizumab,inj 10 mg/mL,,178,178,21.6 LAIN–LAIN,,√,ranibizumab,inj 10 mg/mL,extracted; verify source before clinical use
+retinol (vitamin A),gel mata 10 mg,,178,178,21.6 LAIN–LAIN,,√,retinol (vitamin A),gel mata 10 mg,extracted; verify source before clinical use
+metilergometrin,"tab 0,125 mg",,179,179,22. OKSITOSIK,√,√,metilergometrin,"tab 0,125 mg",extracted; verify source before clinical use
+metilergometrin,"inj 0,2 mg/mL",,179,179,22. OKSITOSIK,√,√,metilergometrin,"inj 0,2 mg/mL",extracted; verify source before clinical use
+oksitosin,inj 10 IU/mL,,179,179,22. OKSITOSIK,√,√,oksitosin,inj 10 IU/mL,extracted; verify source before clinical use
+alprazolam,"tab 0,25 mg",,179,179,23.1 ANTIANSIETAS,,√,alprazolam,"tab 0,25 mg",extracted; verify source before clinical use
+alprazolam,"tab 0,5 mg",,179,179,23.1 ANTIANSIETAS,,√,alprazolam,"tab 0,5 mg",extracted; verify source before clinical use
+alprazolam,tab 1 mg,,179,179,23.1 ANTIANSIETAS,,√,alprazolam,tab 1 mg,extracted; verify source before clinical use
+diazepam,tab 2 mg,,179,179,23.1 ANTIANSIETAS,√,√,diazepam,tab 2 mg,extracted; verify source before clinical use
+diazepam,tab 5 mg,,179,179,23.1 ANTIANSIETAS,√,√,diazepam,tab 5 mg,extracted; verify source before clinical use
+diazepam,inj 5 mg/mL,,179,179,23.1 ANTIANSIETAS,√,√,diazepam,inj 5 mg/mL,extracted; verify source before clinical use
+klobazam,tab 10 mg,,179,179,23.1 ANTIANSIETAS,,√,klobazam,tab 10 mg,extracted; verify source before clinical use
+lorazepam,"tab 0,5 mg",,180,179,23.1 ANTIANSIETAS,√,√,lorazepam,"tab 0,5 mg",extracted; verify source before clinical use
+lorazepam,tab 1 mg,,180,179,23.1 ANTIANSIETAS,√,√,lorazepam,tab 1 mg,extracted; verify source before clinical use
+lorazepam,tab 2 mg,,180,179,23.1 ANTIANSIETAS,√,√,lorazepam,tab 2 mg,extracted; verify source before clinical use
+amitriptilin,tab 25 mg,,180,180,23.2 ANTIDEPRESI,√,√,amitriptilin*,tab 25 mg,extracted; verify source before clinical use
+esitalopram,tab 10 mg,,180,180,23.2 ANTIDEPRESI,,√,esitalopram,tab 10 mg,extracted; verify source before clinical use
+esitalopram,tab 20 mg,,180,180,23.2 ANTIDEPRESI,,√,esitalopram,tab 20 mg,extracted; verify source before clinical use
+fluoksetin,tab/kaps 10 mg,,180,180,23.2 ANTIDEPRESI,√,√,fluoksetin*,tab/kaps 10 mg,extracted; verify source before clinical use
+fluoksetin,tab/kaps 20 mg,,180,180,23.2 ANTIDEPRESI,√,√,fluoksetin*,tab/kaps 20 mg,extracted; verify source before clinical use
+fluvoksamin,tab sal selaput 50 mg,,180,180,23.2 ANTIDEPRESI,√*,√,fluvoksamin*,tab sal selaput 50 mg,extracted; verify source before clinical use
+fluvoksamin,tab sal selaput 100 mg,,180,180,23.2 ANTIDEPRESI,√*,√,fluvoksamin*,tab sal selaput 100 mg,extracted; verify source before clinical use
+maprotilin,tab sal selaput 25 mg,,180,180,23.2 ANTIDEPRESI,,√,maprotilin,tab sal selaput 25 mg,extracted; verify source before clinical use
+maprotilin,tab sal selaput 50 mg,,180,180,23.2 ANTIDEPRESI,,√,maprotilin,tab sal selaput 50 mg,extracted; verify source before clinical use
+sertralin,tab sal 50 mg,,181,180,23.2 ANTIDEPRESI,√*,√,sertralin*,tab sal 50 mg,extracted; verify source before clinical use
+fluoksetin,tab/kaps 10 mg,,181,181,23.3 ANTIOBSESI KOMPULSI,√,√,fluoksetin,tab/kaps 10 mg,extracted; verify source before clinical use
+fluoksetin,tab/kaps 20 mg,,181,181,23.3 ANTIOBSESI KOMPULSI,√,√,fluoksetin,tab/kaps 20 mg,extracted; verify source before clinical use
+fluvoksamin,tab sal selaput 50 mg,,181,181,23.3 ANTIOBSESI KOMPULSI,√*,√,fluvoksamin*,tab sal selaput 50 mg,extracted; verify source before clinical use
+fluvoksamin,tab sal selaput 100 mg,,181,181,23.3 ANTIOBSESI KOMPULSI,√*,√,fluvoksamin*,tab sal selaput 100 mg,extracted; verify source before clinical use
+aripiprazol,tab 5 mg,,181,181,23.4 ANTIPSIKOTIK,,√,aripiprazol,tab 5 mg,extracted; verify source before clinical use
+aripiprazol,tab dispersible 10 mg,,181,181,23.4 ANTIPSIKOTIK,√*,√,aripiprazol,tab dispersible 10 mg*,extracted; verify source before clinical use
+aripiprazol,tab dispersible 15 mg,,181,181,23.4 ANTIPSIKOTIK,√*,√,aripiprazol,tab dispersible 15 mg*,extracted; verify source before clinical use
+aripiprazol,oral solution 1 mg/mL,,181,181,23.4 ANTIPSIKOTIK,,√,aripiprazol,oral solution 1 mg/mL,extracted; verify source before clinical use
+flufenazin dekanoat,inj 25 mg/mL (i.m.),,181,181,23.4 ANTIPSIKOTIK,√,√,flufenazin dekanoat,inj 25 mg/mL (i.m.)*,extracted; verify source before clinical use
+haloperidol,"tab 0,5 mg",,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,"tab 0,5 mg*",extracted; verify source before clinical use
+haloperidol,"tab 1,5 mg",,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,"tab 1,5 mg*",extracted; verify source before clinical use
+haloperidol,tab 2 mg,,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,tab 2 mg*,extracted; verify source before clinical use
+haloperidol,tab 5 mg,,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,tab 5 mg*,extracted; verify source before clinical use
+haloperidol,drops 2 mg/mL,,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,drops 2 mg/mL,extracted; verify source before clinical use
+haloperidol,inj 5 mg/mL (i.m.),,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol,inj 5 mg/mL (i.m.),extracted; verify source before clinical use
+haloperidol dekanoat,inj 50 mg/mL,,182,182,23.4 ANTIPSIKOTIK,√,√,haloperidol dekanoat,inj 50 mg/mL*,extracted; verify source before clinical use
+klorpromazin,tab 25 mg,,182,182,23.4 ANTIPSIKOTIK,√,√,klorpromazin,tab 25 mg,extracted; verify source before clinical use
+klorpromazin,tab 100 mg,,182,182,23.4 ANTIPSIKOTIK,√,√,klorpromazin,tab 100 mg*,extracted; verify source before clinical use
+klorpromazin,inj 5 mg/mL (i.m.),,182,182,23.4 ANTIPSIKOTIK,√,√,klorpromazin,inj 5 mg/mL (i.m.),extracted; verify source before clinical use
+klozapin,tab 25 mg,,183,182,23.4 ANTIPSIKOTIK,,√,klozapin,tab 25 mg,extracted; verify source before clinical use
+klozapin,tab 100 mg,,183,182,23.4 ANTIPSIKOTIK,√*,√,klozapin,tab 100 mg*,extracted; verify source before clinical use
+olanzapin,tab sal selaput 5 mg,,183,183,23.4 ANTIPSIKOTIK,√*,√,olanzapin,tab sal selaput 5 mg*,extracted; verify source before clinical use
+olanzapin,tab sal selaput 10 mg,,183,183,23.4 ANTIPSIKOTIK,√*,√,olanzapin,tab sal selaput 10 mg*,extracted; verify source before clinical use
+olanzapin,inj 10 mg,,183,183,23.4 ANTIPSIKOTIK,,√,olanzapin,inj 10 mg,extracted; verify source before clinical use
+paliperidon palmitat,"inj 75 mg/0,75 mL",,184,184,23.4 ANTIPSIKOTIK,√*,√,paliperidon palmitat*,"inj 75 mg/0,75 mL",extracted; verify source before clinical use
+paliperidon palmitat,inj 100 mg/mL,,184,184,23.4 ANTIPSIKOTIK,√*,√,paliperidon palmitat*,inj 100 mg/mL,extracted; verify source before clinical use
+paliperidon palmitat,"inj 150 mg/1,5 mL",,184,184,23.4 ANTIPSIKOTIK,√*,√,paliperidon palmitat*,"inj 150 mg/1,5 mL",extracted; verify source before clinical use
+quetiapin,tab 100 mg,,184,184,23.4 ANTIPSIKOTIK,,√,quetiapin,tab 100 mg,extracted; verify source before clinical use
+quetiapin,tab 200 mg,,184,184,23.4 ANTIPSIKOTIK,,√,quetiapin,tab 200 mg,extracted; verify source before clinical use
+quetiapin,tab pelepasan lambat 150 mg,,184,184,23.4 ANTIPSIKOTIK,√*,√,quetiapin,tab pelepasan lambat 150 mg*,extracted; verify source before clinical use
+quetiapin,tab pelepasan lambat 200 mg,,185,184,23.4 ANTIPSIKOTIK,√*,√,quetiapin,tab pelepasan lambat 200 mg*,extracted; verify source before clinical use
+quetiapin,tab pelepasan lambat 300 mg,,185,184,23.4 ANTIPSIKOTIK,√*,√,quetiapin,tab pelepasan lambat 300 mg*,extracted; verify source before clinical use
+quetiapin,tab pelepasan lambat 400 mg,,185,184,23.4 ANTIPSIKOTIK,√*,√,quetiapin,tab pelepasan lambat 400 mg*,extracted; verify source before clinical use
+risperidon,tab 1 mg,,185,185,23.4 ANTIPSIKOTIK,√,√,risperidon,tab 1 mg*,extracted; verify source before clinical use
+risperidon,tab 2 mg,,185,185,23.4 ANTIPSIKOTIK,√,√,risperidon,tab 2 mg*,extracted; verify source before clinical use
+risperidon,tab 3 mg,,185,185,23.4 ANTIPSIKOTIK,√*,√,risperidon,tab 3 mg*,extracted; verify source before clinical use
+risperidon,oral solution 1 mg/mL,,185,185,23.4 ANTIPSIKOTIK,,√,risperidon,oral solution 1 mg/mL,extracted; verify source before clinical use
+trifluoperazin,tab sal selaput 5 mg,,185,185,23.4 ANTIPSIKOTIK,√,√,trifluoperazin*,tab sal selaput 5 mg,extracted; verify source before clinical use
+metilfenidat,tab 10 mg,,185,185,23.5 OBAT untuk ADHD (,,√,metilfenidat,tab 10 mg,extracted; verify source before clinical use
+metilfenidat,tab lepas lambat 18 mg,,185,185,23.5 OBAT untuk ADHD (,,√,metilfenidat,tab lepas lambat 18 mg,extracted; verify source before clinical use
+metilfenidat,tab lepas lambat 36 mg,,185,185,23.5 OBAT untuk ADHD (,,√,metilfenidat,tab lepas lambat 36 mg,extracted; verify source before clinical use
+litium karbonat,tab 200 mg,,185,185,23.6 OBAT untuk GANGGUAN BIPOLAR,,√,litium karbonat,tab 200 mg,extracted; verify source before clinical use
+litium karbonat,tab 400 mg,,185,185,23.6 OBAT untuk GANGGUAN BIPOLAR,,√,litium karbonat,tab 400 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 250 mg,,186,186,23.6 OBAT untuk GANGGUAN BIPOLAR,√*,√,valproat*,tab lepas lambat 250 mg,extracted; verify source before clinical use
+valproat,tab lepas lambat 500 mg,,186,186,23.6 OBAT untuk GANGGUAN BIPOLAR,√*,√,valproat*,tab lepas lambat 500 mg,extracted; verify source before clinical use
+valproat,tab sal enterik 250 mg,,186,186,23.6 OBAT untuk GANGGUAN BIPOLAR,√*,√,valproat*,tab sal enterik 250 mg,extracted; verify source before clinical use
+metadon,sir 50 mg/5 mL,,186,186,23.7 OBAT untuk PROGRAM KETERGANTUNGAN,√,√,[P] metadon,sir 50 mg/5 mL,extracted; verify source before clinical use
+atrakurium,inj 10 mg/mL,,186,186,24.1 RELAKSAN OTOT PERIFER,,√,atrakurium,inj 10 mg/mL,extracted; verify source before clinical use
+rokuronium,inj 10 mg/mL,,186,186,24.1 RELAKSAN OTOT PERIFER,,√,rokuronium,inj 10 mg/mL,extracted; verify source before clinical use
+suksinilkolin,inj 20 mg/mL,,186,186,24.1 RELAKSAN OTOT PERIFER,,√,suksinilkolin,inj 20 mg/mL,extracted; verify source before clinical use
+suksinilkolin,inj 50 mg/mL (i.v./i.m.),,186,186,24.1 RELAKSAN OTOT PERIFER,,√,suksinilkolin,inj 50 mg/mL (i.v./i.m.),extracted; verify source before clinical use
+neostigmin,"inj 0,5 mg/mL",,186,186,24.2 REVERSAL RELAKSAN OTOT,,√,neostigmin,"inj 0,5 mg/mL",extracted; verify source before clinical use
+sugammadeks,inj 100 mg/mL,,187,186,24.2 REVERSAL RELAKSAN OTOT,,√,sugammadeks,inj 100 mg/mL,extracted; verify source before clinical use
+neostigmin,"inj 0,5 mg/mL",,187,187,24.3 OBAT untuk MIASTENIA GRAVIS,,√,neostigmin,"inj 0,5 mg/mL",extracted; verify source before clinical use
+piridostigmin,tab 60 mg,,187,187,24.3 OBAT untuk MIASTENIA GRAVIS,,√,piridostigmin,tab 60 mg,extracted; verify source before clinical use
+donepezil,tab sal selaput 5 mg,,187,187,24.4 OBAT ANTI DEMENSIA,,√,donepezil,tab sal selaput 5 mg,extracted; verify source before clinical use
+donepezil,tab dispersible 10 mg,,187,187,24.4 OBAT ANTI DEMENSIA,,√,donepezil,tab dispersible 10 mg,extracted; verify source before clinical use
+aluminium hidroksida + magnesium hidroksida,tab kunyah (aluminium hidroksida 200 mg; magnesium hidroksida 200 mg),aluminium hidroksida 200 mg; magnesium hidroksida 200 mg,187,187,25.1 ANTASIDA dan ANTIULKUS,√,√,"antasida, kombinasi:",tab kunyah (aluminium 200 mg hidroksida; magnesium 200 mg hidroksida),extracted; verify source before clinical use
+aluminium hidroksida + magnesium hidroksida,susp (aluminium hidroksida 200 mg; magnesium hidroksida 200 mg),aluminium hidroksida 200 mg; magnesium hidroksida 200 mg,188,187,25.1 ANTASIDA dan ANTIULKUS,√,√,"antasida, kombinasi:",susp (aluminium 200 mg hidroksida; magnesium 200 mg hidroksida),extracted; verify source before clinical use
+cisaprid,tab 5 mg,,188,188,25.1 ANTASIDA dan ANTIULKUS,,√,cisaprid,tab 5 mg,extracted; verify source before clinical use
+esomeprazol,serb inj 40 mg (i.v.),,188,188,25.1 ANTASIDA dan ANTIULKUS,,√,esomeprazol,serb inj 40 mg (i.v.),extracted; verify source before clinical use
+lansoprazol,kaps 30 mg,,188,188,25.1 ANTASIDA dan ANTIULKUS,,√,lansoprazol,kaps 30 mg,extracted; verify source before clinical use
+lansoprazol,serb inj 30 mg,,188,188,25.1 ANTASIDA dan ANTIULKUS,,√,lansoprazol,serb inj 30 mg,extracted; verify source before clinical use
+omeprazol,kaps 20 mg,,189,189,25.1 ANTASIDA dan ANTIULKUS,√,√,omeprazol,kaps 20 mg,extracted; verify source before clinical use
+omeprazol,inj 40 mg,,189,189,25.1 ANTASIDA dan ANTIULKUS,√,√,omeprazol,inj 40 mg,extracted; verify source before clinical use
+ranitidin,tab 150 mg,,189,189,25.1 ANTASIDA dan ANTIULKUS,√,√,ranitidin,tab 150 mg,extracted; verify source before clinical use
+ranitidin,inj 25 mg/mL,,189,189,25.1 ANTASIDA dan ANTIULKUS,,√,ranitidin,inj 25 mg/mL,extracted; verify source before clinical use
+sukralfat,tab 500 mg,,189,189,25.1 ANTASIDA dan ANTIULKUS,,√,sukralfat,tab 500 mg,extracted; verify source before clinical use
+sukralfat,susp 500 mg/5 mL,,189,189,25.1 ANTASIDA dan ANTIULKUS,,√,sukralfat,susp 500 mg/5 mL,extracted; verify source before clinical use
+deksametason,inj 5 mg/mL,,189,189,25.2 ANTIEMETIK,,√,deksametason,inj 5 mg/mL,extracted; verify source before clinical use
+dimenhidrinat,tab 50 mg,,189,189,25.2 ANTIEMETIK,√,√,dimenhidrinat,tab 50 mg,extracted; verify source before clinical use
+domperidon,tab 10 mg,,189,189,25.2 ANTIEMETIK,√,√,domperidon,tab 10 mg,extracted; verify source before clinical use
+domperidon,sir 5 mg/5 mL,,189,189,25.2 ANTIEMETIK,√,√,domperidon,sir 5 mg/5 mL,extracted; verify source before clinical use
+domperidon,drops 5 mg/mL,,190,189,25.2 ANTIEMETIK,√,√,domperidon,drops 5 mg/mL,extracted; verify source before clinical use
+klorpromazin,tab 25 mg,,190,190,25.2 ANTIEMETIK,√,√,klorpromazin,tab 25 mg,extracted; verify source before clinical use
+klorpromazin,inj 5 mg/mL (i.m.),,190,190,25.2 ANTIEMETIK,√,√,klorpromazin,inj 5 mg/mL (i.m.),extracted; verify source before clinical use
+klorpromazin,inj 25 mg/mL (i.m.),,190,190,25.2 ANTIEMETIK,√,√,klorpromazin,inj 25 mg/mL (i.m.),extracted; verify source before clinical use
+metoklopramid,tab 5 mg,,190,190,25.2 ANTIEMETIK,√,√,metoklopramid,tab 5 mg,extracted; verify source before clinical use
+metoklopramid,tab 10 mg,,190,190,25.2 ANTIEMETIK,√,√,metoklopramid,tab 10 mg,extracted; verify source before clinical use
+metoklopramid,inj 5 mg/mL,,190,190,25.2 ANTIEMETIK,√,√,metoklopramid,inj 5 mg/mL,extracted; verify source before clinical use
+ondansetron,tab 4 mg,,190,190,25.2 ANTIEMETIK,,√,ondansetron,tab 4 mg,extracted; verify source before clinical use
+ondansetron,tab 8 mg,,190,190,25.2 ANTIEMETIK,,√,ondansetron,tab 8 mg,extracted; verify source before clinical use
+ondansetron,sir 4 mg/5 mL,,190,190,25.2 ANTIEMETIK,,√,ondansetron,sir 4 mg/5 mL,extracted; verify source before clinical use
+ondansetron,inj 2 mg/mL,,191,190,25.2 ANTIEMETIK,,√,ondansetron,inj 2 mg/mL,extracted; verify source before clinical use
+bismut subgalat + heksaklorofen + lidokain + seng oksida,sup (bismut subgalat; heksaklorofen; lidokain; seng oksida),bismut subgalat; heksaklorofen; lidokain; seng oksida,191,191,25.3 ANTIHEMOROID,√,√,"antihemoroid, kombinasi KDT/FDC mengandung:",sup (bismut subgalat; heksaklorofen; lidokain; seng oksida),extracted; verify source before clinical use
+atropin,"tab 0,5 mg",,191,191,25.4 ANTISPASMODIK,√,√,atropin,"tab 0,5 mg",extracted; verify source before clinical use
+atropin,"inj 0,25 mg/mL (i.v./s.k.)",,191,191,25.4 ANTISPASMODIK,√,√,atropin,"inj 0,25 mg/mL (i.v./s.k.)",extracted; verify source before clinical use
+hiosin butilbromida,tab 10 mg,,191,191,25.4 ANTISPASMODIK,√,√,hiosin butilbromida,tab 10 mg,extracted; verify source before clinical use
+hiosin butilbromida,inj 20 mg/mL,,191,191,25.4 ANTISPASMODIK,,√,hiosin butilbromida,inj 20 mg/mL,extracted; verify source before clinical use
+atapulgit,tab,,191,191,25.5 OBAT untuk DIARE,√,√,atapulgit,tab,extracted; verify source before clinical use
+kaolin + pektin,tab (kaolin 550 mg; pektin 20 mg),kaolin 550 mg; pektin 20 mg,191,191,25.5 OBAT untuk DIARE,√,√,kombinasi KDT/FDC mengandung:,tab (kaolin 550 mg; pektin 20 mg),extracted; verify source before clinical use
+loperamid,tab 2 mg,,192,191,25.5 OBAT untuk DIARE,,√,loperamid,tab 2 mg,extracted; verify source before clinical use
+zinc,tab dispersible 20 mg,,192,192,25.5 OBAT untuk DIARE,√,√,zinc,tab dispersible 20 mg,extracted; verify source before clinical use
+zinc,sir 20 mg/5 mL,,192,192,25.5 OBAT untuk DIARE,√,√,zinc,sir 20 mg/5 mL,extracted; verify source before clinical use
+zinc,drops 10 mg/mL,,192,192,25.5 OBAT untuk DIARE,√,√,zinc,drops 10 mg/mL,extracted; verify source before clinical use
+bisakodil,tab sal 5 mg,,192,192,25.6 KATARTIK,√,√,bisakodil,tab sal 5 mg,extracted; verify source before clinical use
+bisakodil,sup 5 mg,,192,192,25.6 KATARTIK,√,√,bisakodil,sup 5 mg,extracted; verify source before clinical use
+bisakodil,sup 10 mg,,192,192,25.6 KATARTIK,√,√,bisakodil,sup 10 mg,extracted; verify source before clinical use
+gliserol,obat luar 100 mg/mL,,192,192,25.6 KATARTIK,√,√,gliserol,obat luar 100 mg/mL,extracted; verify source before clinical use
+parafin + gliserin + fenolftalein,emulsi (parafin; gliserin; fenolftalein),parafin; gliserin; fenolftalein,192,192,25.6 KATARTIK,,√,kombinasi KDT/FDC mengandung:,emulsi (parafin; gliserin; fenolftalein),extracted; verify source before clinical use
+laktulosa,"sir 3,335 g/5 mL",,192,192,25.6 KATARTIK,√,√,laktulosa,"sir 3,335 g/5 mL",extracted; verify source before clinical use
+natrium fosfat,lar oral,,192,192,25.6 KATARTIK,,√,natrium fosfat,lar oral,extracted; verify source before clinical use
+polietilen glikol,serb,,193,193,25.6 KATARTIK,,√,polietilen glikol,serb,extracted; verify source before clinical use
+mesalazin,tab sal enterik 250 mg,,193,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,tab sal enterik 250 mg,extracted; verify source before clinical use
+mesalazin,tab sal enterik 500 mg,,193,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,tab sal enterik 500 mg,extracted; verify source before clinical use
+mesalazin,granul pelepasan lambat 2.000 mg,,193,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,granul pelepasan lambat 2.000 mg,extracted; verify source before clinical use
+mesalazin,enema 1 gram,,193,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,enema 1 gram,extracted; verify source before clinical use
+mesalazin,enema 4 gram,,194,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,enema 4 gram,extracted; verify source before clinical use
+mesalazin,sup 1 gram,,194,193,25.7 OBAT untuk ANTIINFLAMASI,,√,mesalazin,sup 1 gram,extracted; verify source before clinical use
+sulfasalazin,kapl sal enterik 500 mg,,194,194,25.7 OBAT untuk ANTIINFLAMASI,,√,sulfasalazin,kapl sal enterik 500 mg,extracted; verify source before clinical use
+asam ursodeoksikolat,kaps 250 mg,,194,194,25.8 LAIN–LAIN,,√,asam ursodeoksikolat,kaps 250 mg,extracted; verify source before clinical use
+oktreotid asetat,"inj 0,1 mg/mL",,194,194,25.8 LAIN–LAIN,,√,oktreotid asetat,"inj 0,1 mg/mL",extracted; verify source before clinical use
+somatostatin,inj 3 mg,,194,194,25.8 LAIN–LAIN,,√,somatostatin,inj 3 mg,extracted; verify source before clinical use
+aminofilin,tab 150 mg,,195,195,26.1 ANTIASMA,√,√,aminofilin,tab 150 mg,extracted; verify source before clinical use
+aminofilin,tab 200 mg,,195,195,26.1 ANTIASMA,√,√,aminofilin,tab 200 mg,extracted; verify source before clinical use
+aminofilin,inj 24 mg/mL,,195,195,26.1 ANTIASMA,"√, PP",√,aminofilin,inj 24 mg/mL,extracted; verify source before clinical use
+budesonid,serb ih 200 mcg/dosis,,195,195,26.1 ANTIASMA,√,√,budesonid,serb ih 200 mcg/dosis*,extracted; verify source before clinical use
+budesonid,"cairan ih 0,25 mg/mL",,195,195,26.1 ANTIASMA,√,√,budesonid,"cairan ih 0,25 mg/mL",extracted; verify source before clinical use
+budesonid,"cairan ih 0,5 mg/mL",,195,195,26.1 ANTIASMA,√,√,budesonid,"cairan ih 0,5 mg/mL",extracted; verify source before clinical use
+epinefrin (adrenalin),inj 1 mg/mL,,195,195,26.1 ANTIASMA,√,√,epinefrin (adrenalin),inj 1 mg/mL,extracted; verify source before clinical use
+fenoterol HBr,aerosol 100 mcg/ puff,,195,195,26.1 ANTIASMA,√,√,fenoterol HBr*,aerosol 100 mcg/ puff,extracted; verify source before clinical use
+fenoterol HBr,"cairan ih 0,1%",,196,195,26.1 ANTIASMA,√*,√,fenoterol HBr*,"cairan ih 0,1%",extracted; verify source before clinical use
+flutikason propionat,"cairan ih 0,5 mg/dosis",,196,196,26.1 ANTIASMA,√,√,flutikason propionat,"cairan ih 0,5 mg/dosis",extracted; verify source before clinical use
+flutikason propionat,MDI/ aerosol 50 mcg/dosis,,196,196,26.1 ANTIASMA,√*,√,flutikason propionat,MDI/ aerosol 50 mcg/dosis*,extracted; verify source before clinical use
+ipratropium bromida,"aerosol 0,02 mg/dosis",,196,196,26.1 ANTIASMA,√,√,ipratropium bromida*,"aerosol 0,02 mg/dosis",extracted; verify source before clinical use
+budesonid + formoterol,"ih (budesonid 80 mcg; formoterol 4,5 mcg)","budesonid 80 mcg; formoterol 4,5 mcg",196,196,26.1 ANTIASMA,√*,√,"kombinasi KDT/FDC, setiap dosis mengandung:","ih* (budesonid 80 mcg; formoterol 4,5 mcg)",extracted; verify source before clinical use
+budesonid + formoterol,"ih (budesonid 160 mcg; formoterol 4,5 mcg)","budesonid 160 mcg; formoterol 4,5 mcg",197,197,26.1 ANTIASMA,√*,√,"kombinasi KDT/FDC, setiap dosis mengandung:","ih* (budesonid 160 mcg; formoterol 4,5 mcg)",extracted; verify source before clinical use
+ipratropium bromida + fenoterol hidrobromida,"aerosol (ipratropium bromida 0,02 mg; fenoterol hidrobromida 0,05 mg)","ipratropium bromida 0,02 mg; fenoterol hidrobromida 0,05 mg",198,197,26.1 ANTIASMA,√*,√,kombinasi KDT/FDC mengandung:,"aerosol* (ipratropium 0,02 mg bromida; fenoterol 0,05 mg hidrobromida)",extracted; verify source before clinical use
+ipratropium bromida + salbutamol,"cairan ih (ipratropium bromida 0,5 mg; salbutamol 2,5 mg)","ipratropium bromida 0,5 mg; salbutamol 2,5 mg",198,198,26.1 ANTIASMA,√,√,kombinasi KDT/FDC mengandung:,"cairan ih (ipratropium 0,5 mg bromida; salbutamol 2,5 mg)",extracted; verify source before clinical use
+salmeterol + flutikason propionat,ih (salmeterol 25 mcg; flutikason propionat 50 mcg),salmeterol 25 mcg; flutikason propionat 50 mcg,198,198,26.1 ANTIASMA,√*,√,kombinasi KDT/FDC mengandung:,ih* (salmeterol 25 mcg; flutikason 50 mcg propionat),extracted; verify source before clinical use
+salmeterol + flutikason propionat,serb ih (salmeterol 50 mcg; flutikason propionat 100 mcg),salmeterol 50 mcg; flutikason propionat 100 mcg,198,198,26.1 ANTIASMA,√*,√,kombinasi KDT/FDC mengandung:,serb ih* (salmeterol 50 mcg; flutikason 100 mcg propionat),extracted; verify source before clinical use
+salmeterol + flutikason propionat,serb ih (salmeterol 50 mcg; flutikason propionat 250 mcg),salmeterol 50 mcg; flutikason propionat 250 mcg,199,199,26.1 ANTIASMA,√*,√,kombinasi KDT/FDC mengandung:,serb ih* (salmeterol 50 mcg; flutikason 250 mcg propionat),extracted; verify source before clinical use
+salmeterol + flutikason propionat,serb ih (salmeterol 50 mcg; flutikason propionat 500 mcg),salmeterol 50 mcg; flutikason propionat 500 mcg,199,199,26.1 ANTIASMA,√*,√,kombinasi KDT/FDC mengandung:,serb ih * (salmeterol 50 mcg; flutikason 500 mcg propionat),extracted; verify source before clinical use
+metilprednisolon,tab 4 mg,,199,199,26.1 ANTIASMA,√*,√,metilprednisolon,tab 4 mg*,extracted; verify source before clinical use
+metilprednisolon,tab 8 mg,,199,199,26.1 ANTIASMA,√*,√,metilprednisolon,tab 8 mg*,extracted; verify source before clinical use
+metilprednisolon,tab 16 mg,,199,199,26.1 ANTIASMA,,√,metilprednisolon,tab 16 mg,extracted; verify source before clinical use
+metilprednisolon,inj 125 mg,,199,199,26.1 ANTIASMA,√,√,metilprednisolon,inj 125 mg,extracted; verify source before clinical use
+prednison,tab 5 mg,,199,199,26.1 ANTIASMA,√,√,prednison,tab 5 mg,extracted; verify source before clinical use
+prokaterol,sir 25 mcg/5 mL,,199,199,26.1 ANTIASMA,,√,prokaterol,sir 25 mcg/5 mL,extracted; verify source before clinical use
+prokaterol,cairan ih 30 mcg,,199,199,26.1 ANTIASMA,,√,prokaterol,cairan ih 30 mcg,extracted; verify source before clinical use
+prokaterol,cairan ih 50 mcg,,199,199,26.1 ANTIASMA,,√,prokaterol,cairan ih 50 mcg,extracted; verify source before clinical use
+salbutamol,tab 2 mg,,200,200,26.1 ANTIASMA,√,√,salbutamol,tab 2 mg*,extracted; verify source before clinical use
+salbutamol,cairan ih 1 mg/mL,,200,200,26.1 ANTIASMA,√,√,salbutamol,cairan ih 1 mg/mL,extracted; verify source before clinical use
+salbutamol,sir 2 mg/5 mL,,200,200,26.1 ANTIASMA,√*,√,salbutamol,sir 2 mg/5 mL*,extracted; verify source before clinical use
+salbutamol,MDI/aerosol 100 mcg/dosis,,200,200,26.1 ANTIASMA,√,√,salbutamol,MDI/aerosol 100 mcg/dosis*,extracted; verify source before clinical use
+salbutamol,serb ih 200 mcg/kaps+rotahaler,,200,200,26.1 ANTIASMA,√*,√,salbutamol,serb ih 200 mcg/kaps+rotahaler*,extracted; verify source before clinical use
+teofilin,tab 150 mg,,200,200,26.1 ANTIASMA,√*,√,teofilin*,tab 150 mg,extracted; verify source before clinical use
+teofilin,tab lepas lambat 300 mg,,200,200,26.1 ANTIASMA,√*,√,teofilin*,tab lepas lambat 300 mg,extracted; verify source before clinical use
+terbutalin,"tab 2,5 mg",,200,200,26.1 ANTIASMA,√*,√,terbutalin,"tab 2,5 mg*",extracted; verify source before clinical use
+terbutalin,"sir 1,5 mg/5 mL",,200,200,26.1 ANTIASMA,,√,terbutalin,"sir 1,5 mg/5 mL",extracted; verify source before clinical use
+terbutalin,"inj 0,5 mg/mL (s.k./i.v.)",,200,200,26.1 ANTIASMA,√,√,terbutalin,"inj 0,5 mg/mL (s.k./i.v.)",extracted; verify source before clinical use
+terbutalin,"cairan ih 2,5 mg/mL",,200,200,26.1 ANTIASMA,√,√,terbutalin,"cairan ih 2,5 mg/mL",extracted; verify source before clinical use
+terbutalin,"serb ih 0,50 mg/dosis",,201,200,26.1 ANTIASMA,√,√,terbutalin,"serb ih 0,50 mg/dosis*",extracted; verify source before clinical use
+tiotropium,"cairan ih 2,5 mcg/semprot",,201,201,26.1 ANTIASMA,√*,√,tiotropium*,"cairan ih 2,5 mcg/semprot",extracted; verify source before clinical use
+tiotropium,"cairan ih 2,5 mcg/semprot, refill",,201,201,26.1 ANTIASMA,√*,√,tiotropium*,"cairan ih 2,5 mcg/semprot, refill",extracted; verify source before clinical use
+kodein,tab 10 mg,,201,201,26.2 ANTITUSIF,√,√,kodein,tab 10 mg,extracted; verify source before clinical use
+kodein,tab 15 mg,,201,201,26.2 ANTITUSIF,√,√,kodein,tab 15 mg,extracted; verify source before clinical use
+kodein,tab 20 mg,,201,201,26.2 ANTITUSIF,√,√,kodein,tab 20 mg,extracted; verify source before clinical use
+n-asetil sistein,ih 100 mg/mL,,202,201,26.3 EKSPEKTORAN,,√,n-asetil sistein,ih 100 mg/mL,extracted; verify source before clinical use
+n-asetil sistein,kaps 200 mg,,202,201,26.3 EKSPEKTORAN,√,√,n-asetil sistein,kaps 200 mg*,extracted; verify source before clinical use
+n-asetil sistein,granula 200 mg,,202,201,26.3 EKSPEKTORAN,,√,n-asetil sistein,granula 200 mg,extracted; verify source before clinical use
+n-asetil sistein,sir 100 mg/5mL,,202,201,26.3 EKSPEKTORAN,√,√,n-asetil sistein,sir 100 mg/5mL,extracted; verify source before clinical use
+budesonid,"cairan ih 0,5 mg/mL",,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√,√,budesonid,"cairan ih 0,5 mg/mL",extracted; verify source before clinical use
+glikopironium,serb ih 50 mcg,,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,,√,glikopironium,serb ih 50 mcg,extracted; verify source before clinical use
+indakaterol,serb ih 150 mcg,,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,indakaterol*,serb ih 150 mcg,extracted; verify source before clinical use
+indakaterol,serb ih 300 mcg,,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,indakaterol*,serb ih 300 mcg,extracted; verify source before clinical use
+ipratropium bromida,"aerosol 0,02 mg/dosis",,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√,√,ipratropium bromida,"aerosol 0,02 mg/dosis*",extracted; verify source before clinical use
+ipratropium bromida,"cairan ih 0,025%",,202,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,"√, PP",√,ipratropium bromida,"cairan ih 0,025%",extracted; verify source before clinical use
+indakaterol + glikopironium,serb ih+alat breezhaler (indakaterol 110 mcg; glikopironium 50 mcg),indakaterol 110 mcg; glikopironium 50 mcg,203,202,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,,√,kombinasi KDT/FDC mengandung:,serb ih+alat breezhaler (indakaterol 110 mcg; glikopironium 50 mcg),extracted; verify source before clinical use
+ipratropium bromida + salbutamol,"cairan ih (ipratropium bromida 0,5 mg; salbutamol 2,5 mg)","ipratropium bromida 0,5 mg; salbutamol 2,5 mg",203,203,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√,√,kombinasi KDT/FDC mengandung:,"cairan ih (ipratropium 0,5 mg bromida; salbutamol 2,5 mg)",extracted; verify source before clinical use
+salmeterol + flutikason propionat,serb ih (salmeterol 50 mcg; flutikason propionat 250 mcg),salmeterol 50 mcg; flutikason propionat 250 mcg,203,203,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,kombinasi KDT/FDC mengandung:,serb ih* (salmeterol 50 mcg; flutikason 250 mcg propionat),extracted; verify source before clinical use
+salmeterol + flutikason propionat,serb ih (salmeterol 50 mcg; flutikason propionat 500 mcg),salmeterol 50 mcg; flutikason propionat 500 mcg,204,203,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,kombinasi KDT/FDC mengandung:,serb ih* (salmeterol 50 mcg; flutikason 500 mcg propionat),extracted; verify source before clinical use
+tiotropium + olodaterol,"cairan ih (tiotropium 2,5 mcg; olodaterol 2,5 mcg)","tiotropium 2,5 mcg; olodaterol 2,5 mcg",204,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,,√,kombinasi KDT/FDC mengandung:,"cairan ih (tiotropium 2,5 mcg; olodaterol 2,5 mcg)",extracted; verify source before clinical use
+tiotropium + olodaterol,"cairan ih, refill (tiotropium 2,5 mcg; olodaterol 2,5 mcg)","tiotropium 2,5 mcg; olodaterol 2,5 mcg",204,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,,√,kombinasi KDT/FDC mengandung:,"cairan ih, refill (tiotropium 2,5 mcg; olodaterol 2,5 mcg)",extracted; verify source before clinical use
+olodaterol,"cairan ih 2,5 mcg/semprot",,204,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,olodaterol*,"cairan ih 2,5 mcg/semprot",extracted; verify source before clinical use
+olodaterol,"cairan ih 2,5 mcg/semprot, refill",,204,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,olodaterol*,"cairan ih 2,5 mcg/semprot, refill",extracted; verify source before clinical use
+tiotropium,"cairan ih 2,5 mcg/semprot",,205,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,tiotropium*,"cairan ih 2,5 mcg/semprot",extracted; verify source before clinical use
+tiotropium,"cairan ih 2,5 mcg/semprot, refill",,205,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,tiotropium*,"cairan ih 2,5 mcg/semprot, refill",extracted; verify source before clinical use
+tiotropium,serb ih 10 mcg/semprot,,205,204,26.4 OBAT untuk PENYAKIT PARU OBSTRUKSI KRONIS,√*,√,tiotropium*,serb ih 10 mcg/semprot,extracted; verify source before clinical use
+kafein,inj 10 mg/mL,,205,205,26.5 LAIN–LAIN,,√,kafein,inj 10 mg/mL,extracted; verify source before clinical use
+surfaktan,susp 25 mg/mL (intratrakeal),,205,205,26.5 LAIN–LAIN,,√,surfaktan,susp 25 mg/mL (intratrakeal),extracted; verify source before clinical use
+imidafenasin,"tab sal selaput 0,1 mg",,206,205,27. OBAT UNTUK SALURAN KEMIH,,√,imidafenasin,"tab sal selaput 0,1 mg",extracted; verify source before clinical use
+solifenasin,tab 5 mg,,206,206,27. OBAT UNTUK SALURAN KEMIH,,√,solifenasin,tab 5 mg,extracted; verify source before clinical use
+solifenasin,tab 10 mg,,206,206,27. OBAT UNTUK SALURAN KEMIH,,√,solifenasin,tab 10 mg,extracted; verify source before clinical use
+green pit viper antivenin,serb inj,,207,207,28.1 SERUM dan IMUNOGLOBULIN,√,√,[P] green pit viper antivenin,serb inj,extracted; verify source before clinical use
+hemato polivalent snake antivenin,serb inj,,207,207,28.1 SERUM dan IMUNOGLOBULIN,√,√,hemato polivalent snake antivenin [P],serb inj,extracted; verify source before clinical use
+hepatitis B imunoglobulin ( human ),inj 100−220 IU,,207,207,28.1 SERUM dan IMUNOGLOBULIN,√,√,hepatitis B imunoglobulin ( human ),inj 100−220 IU,extracted; verify source before clinical use
+human tetanus imunoglobulin,inj 250 IU (i.m.),,207,207,28.1 SERUM dan IMUNOGLOBULIN,√,√,human tetanus imunoglobulin,inj 250 IU (i.m.),extracted; verify source before clinical use
+human tetanus imunoglobulin,inj 500 IU (i.m.),,207,207,28.1 SERUM dan IMUNOGLOBULIN,√,√,human tetanus imunoglobulin,inj 500 IU (i.m.),extracted; verify source before clinical use
+imunoglobulin intravena,inj 50 mg/mL,,208,207,28.1 SERUM dan IMUNOGLOBULIN,,√,imunoglobulin intravena,inj 50 mg/mL,extracted; verify source before clinical use
+imunoglobulin intravena,inj 100 mg/mL,,209,207,28.1 SERUM dan IMUNOGLOBULIN,,√,imunoglobulin intravena,inj 100 mg/mL,extracted; verify source before clinical use
+king cobra antivenin,serb inj,,209,209,28.1 SERUM dan IMUNOGLOBULIN,√,√,[P] king cobra antivenin,serb inj,extracted; verify source before clinical use
+neuro polyvalent snake antivenin,serb inj,,209,209,28.1 SERUM dan IMUNOGLOBULIN,√,√,[P] neuro polyvalent snake antivenin,serb inj,extracted; verify source before clinical use
+polyvalent snake antivenin (Indonesia),inj,,209,209,28.1 SERUM dan IMUNOGLOBULIN,√,√,polyvalent snake antivenin [P] (Indonesia),inj,extracted; verify source before clinical use
+polyvalent snake antivenin (Australia-,inj,,210,209,28.1 SERUM dan IMUNOGLOBULIN,√,√,polyvalent snake antivenin (Australia-,inj,extracted; verify source before clinical use
+russell's viper antivenin,serb inj,,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,russell's viper antivenin [P],serb inj,extracted; verify source before clinical use
+sea snake antivenin,inj,,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,sea snake antivenin [P],inj,extracted; verify source before clinical use
+serum antidifteri (A.D.S),inj 10.000 IU,,210,210,28.1 SERUM dan IMUNOGLOBULIN,,√,serum antidifteri (A.D.S) [P],inj 10.000 IU,extracted; verify source before clinical use
+serum antirabies,inj 150−400 IU/mL,,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,serum antirabies,inj 150−400 IU/mL,extracted; verify source before clinical use
+serum antitetanus (A.T.S),inj 1.500 IU/mL (i.m.),,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,serum antitetanus (A.T.S),inj 1.500 IU/mL (i.m.),extracted; verify source before clinical use
+serum antitetanus (A.T.S),inj 5.000 IU/mL (i.m.),,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,serum antitetanus (A.T.S),inj 5.000 IU/mL (i.m.),extracted; verify source before clinical use
+serum antitetanus (A.T.S),inj 10.000 IU (i.m/i.v.),,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,serum antitetanus (A.T.S),inj 10.000 IU (i.m/i.v.),extracted; verify source before clinical use
+serum antitetanus (A.T.S),inj 20.000 IU (i.m/i.v.),,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,serum antitetanus (A.T.S),inj 20.000 IU (i.m/i.v.),extracted; verify source before clinical use
+tetanus toxoid,inj,,210,210,28.1 SERUM dan IMUNOGLOBULIN,√,√,tetanus toxoid,inj,extracted; verify source before clinical use
+vaksin BCG,"serb inj 0,75 mg/mL+pelarut (i.k.)",,211,211,28.2 VAKSIN,√,√,[P] vaksin BCG,"serb inj 0,75 mg/mL+pelarut (i.k.)",extracted; verify source before clinical use
+vaksin COVID-19 platform inactivated,inj,,211,211,28.2 VAKSIN,√,√,vaksin COVID-19 platform [P] inactivated,inj,extracted; verify source before clinical use
+vaksin COVID-19 platform mRNA,inj,,211,211,28.2 VAKSIN,√,√,[P] vaksin COVID-19 platform mRNA,inj,extracted; verify source before clinical use
+vaksin COVID-19 platform protein sub unit rekombinan,inj,,211,211,28.2 VAKSIN,√,√,vaksin COVID-19 platform protein [P] sub unit rekombinan,inj,extracted; verify source before clinical use
+vaksin DPT-HB-Hib,inj (i.m.),,211,211,28.2 VAKSIN,√,√,[P] vaksin DPT-HB-Hib,inj (i.m.),extracted; verify source before clinical use
+vaksin hepatitis B rekombinan,Prefilled Injection Device ( Uniject ) (i.m),,211,211,28.2 VAKSIN,√,√,[P] vaksin hepatitis B rekombinan,Prefilled Injection Device ( Uniject ) (i.m),extracted; verify source before clinical use
+vaksin human papilomavirus,"inj (0,5 mL) vial dosis tunggal",,211,211,28.2 VAKSIN,√,√,vaksin human papilomavirus [P],"inj (0,5 mL) vial dosis tunggal",extracted; verify source before clinical use
+vaksin human rotavirus,"drop, vial multi dosis",,212,212,28.2 VAKSIN,√,√,[P] vaksin human rotavirus,"drop, vial multi dosis",extracted; verify source before clinical use
+vaksin human rotavirus,susp,,212,212,28.2 VAKSIN,√,√,[P] vaksin human rotavirus,susp,extracted; verify source before clinical use
+"vaksin Japanese encephalitis, live attenuated","inj dengan pelarut (0,5 mL) vial multi dosis",,212,212,28.2 VAKSIN,√,√,"vaksin Japanese encephalitis, live [P] attenuated","inj dengan pelarut (0,5 mL) vial multi dosis",extracted; verify source before clinical use
+vaksin jerap difteri tetanus (DT),inj 40/15 lf/mL (i.m.),,212,212,28.2 VAKSIN,√,√,[P] vaksin jerap difteri tetanus (DT),inj 40/15 lf/mL (i.m.),extracted; verify source before clinical use
+vaksin jerap tetanus difteri (Td),inj 15/4 lf/mL (i.m.),,212,212,28.2 VAKSIN,√,√,[P] vaksin jerap tetanus difteri (Td),inj 15/4 lf/mL (i.m.),extracted; verify source before clinical use
+vaksin measles rubela (MR),inj (s.k.),,212,212,28.2 VAKSIN,√,√,[P] vaksin measles rubela (MR),inj (s.k.),extracted; verify source before clinical use
+vaksin pneumokokus polisakarida konjugasi (PCV),inj,,212,212,28.2 VAKSIN,√,√,vaksin pneumokokus polisakarida [P] konjugasi (PCV),inj,extracted; verify source before clinical use
+vaksin polio IPV,inj (i.m.),,212,212,28.2 VAKSIN,√,√,[P] vaksin polio IPV,inj (i.m.),extracted; verify source before clinical use
+vaksin polio oral (b-OPV),drops,,212,212,28.2 VAKSIN,√,√,vaksin polio oral (b-OPV) [P],drops,extracted; verify source before clinical use
+"vaksin rabies, untuk manusia","inj 2,5 IU",,213,212,28.2 VAKSIN,√,√,"[P] vaksin rabies, untuk manusia","inj 2,5 IU",extracted; verify source before clinical use
+asam asetat,tts telinga 2%,,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,asam asetat,tts telinga 2%,extracted; verify source before clinical use
+flutikason furoat,"susp 27,5 mcg/ spray",,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",,√,flutikason furoat,"susp 27,5 mcg/ spray",extracted; verify source before clinical use
+hidrogen peroksida,lar 3%,,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,hidrogen peroksida,lar 3%,extracted; verify source before clinical use
+karbogliserin,tts telinga 10 %,,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,karbogliserin,tts telinga 10 %,extracted; verify source before clinical use
+kloramfenikol,tts telinga,,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,kloramfenikol,tts telinga,extracted; verify source before clinical use
+lidokain,spray topikal 10%,,213,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,lidokain,spray topikal 10%,extracted; verify source before clinical use
+mometason furoat,semprot hidung 50 mcg,,214,213,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",,√,mometason furoat,semprot hidung 50 mcg,extracted; verify source before clinical use
+oksimetazolin,"tts hidung 0,025%",,214,214,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,oksimetazolin,"tts hidung 0,025%",extracted; verify source before clinical use
+oksimetazolin,"semprot hidung 0,05%",,214,214,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",√,√,oksimetazolin,"semprot hidung 0,05%",extracted; verify source before clinical use
+ofloksasin,tts telinga 3 mg/mL,,214,214,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",,√,ofloksasin,tts telinga 3 mg/mL,extracted; verify source before clinical use
+triamsinolon asetonid,nasal spray 55 mcg/ puff,,214,214,"29. OBAT untuk TELINGA, HIDUNG, dan TENGGOROK",,√,triamsinolon asetonid,nasal spray 55 mcg/ puff,extracted; verify source before clinical use
+asam askorbat (vitamin C),tab 50 mg,,214,214,30. VITAMIN dan MINERAL,√,√,asam askorbat (vitamin C),tab 50 mg,extracted; verify source before clinical use
+asam askorbat (vitamin C),tab 250 mg,,214,214,30. VITAMIN dan MINERAL,√,√,asam askorbat (vitamin C),tab 250 mg,extracted; verify source before clinical use
+kalsitriol,"kaps lunak 0,25 mcg",,214,214,30. VITAMIN dan MINERAL,√*,√,kalsitriol*,"kaps lunak 0,25 mcg",extracted; verify source before clinical use
+kalsitriol,"kaps lunak 0,5 mcg",,214,214,30. VITAMIN dan MINERAL,√*,√,kalsitriol*,"kaps lunak 0,5 mcg",extracted; verify source before clinical use
+kalsium glukonat,inj 10%,,214,214,30. VITAMIN dan MINERAL,√,√,kalsium glukonat,inj 10%,extracted; verify source before clinical use
+kalsium karbonat (setara dengan 500 mg Ca elemental),tab/tab kunyah/kapl,,214,214,30. VITAMIN dan MINERAL,√,√,kalsium karbonat (setara dengan 500 mg Ca elemental)*,tab/tab kunyah/kapl,extracted; verify source before clinical use
+kalsium laktat (kalk),tab 500 mg,,214,214,30. VITAMIN dan MINERAL,√,√,kalsium laktat (kalk),tab 500 mg,extracted; verify source before clinical use
+kolekalsiferol (vitamin D3),tab 1.000 IU,,214,214,30. VITAMIN dan MINERAL,,√,kolekalsiferol (vitamin D3),tab 1.000 IU,extracted; verify source before clinical use
+kolekalsiferol (vitamin D3),tab 5.000 IU,,215,214,30. VITAMIN dan MINERAL,,√,kolekalsiferol (vitamin D3),tab 5.000 IU,extracted; verify source before clinical use
+kombinasi besi + asam folat,"tab sal (Fe sulfat/Fe fumarat/Fe glukonat (setara 60 mg Fe elemental); asam folat 0,4 mg)","Fe sulfat/Fe fumarat/Fe glukonat (setara 60 mg Fe elemental); asam folat 0,4 mg",215,215,30. VITAMIN dan MINERAL,√,√,[P] kombinasi KDT/FDC mengandung:,"tab sal (Fe sulfat/Fe (setara fumarat/Fe dengan 60 glukonat mg Fe elemental); asam folat 0,4 mg)",extracted; verify source before clinical use
+piridoksin (vitamin B6),tab 10 mg,,215,215,30. VITAMIN dan MINERAL,√,√,piridoksin (vitamin B6),tab 10 mg*,extracted; verify source before clinical use
+piridoksin (vitamin B6),tab 25 mg,,215,215,30. VITAMIN dan MINERAL,√,√,piridoksin (vitamin B6),tab 25 mg*,extracted; verify source before clinical use
+piridoksin (vitamin B6),inj 50 mg/mL,,215,215,30. VITAMIN dan MINERAL,,√,piridoksin (vitamin B6),inj 50 mg/mL,extracted; verify source before clinical use
+retinol (vitamin A),kaps lunak 100.000 IU,,215,215,30. VITAMIN dan MINERAL,√,√,retinol (vitamin A),kaps lunak 100.000 IU,extracted; verify source before clinical use
+retinol (vitamin A),kaps lunak 200.000 IU,,215,215,30. VITAMIN dan MINERAL,√,√,retinol (vitamin A),kaps lunak 200.000 IU,extracted; verify source before clinical use
+sianokobalamin (vitamin B12),tab 50 mcg,,215,215,30. VITAMIN dan MINERAL,√,√,sianokobalamin (vitamin B12)*,tab 50 mcg,extracted; verify source before clinical use
+tiamin (vitamin B1),tab 50 mg,,215,215,30. VITAMIN dan MINERAL,√,√,tiamin (vitamin B1)*,tab 50 mg,extracted; verify source before clinical use
+vitamin B kompleks,tab (vitamin B1; vitamin B6; vitamin B12),vitamin B1; vitamin B6; vitamin B12,215,215,30. VITAMIN dan MINERAL,√,√,vitamin B kompleks mengandung:,tab (vitamin B1; vitamin B6; vitamin B12),extracted; verify source before clinical use
+alendronat,tab 70 mg,,216,215,31. OBAT yang MEMENGARUHI STRUKTUR dan MINERALISASI TULANG,,√,alendronat,tab 70 mg,extracted; verify source before clinical use
+asam zoledronat,inf 5 mg/100 mL,,216,216,31. OBAT yang MEMENGARUHI STRUKTUR dan MINERALISASI TULANG,,√,asam zoledronat,inf 5 mg/100 mL,extracted; verify source before clinical use
+risedronat,tab sal selaput 35 mg,,216,216,31. OBAT yang MEMENGARUHI STRUKTUR dan MINERALISASI TULANG,,√,risedronat,tab sal selaput 35 mg,extracted; verify source before clinical use
+sodium hialuronat,inj 10 mg/mL,,217,216,31. OBAT yang MEMENGARUHI STRUKTUR dan MINERALISASI TULANG,,√,sodium hialuronat,inj 10 mg/mL,extracted; verify source before clinical use
+larutan kardioplegia,inj,,217,217,32. LAIN–LAIN,,√,larutan kardioplegia,inj,extracted; verify source before clinical use
+kalsium polistiren sulfonat,serb 5 g,,217,217,32. LAIN–LAIN,,√,kalsium polistiren sulfonat,serb 5 g,extracted; verify source before clinical use
+sevelamer karbonat,tab 800 mg,,217,217,32. LAIN–LAIN,,√,sevelamer karbonat,tab 800 mg,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Maple Syrup Urine Disease (MSUD),bubuk,,218,217,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Maple Syrup Urine Disease (MSUD),bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Isovaleric Acidemia (IVA),bubuk,,219,218,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Isovaleric,bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Tyrosinemia,bubuk,,221,219,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan,bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Phenylketonuria (PKU),bubuk,,222,221,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Phenylketonuria (PKU),bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Galaktosemia,bubuk,,223,222,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pasien kelainan metabolik Galaktosemia,bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pelengkap gizi air susu ibu ( human milk fortifier ),bubuk,,224,223,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk pelengkap gizi air susu ibu ( human milk fortifier ),bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk bayi premature,bubuk,,224,224,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk bayi premature,bubuk,extracted; verify source before clinical use
+Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk bayi premature,cairan,,224,224,33. PANGAN OLAHAN UNTUK KEPERLUAN MEDIS KHUSUS (PKMK),,√,Pangan Olahan untuk Keperluan Medis Khusus (PKMK) untuk bayi premature,cairan,extracted; verify source before clinical use
+garam oralit,serb,,191,191,25.5 OBAT untuk DIARE,,,garam oralit,serb,supplemented from source; verify before clinical use
+Kombipak azitromisin + sefiksim,Paket (lihat komposisi),azitromisin tab 500 mg (2 tab); sefiksim tab 200 mg (2 tab),34,34,6.2.2.8 Lain–Lain,,,Kombipak azitromisin + sefiksim,Paket (lihat komposisi),supplemented from source; verify before clinical use
+Kombipak kusta tipe multibasiler (MB) anak,Paket,rifampisin tab 300 mg (1 tab); rifampisin tab 150 mg (1 tab); dapson tab 50 mg (28 tab); klofazimin tab 50 mg (16 tab),37,37,6.3.1 Antilepra,,,Kombipak kusta tipe multibasiler (MB) anak,Paket,supplemented from source; verify before clinical use
+Kombipak kusta tipe multibasiler (MB) dewasa,Paket,rifampisin tab 300 mg (2 tab); dapson tab 100 mg (28 tab); klofazimin tab 50 mg (27 tab); klofazimin tab 100 mg (3 tab),38,38,6.3.1 Antilepra,,,Kombipak kusta tipe multibasiler (MB) dewasa,Paket,supplemented from source; verify before clinical use
+Kombipak kusta tipe pausibasiler (PB) anak,Paket,rifampisin tab 300 mg (1 tab); rifampisin tab 150 mg (1 tab); dapson tab 50 mg (28 tab),39,39,6.3.1 Antilepra,,,Kombipak kusta tipe pausibasiler (PB) anak,Paket,supplemented from source; verify before clinical use
+Kombipak kusta tipe pausibasiler (PB) dewasa,Paket,rifampisin tab 300 mg (2 tab); dapson tab 100 mg (28 tab),39,39,6.3.1 Antilepra,,,Kombipak kusta tipe pausibasiler (PB) dewasa,Paket,supplemented from source; verify before clinical use
+OAT Kombipak Kategori 1,Kombipak II,rifampisin kapl 450 mg; isoniazid tab 300 mg; pirazinamid tab 500 mg; etambutol tab 250 mg,46,46,6.3.3 Antituberkulosis,,,OAT Kombipak Kategori 1,Kombipak II,supplemented from source; verify before clinical use
+OAT Kombipak Kategori 1,Kombipak III,rifampisin kapl 450 mg; isoniazid tab 300 mg,47,47,6.3.3 Antituberkulosis,,,OAT Kombipak Kategori 1,Kombipak III,supplemented from source; verify before clinical use
+OAT Kombipak Kategori Anak,Kombipak A,rifampisin kapl 75 mg; isoniazid tab 100 mg; pirazinamid tab 200 mg,47,47,6.3.3 Antituberkulosis,,,OAT Kombipak Kategori Anak,Kombipak A,supplemented from source; verify before clinical use
+OAT Kombipak Kategori Anak,Kombipak B,rifampisin kapl 75 mg; isoniazid tab 100 mg,48,48,6.3.3 Antituberkulosis,,,OAT Kombipak Kategori Anak,Kombipak B,supplemented from source; verify before clinical use
+Larutan mengandung asam amino,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung asam amino,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+Larutan mengandung elektrolit,Larutan garam fisiologis,,171,171,20.2 PARENTERAL,,,Larutan mengandung elektrolit,Larutan garam fisiologis,supplemented from source; verify before clinical use
+Larutan mengandung elektrolit,Larutan elektrolit pekat,,171,171,20.2 PARENTERAL,,,Larutan mengandung elektrolit,Larutan elektrolit pekat,supplemented from source; verify before clinical use
+Larutan mengandung karbohidrat,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung karbohidrat,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+Larutan mengandung karbohidrat + elektrolit,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung karbohidrat + elektrolit,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+Larutan mengandung lipid,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung lipid,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+Larutan mengandung asam amino + elektrolit + karbohidrat + lipid,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung asam amino + elektrolit + karbohidrat + lipid,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+Larutan mengandung fosfat dengan/tanpa vitamin yang larut dalam air,Larutan (kekuatan tidak dirinci),,171,171,20.2 PARENTERAL,,,Larutan mengandung fosfat dengan/tanpa vitamin yang larut dalam air,Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use
+"Larutan mengandung vitamin yang larut dalam lemak (vitamin A, D, E, K)",Larutan (kekuatan tidak dirinci),,172,172,20.2 PARENTERAL,,,"Larutan mengandung vitamin yang larut dalam lemak (vitamin A, D, E, K)",Larutan (kekuatan tidak dirinci),supplemented from source; verify before clinical use

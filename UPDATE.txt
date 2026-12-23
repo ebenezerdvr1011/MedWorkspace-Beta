@@ -1,0 +1,4 @@
+MedWorkspace v0.19 Beta is a FULL source package, not a single index.html patch.
+Read README.txt before uploading. Prefer a separate private beta site/repository.
+Do not include dist, credentials or local configuration in source repository.
+Keep production v0.11.5 and an encrypted backup unchanged. Older versions cannot read new external attachment records and do not enforce MFA.
