@@ -1,5 +1,5 @@
 // Only an inert offline notice is cached. Never cache app data, OAuth or Drive requests.
-const CACHE='mw-offline-notice-v019';
+const CACHE='mw-offline-notice-v100rc1';
 const OFFLINE=new URL('./offline.html', self.registration.scope).href;
 self.addEventListener('install', event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.add(OFFLINE)));});
 self.addEventListener('activate', event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mw-offline-notice-')&&k!==CACHE).map(k=>caches.delete(k)))));});
